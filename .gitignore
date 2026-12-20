@@ -1,0 +1,5 @@
+# Public landing branch. Keep the pipeline and observations outside this checkout.
+*
+!/.gitignore
+!/README.md
+!/AGENTS.md
