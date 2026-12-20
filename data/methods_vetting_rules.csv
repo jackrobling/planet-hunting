@@ -1,0 +1,11 @@
+rule,criterion,origin
+Known signal,"TOI, CTOI, SPOC 2-min TCE, TESS-SPOC FFI TCE (217,983 DV reports parsed) at a harmonic ≤ 3",FFI TCE layer added after three 'new' signals were known TCEs
+Gaia EB neighbour,"Gaia DR3 EB within 2′ at period ratio n/m, n, m ≤ 8",TIC 455130971 (sector 61) was 7 × a neighbour's period
+Two eclipses,"two detections on one star at one period, epochs 0.1–0.9 apart in phase",TIC 350933889
+Rotation,"period within 3% of a removed spot period, ratio ≤ 2",TIC 167421770
+"Odd/even, secondary",> 3σ,
+Sinusoidal,two-harmonic sine explains more variance than the box,
+Few events,> 50% of the summed depth in the top 10% of events,TESS orbit and scattered-light periods near 13.7 d and 24 d
+Depth/size,depth > 5% or Rp > 20–25 R⊕,
+Systematic,same period in ≥ 5–8 unrelated stars,
+Confidence floor,SDE < 12 labelled weak,inverted-light-curve false-alarm test

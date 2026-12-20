@@ -1,0 +1,5 @@
+tic,signal,finding
+350933889,"3.350 d, 3,650 ppm","EB. Two eclipses at one period, 0.48 apart in phase; the official FFI search found both (sectors 56–69 multi-sector TCEs). Attard (Zenodo 23984217) attributes the signal to a neighbouring EB using TESS difference imaging."
+167421770,"0.928 d, 560 ppm",Rotation. The period equals the star's spot period (Lomb-Scargle peak 0.92806 d); the box is what is left after prewhitening.
+38699429,"11.72 d, 2.2%","Known: official FFI TCE (sectors 56–69, 11.718 d), reported by several groups (arXiv:2612.26493 and Zenodo deposits)."
+233684011,"3.641 d, 3,190 ppm",Known: official FFI TCE in 11 single-sector searches; duration about twice the central value for the star.

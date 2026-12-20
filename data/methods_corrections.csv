@@ -1,0 +1,8 @@
+item,was,now
+Centroid errors,scaled to the wrong depth; low-depth sectors dropped; 'on-target injection' could not move a flux-weighted centroid,noise measured at random epochs; all sectors kept; weighted least-squares fit
+Centroid-constrained FPP,0.077 / NFPP 0.00009 came from an ad-hoc script with NaN-weighted inputs and mixed epochs,0.133 / 0.00012 from the pinned-dependency rerun
+TRICERATOPS exposure,2 min assumed,200 s
+Planet radii,dilution corrected twice (PDCSAP is crowding-corrected),single correction; stored radii fixed (up to 26%)
+Target selection,Mann relation used beyond M_Ks 9.8; Gaia→Tmag 0.09–0.21 mag faint for red M dwarfs; wrong Gaia source kept for a shared TIC,"range limited; empirical colour correction; nearest source kept; 760 → 1,089 stars"
+Kernel phase,float32 t·f lost ≈ 0.3 phase bin at P = 0.25 d over 900 d,double precision
+"RA wrap, stamp edges",planar RA differences; slices off the stamp,spherical offsets; clamped boxes

@@ -1,0 +1,8 @@
+item,was,now
+TIC 350933889 note,said ZTF resolves the neighbouring EB,Attard attributes it using TESS difference imaging; ZTF resolved a different system
+Rubin blind periods,said no neighbour period is a TESS harmonic,"one is (P/3, EB TIC 219222201); that star cannot make the eclipse"
+Rubin nulls,described as 500 epochs for every test,usable nulls 57–500 epochs; expected counts use each pair's null size
+Summary FPP,omitted that 'likely planet' holds only with the centroid constraint,condition stated
+TIC 455130971,"listed under the M-dwarf search with depth 2,050 ppm","moved to sector 61; 2,065 ppm"
+Sector 61,"'1,302 detections vetted'","1,302 classified; 193 vetted in detail"
+eumemic report,cited the GitHub repository,"cited via arXiv:2612.26493, Table 4 note"

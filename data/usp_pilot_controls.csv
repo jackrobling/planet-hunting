@@ -1,0 +1,4 @@
+set,detections,stars,flagged,weak,candidates
+inverted,11,9,7,4,0
+block-shuffled,1,1,0,1,0
+search (real),12,9,10,2,0

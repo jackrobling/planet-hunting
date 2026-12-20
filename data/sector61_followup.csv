@@ -1,0 +1,4 @@
+tic,P,depth_ppm,snr,tmag,teff,rstar,finding
+455130971,4.642590522766113,2064.7929050028324,14.94383303973028,11.68080044,5386.87011719,0.88191098,"Blend: Gaia DR3 EB (G = 17.3, within 30″) with P = 0.6627 d; 4.64 d = 7 × 0.6627 d."
+132529464,2.153059959411621,7305.005099624395,26.641538399155447,12.65939999,3259.0,0.21690699,Unresolved: individual dips sharp and ~2% but the fold is V-shaped and smeared; three G ≈ 15.5 stars within one TESS pixel. No ExoFOP activity as of 2026-12-19.
+22972044,2.1505768299102783,461.17062447592616,14.327873411306662,9.72770023,5282.0,0.87140399,"Weak and broad; a co-moving companion (G = 14.6, same parallax) within 30″, so the source star is uncertain."

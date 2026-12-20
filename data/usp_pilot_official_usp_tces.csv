@@ -1,0 +1,12 @@
+tic,tce_periods_h,n_tce_reports,max_dv_snr,spot_periods_removed_h,ours_discovery,ours_all_sectors,verdict
+33836790,15.07,1,15.9,7.51;7.54;15.07;7.54,,,spot modulation (TCE period = removed spot period x1 or x2)
+142106359,19.44,1,12.6,,,19.44h SNR 6.4 SDE 6.2,"transit-like, below threshold in discovery data"
+167088985,6.33;12.67;12.67,3,18.6,6.34;6.34;6.34;6.34,,,spot modulation (TCE period = removed spot period x1 or x2)
+176872275,15.58;15.59,2,15.8,7.78;7.80;7.80;7.80,,,spot modulation (TCE period = removed spot period x1 or x2)
+177022235,6.61;6.61;6.61;6.61;6.61,5,19.9,3.31;3.31;3.31;3.31,,,spot modulation (TCE period = removed spot period x1 or x2)
+229611275,9.29,1,13.5,9.29;9.29;9.31;4.63,,,spot modulation (TCE period = removed spot period x1 or x2)
+232602264,12.70,1,11.4,,,12.70h SNR 8.4 SDE 9.6,"transit-like, below threshold in discovery data"
+238189388,21.68,1,12.1,,21.70h SDE 8.9 [sinusoidal],21.67h SNR 9.9 SDE 12.1;21.68h SNR 7.9 SDE 9.1,sinusoidal variability
+260241654,7.27;7.27;7.27;7.27;7.27,6,21.5,3.65;3.62;3.65;3.62,,,spot modulation (TCE period = removed spot period x1 or x2)
+284361095,8.13;8.13;8.13;8.14;8.14;8.14;8.14,7,17.7,4.06;2.71;4.08;4.06,8.14h SDE 20.9 [rotation],8.14h SNR 15.8 SDE 22.8,spot modulation (TCE period = removed spot period x1 or x2)
+349190146,7.97;7.97,2,14.3,7.97;7.97;7.97;7.97,,,spot modulation (TCE period = removed spot period x1 or x2)

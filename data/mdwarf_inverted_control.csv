@@ -1,0 +1,5 @@
+threshold,real,inverted
+"SNR ≥ 7.3, SDE ≥ 7, ≥ 3 transits",72,84
+SDE ≥ 10,27,24
+SDE ≥ 12,21,13
+SDE ≥ 15,11,4
