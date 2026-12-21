@@ -296,7 +296,9 @@ def load(src):
     S["sel"] = rd("catalogs/targets_selected.csv")
     S["fit"] = json.loads((src / "results/validation/264003924_fit.json").read_text())
     S["rob"] = json.loads((src / "results/validation/264003924_robustness.json").read_text())
-    S["cen"] = json.loads((src / "results/validation/264003924_centroid_shift.json").read_text())
+    # _regress_ids: same fit as the December file, rerun with exact Gaia DR3 IDs (the December file rounded
+    # 19-digit IDs through a float conversion; offsets and statistics are identical)
+    S["cen"] = json.loads((src / "results/validation/264003924_centroid_shift_regress_ids.json").read_text())
     S["tri"] = json.loads((src / "results/validation/264003924_triceratops_pinned.json").read_text())
     S["tri_runs"] = [rd(f"results/validation/264003924_tri_pinned_probs_run{k}.csv") for k in range(1, 6)]
     S["val"] = json.loads((src / "results/validation/264003924.json").read_text())
@@ -818,6 +820,9 @@ def page_methods(S, out):
         ("TIC 455130971", "listed under the M-dwarf search with depth 2,050 ppm", "moved to sector 61; 2,065 ppm"),
         ("Sector 61", "'1,302 detections vetted'", "1,302 classified; 193 vetted in detail"),
         ("eumemic report", "cited the GitHub repository", "cited via arXiv:2612.26493, Table 4 note"),
+        ("TIC 264003924 neighbour IDs (2026-12-21)", "Gaia DR3 2302635458923524608 and 2302635463214072320",
+         "Gaia DR3 2302635458923524480 and 2302635463214072192; the last digits had been rounded by a float conversion. "
+         "Positions, magnitudes and statistics were correct"),
     ], columns=["item", "was", "now"])
     body.append(Table(corr2, [("item", "Item", "", "text", 0), ("was", "Was", "", "text", 0), ("now", "Now", "", "text", 0)],
                       desc="statements corrected", csv=tbl_csv(corr2, out, "site_corrections.csv"), wrap={"was", "now"}).html())
