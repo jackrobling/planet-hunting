@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the exact release or archived dataset version you used, and credit the underlying observations and catalogues."
+title: "Planet Hunting: Independent TESS Survey Results"
+type: dataset
+authors:
+  - family-names: Robling
+    given-names: Jack
+url: "https://jackrobling.github.io/planet-hunting/"
+repository-code: "https://github.com/jackrobling/planet-hunting"
+abstract: "Independent transit-search research results, vetting evidence, controls, and methods for TESS observations. Candidate leads are not confirmed discoveries."
