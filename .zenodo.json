@@ -1,0 +1,28 @@
+{
+  "title": "Planet Hunting: Independent TESS Survey Results",
+  "creators": [
+    {
+      "name": "Robling, Jack"
+    }
+  ],
+  "description": "<p>Independent transit-search research using NASA TESS observations: surveyed targets, detection and rejection records, follow-up tests on held-out observations, localization evidence, calibration and controls, methods, and reproducibility documentation as available for each reviewed release. Candidate leads are not confirmed discoveries. The releases retain negative results and documented coverage gaps. Original research tables and documentation are licensed under CC BY 4.0; underlying observations, third-party material and software retain their respective terms.</p>",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "astronomy",
+    "exoplanets",
+    "TESS",
+    "transit photometry",
+    "M dwarfs",
+    "false positives",
+    "reproducible research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://jackrobling.github.io/planet-hunting/",
+      "relation": "isDocumentedBy"
+    }
+  ]
+}

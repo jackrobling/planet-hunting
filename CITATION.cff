@@ -8,3 +8,4 @@ authors:
 url: "https://jackrobling.github.io/planet-hunting/"
 repository-code: "https://github.com/jackrobling/planet-hunting"
 abstract: "Independent transit-search research results, vetting evidence, controls, and methods for TESS observations. Candidate leads are not confirmed discoveries."
+license: "CC-BY-4.0"
