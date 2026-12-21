@@ -27,3 +27,7 @@ This repository hosts the public results, methods and selected data tables. The 
 The survey is intended to be independently checked and reused. Use the [data dictionary](DATA_DICTIONARY.md) for the versioned exchange format, [publication and corrections policy](PUBLICATION.md) for provenance and limitations, and [CITATION.cff](CITATION.cff) to cite the project. Check the [releases](https://github.com/jackrobling/planet-hunting/releases) for reviewed snapshots as they become available. The existing website tables are earlier outputs and may use a different schema.
 
 The catalogue preserves negative results, weak signals, known recoveries and suspected contaminants alongside candidate leads. Absence of a catalog match is bounded by the searches recorded; a detected or recovered event is not a validated planet. Version-specific release notes should identify data products, scientific method revisions, coverage gaps and any change in interpretation.
+
+## Archival citation and reuse rights
+
+Original published research tables and documentation are licensed under [CC BY 4.0](LICENSE.md); source observations, third-party assets and software retain their own applicable terms. The [Zenodo archiving procedure](ZENODO.md) and [archive metadata](.zenodo.json) prepare reviewed releases for permanent version-specific DOI citation. Use the exact GitHub release tag until a DOI has been assigned and verified. No DOI is claimed for this repository yet.
