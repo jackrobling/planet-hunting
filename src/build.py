@@ -877,7 +877,7 @@ DATA_DESC = {
 
 # Survey v2.2 campaigns: (run, label, target file)
 V2_RUNS = [("v22-20261221-201429", "main list", "targets_survey.csv"), ("v22-20261221-200920", "main list", "targets_survey.csv"),
-           ("v22-20261221-225327", "extension 1", "targets_pool1.csv")]
+           ("v22-20261221-225327", "extension 1", "targets_pool1.csv"), ("v22-20261222-061504", "extension 2", "targets_pool2.csv")]
 V2_STUDY = "tuning-t20261221v22"
 V2_BANDS = [(0.25, 1, "0.25–1 d"), (1, 3, "1–3 d"), (3, 10, "3–10 d"), (10, 20.01, "10–20 d")]
 # first public report found, and the published ephemeris where the record gives one
@@ -908,8 +908,8 @@ def load_v2(src):
         tics = set(pd.read_csv(d / "search_rows.csv", usecols=["tic"]).tic)
         V["stars"].append(t[t.tic.isin(tics)].drop(columns="tier", errors="ignore").assign(sample=label))
         V["vet"].append(pd.read_csv(d / "vetting.csv").assign(sample=label))
-        h = pd.read_csv(d / "holdout_v2.csv").assign(sample=label, run=run)
-        V["hold"].append(h)
+        if (d / "holdout_v2.csv").stat().st_size > 5:       # empty when nothing reached the held-out test
+            V["hold"].append(pd.read_csv(d / "holdout_v2.csv").assign(sample=label, run=run))
     V = {k: pd.concat(v, ignore_index=True) for k, v in V.items()}
     if V["stars"].tic.duplicated().any():
         raise SystemExit("a star is counted twice in the v2.2 runs")
