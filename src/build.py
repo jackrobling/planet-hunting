@@ -928,7 +928,7 @@ V2_LISTS = {1: "main list", 2: "main list", 3: "extension 1", 4: "extension 2"}
 V2_STUDY, V2_VERSION = "tuning-t20261222v23", "v2.3"      # sensitivity on the main list; v2.4 has the same thresholds
 V2_STUDY4, V2_NOW = "tuning-t20261222v24", "2.4"            # QLP sectors: gain and false alarms
 NEW = 154904433
-RELEASE = REPO + "/tree/v2026.12.22.1/releases/v2026.12.22.1"
+RELEASE = REPO + "/tree/v2026.12.22.2/releases/v2026.12.22.2"
 V2_COMPARE = "tuning-t20261221v22"                          # v2.0, v2.1 and v2.2 on one data set
 V2_BANDS = [(0.25, 1, "0.25–1 d"), (1, 3, "1–3 d"), (3, 10, "3–10 d"), (10, 20.01, "10–20 d")]
 # first public report found, and the published ephemeris where the record gives one
@@ -1174,12 +1174,14 @@ def page_new(S, out):
     W = S["src"] / "results" / "followup" / str(NEW)
     E, J = W / "evidence", json.loads((W / "joint12.json").read_text())
     (out / "img").mkdir(exist_ok=True)
-    for f in ("fig1_folded", "fig2_three_data_sets", "fig3_depth_by_sector", "fig4_registered_test", "fig5_position"):
+    for f in ("fig1_folded", "fig2_three_data_sets", "fig3_depth_by_sector", "fig4_registered_test", "fig6_pixel_test"):
         (out / "img" / f"tic154904433_{f}.png").write_bytes((E / f"{f}.png").read_bytes())
     t3 = json.loads((E / "result_third_test.json").read_text())
     b2 = json.loads((E / "result_blind_test.json").read_text())
     tri = json.loads((E / "triceratops_summary.json").read_text())["summary"]
-    pos = json.loads((E / "position_fit.json").read_text())
+    px = json.loads((E / "result_pixel_test.json").read_text())
+    if px["delta_chi2"] < 9:
+        raise SystemExit("the pixel test disagrees with the text about the neighbour")
     ps = pd.read_csv(E / "depth_by_sector.csv")
     v = lambda k, d: f"{J[k][1]:.{d}f} ± {max(J[k][2] - J[k][1], J[k][1] - J[k][0]):.{d}f}"  # noqa: E731
     fig = lambda f, alt, w: f'<p style="max-width:none"><img src="img/tic154904433_{f}.png" alt="{esc(alt)}" style="width:100%;max-width:{w}px;height:auto"></p>'  # noqa: E731
@@ -1188,7 +1190,7 @@ def page_new(S, out):
             "<b>It is a candidate and has not been confirmed.</b> No earlier report was found on 22 December 2026.</p>",
             "<p>The dip was found in TESS data from 2022 to 2024. It was then predicted, and found, in two older sets of TESS data that had not been looked at, from 2021–2022 and 2019–2020.</p>",
             fig("fig1_folded", "Brightness of the star against time from mid-transit, all 12 sectors folded, with the fitted planet model", 860),
-            f'<p>Full data, light curve, predictions and a script that checks the signal: <a href="{RELEASE}">release v2026.12.22.1</a> on GitHub, published on 22 December 2026 at 22:00 UTC.</p>',
+            f'<p>Full data, light curve, predictions and a script that checks the signal: <a href="{RELEASE}">release v2026.12.22.2</a> on GitHub. The first version, <a href="{REPO}/releases/tag/v2026.12.22.1">v2026.12.22.1</a>, was published on 22 December 2026 at 22:00 UTC.</p>',
             h2("The planet, if it is one"),
             kv([("Radius", v("rp", 2) + " R⊕"), ("Period", v("P", 7) + " d"), ("Mid-transit", f"BJD_TDB {J['T0'][1] + 2457000:.4f} ± {J['T0'][2] - J['T0'][1]:.4f}"),
                 ("Depth, duration", f"{v('depth_ppm', 0)} ppm; {v('t14_h', 2)} h"), ("Distance from its star", v("a_au", 4) + " AU"),
@@ -1201,19 +1203,19 @@ def page_new(S, out):
                 ("Registered test, 2019–2020", f"SNR {t3['snr']:.2f} at the predicted times; none of 2,000 random timings reaches it (highest 3.52). Period, timing, statistic and pass mark were recorded before the download"),
                 ("Every sector", f"the dip is present in all {len(ps)} sectors at a consistent depth; odd and even transits agree; there is no second eclipse"),
                 ("Shape", "the length and depth of the dip fit a planet crossing this star"),
+                ("Right star", f"the light is lost where this star is, not at the faint star 17.5″ away: χ² difference {px['delta_chi2']:.0f}, with a pass mark of 9 recorded before the measurement"),
                 ("Impostors", f"calculated chance that something else causes the dip: {100 * tri['FPP'][0]:.1f}% (TRICERATOPS)")]),
             h2("Why it is not certain"),
-            f"<ul><li>One faint neighbour is not excluded as the source. It is 17.5″ away, lies 2.9σ from the measured position, and would have to dim by 15%.</li>"
-            f"<li>The position is loosely measured: the dip comes from within {pos['z_target']:.1f}σ of the star, and it is weak in the pixel data.</li>"
+            f"<ul><li>The dip is measured {(px['free_east'] ** 2 + px['free_north'] ** 2) ** 0.5:.1f}″ from the star, a quarter of a TESS pixel. 8% of artificial dips placed on the star land at least as far away, and 3% fit the images as poorly. A faint star too close to separate could cause this.</li>"
             "<li>There is no imaging or spectroscopy. A close companion star would make the planet larger than stated.</li>"
             f"<li>The signal was just above the threshold when it was found, and it is one of 18 that were tested. The registered test was made for this star alone.</li>"
             '<li>An earlier report may exist. The list of 525 signals of the <a href="https://arxiv.org/abs/2611.21758">NEMESIS</a> survey, which covers stars like this one, was not public on 22 December 2026.</li></ul>',
-            fig("fig5_position", "Measured position of the dip against the target star and its neighbours", 560),
+            fig("fig6_pixel_test", "Map of where the light is lost, with the target star and its neighbours", 560),
             h2("What would settle it"),
-            "<ul><li>Sharp images of the star, to find or exclude a close companion.</li><li>Brightness measurements of the faint neighbour during a predicted transit.</li>"
+            "<ul><li>Sharp images of the star, to find or exclude a close companion.</li>"
             "<li>A transit seen from the ground: 0.09% deep, one hour long. The star is 2° from the north celestial pole and can be observed all year from the northern hemisphere.</li></ul>",
             f'<p><a href="{RELEASE}/evidence/transits_predicted_2027.csv">Predicted transits for 2027</a>, with a timing uncertainty of 5 to 6 minutes. '
-            f'The <a href="{RELEASE}/runs/tic154904433-candidate/novelty.csv">list of sources</a> searched for earlier reports.</p>']
+            f'The <a href="{RELEASE}/runs/tic154904433-candidate-r2/novelty.csv">list of sources</a> searched for earlier reports.</p>']
     page("tic-154904433.html", "TIC 154904433.01", "".join(body), out)
 
 
