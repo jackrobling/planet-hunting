@@ -17,10 +17,13 @@ import pandas as pd
 
 TODAY = dt.date.today().isoformat()
 REPO = "https://github.com/jackrobling/planet-hunting"
-PAGES = [("index.html", "Summary"), ("tic-264003924.html", "TIC 264003924.01"), ("m-dwarf-search.html", "M-dwarf search"),
-         ("survey-v2.html", "Survey v2.2"),
-         ("usp-pilot.html", "USP pilot"), ("rubin.html", "Rubin × TESS"), ("sector-61.html", "Sector 61"),
-         ("methods.html", "Methods")]
+PAGES = [("index.html", "Overview"), ("survey-v2.html", "Main survey"), ("tic-264003924.html", "TIC 264003924"),
+         ("rubin.html", "Rubin and TESS"), ("m-dwarf-search.html", "Earlier: M dwarfs"), ("usp-pilot.html", "Earlier: short orbits"),
+         ("sector-61.html", "Earlier: Sector 61"), ("methods.html", "Methods"), ("glossary.html", "Glossary")]
+DESCRIPTION = ("A home search of public NASA TESS data for planets around nearby red dwarfs: star lists, signals, "
+               "error rates and what was found.")
+SUPERSEDED = ('<p>Earlier search. All of these stars were searched again in the <a href="survey-v2.html">main survey</a>, '
+              "whose results replace these.</p>")
 
 # one vocabulary for verdicts and classes across pages
 VERDICT = {"candidate": "candidate", "candidate (weak)": "candidate (weak)", "flagged": "flagged",
@@ -203,11 +206,13 @@ def page(fname, title, body, out):
     doc = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} · planet-hunting</title>
+<meta name="description" content="{esc(DESCRIPTION)}">
 <link rel="preload" href="fonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css"></head>
 <body><header><div class="brand"><a href="index.html">planet-hunting</a></div><nav>{nav}</nav></header>
 <main>{body}</main>
-<footer>Built {TODAY} from the result files by <a href="src/build.py">src/build.py</a> · <a href="{REPO}">{REPO.replace("https://", "")}</a> ·
+<footer>Jack Robling · tables <a href="{REPO}/blob/main/LICENSE.md">CC BY 4.0</a> · <a href="{REPO}/blob/main/CITATION.cff">cite</a> · <a href="{REPO}/issues">report an error</a><br>
+Built {TODAY} from the result files by <a href="src/build.py">src/build.py</a> · <a href="{REPO}">{REPO.replace("https://", "")}</a> ·
 Data: TESS (MAST), Gaia DR3, Rubin/LSST alerts via Fink, ExoFOP. Font: JetBrains Mono (<a href="fonts/OFL.txt">OFL</a>).</footer>
 <script src="site.js"></script></body></html>"""
     (out / fname).write_text(doc, encoding="utf-8")
@@ -358,14 +363,20 @@ def page_tic(S, out):
     teq = float(sig.teff) * math.sqrt(1 / (2 * fit["a_rs"][1]))
     tp = lambda k, d: asym(fit[k][1], fit[k][0], fit[k][2], d)
     body = ["<h1>TIC 264003924.01</h1>",
-            "<p>Ultra-short-period transit signal on an early-M dwarf at 78 pc. Reported by others before this work (dates below). "
-            "The values here are an independent detection and vetting. No validation or discovery priority is claimed.</p>",
+            "<p>A possible planet slightly larger than Earth that circles a red dwarf 255 light-years (78 parsecs) away every 8 hours. "
+            "Others reported it first (dates below). An independent search found the same signal and tested it. It is a candidate: "
+            f"the calculated chance that something other than a planet on this star causes the dip is about {100 * s['FPP_centroid'][0]:.0f}%.</p>",
             kv([("Period", f"{num(eph['P'], 7)} ± {num(eph['eP_inflated'], 7)} d ({num(eph['P'] * 24, 2)} h)"),
-                ("Radius", f"{tp('rp_earth', 2)} R⊕"),
+                ("Radius", f"{tp('rp_earth', 2)} R⊕ from the full transit model; the search tables give the quicker box-fit value of about 1.12"),
                 ("False-positive probability", f"FPP {num(s['FPP_centroid'][0], 3)}, NFPP {num(s['NFPP_centroid'][0], 5)} with the centroid constraint; "
                                                f"NFPP {num(s['NFPP'][0], 4)} without it"),
                 ("Status", "likely planet (Giacalone et al. 2021) only with the centroid constraint; not validated; no high-resolution imaging exists")],
                tid="key-result")]
+    body.append(h2("What would settle it"))
+    body.append("<ul><li>Speckle or adaptive-optics imaging with a contrast curve: constrains the planet-on-companion scenarios (STP, PTP).</li>"
+                "<li>Seeing-limited photometry of the two faint neighbours during predicted transits.</li>"
+                f"<li>Ephemeris for scheduling: T<sub>c</sub> = BTJD {num(eph['T0'], 5)} + {num(eph['P'], 7)} × n; "
+                f"timing uncertainty grows by {num(eph['eP_inflated'] * 1440 * 1095, 1)} min per 1,095 cycles (≈ 1 yr).</li></ul>")
     body.append(h2("Star"))
     body.append(kv([
         ("Identifiers", esc(names), "ExoFOP"),
@@ -426,6 +437,8 @@ def page_tic(S, out):
         ("Odd vs even (EB at 2P?)", f"{al['odd'] * 1e6:.0f} ± {al['e_odd'] * 1e6:.0f} vs {al['even'] * 1e6:.0f} ± {al['e_even'] * 1e6:.0f} ppm",
          f"{abs(al['odd'] - al['even']) / math.hypot(al['e_odd'], al['e_even']):.1f}σ difference"),
         ("Shape", f"trapezoid ingress fraction {trap['ingress_frac']:.2f}; V shape Δχ² = {trap['dchi2_V_minus_best']:.1f}", "flat-bottomed preferred"),
+        *([("Older data, sectors 27–55", f"SNR {S['v2_264']['window_snr']:.1f} at the predicted period; best of 30 false periods {S['v2_264']['control_max']:.1f}",
+            "the dip recurs in data the search had not used")] if S.get("v2_264") else []),
         ("Background flux", "no dip at the ephemeris in any sector beyond 2.2σ", ""),
         ("Stellar variability", "Lomb-Scargle power ≤ 0.0004 (0.1–10 d)", "no spot modulation"),
         ("Centroid (flux-weighted, all 9 sectors)", f"source − target: E {num(sv[0], 1, sign=True)}″, N {num(sv[1], 1, sign=True)}″; {cen['z_target']:.1f}σ from the target",
@@ -480,7 +493,7 @@ def page_tic(S, out):
     body.append(kv([
         ("FPP, NFPP (all neighbours)", f"{pm(s['FPP'][0], s['FPP'][1], 3)}, {pm(s['NFPP'][0], s['NFPP'][1], 4)}", ""),
         ("FPP, NFPP (centroid exclusions)", f"{pm(s['FPP_centroid'][0], s['FPP_centroid'][1], 3)}, {num(s['NFPP_centroid'][0], 5)}",
-         f"{len(excl)} neighbours excluded at ≥ 3σ by the centroid"),
+         f"{len(excl)} of the neighbours that TRICERATOPS considers are excluded at ≥ 3σ by the centroid"),
         ("Criteria (Giacalone et al. 2021)", "likely planet: FPP &lt; 0.5 and NFPP &lt; 0.001; validated: FPP &lt; 0.015 and NFPP &lt; 0.001",
          "likely planet only with the centroid constraint; not validated"),
         ("Setup", f"{len(S['tri_runs'])} runs × N = {prose_int(tri['N'])}; exposure 200 s; PDCSAP depth; pinned dependencies (PyTransit 2.2, celerite 0.4.3)",
@@ -489,12 +502,7 @@ def page_tic(S, out):
                            ("all_mean", "Prob. (all neighbours)", "", "sci", 4), ("all_std", "σ", "", "sci", 4),
                            ("cen_mean", "Prob. (centroid)", "", "sci", 4), ("cen_std", "σ", "", "sci", 4)],
                       desc="mean and standard deviation over runs", csv=tbl_csv(sc, out, "tic264003924_triceratops_scenarios.csv")).html())
-    body.append(h3("What would settle it"))
-    body.append("<ul><li>Speckle or adaptive-optics imaging with a contrast curve: constrains the planet-on-companion scenarios (STP, PTP).</li>"
-                "<li>Seeing-limited photometry of the two faint neighbours during predicted transits.</li>"
-                f"<li>Ephemeris for scheduling: T<sub>c</sub> = BTJD {num(eph['T0'], 5)} + {num(eph['P'], 7)} × n; "
-                f"timing uncertainty grows by {num(eph['eP_inflated'] * 1440 * 1095, 1)} min per 1,095 cycles (≈ 1 yr).</li></ul>")
-    page("tic-264003924.html", "TIC 264003924.01", "".join(body), out)
+    page("tic-264003924.html", "TIC 264003924", "".join(body), out)
 
 
 def page_mdwarf(S, out):
@@ -502,18 +510,19 @@ def page_mdwarf(S, out):
     st = mdw.status.value_counts()
     funnel = [("Gaia DR3 M dwarfs within 100 pc (BP−RP > 2.0, M_G > 8.5), with 2MASS Ks", "179,160 queried; 174,801 with valid M_Ks"),
               ("With TESS-SPOC FFI light curves in sectors 56–86", prose_int(len(mdw))),
-              ("Worked: 2-min data, TOI/CTOI host or TESS EB catalogue", prose_int(st.get("worked", 0))),
-              ("Unworked, with an official TCE on the star", prose_int(st.get("TCE on star", 0))),
-              ("Unworked, no TCE", prose_int(st.get("unworked", 0))),
+              ("Already covered: 2-min data, TOI/CTOI host or TESS EB catalogue", prose_int(st.get("worked", 0))),
+              ("Not yet covered, with an official TCE on the star", prose_int(st.get("TCE on star", 0))),
+              ("Not yet covered, no TCE", prose_int(st.get("unworked", 0))),
               ("Selected: SNR(1.5 R⊕, 3 d) ≥ 7.3 after dilution, RUWE ≤ 1.4, contamination &lt; 1, clean TIC entry",
                f"{prose_int(len(sel))} stars, {prose_int(sel.n_sectors.sum())} light curves")]
     c = cand.copy().sort_values("sde", ascending=False)
     c["verdict"] = c["class"].map(VERDICT).fillna(c["class"])
     nweak = int((c.drop_duplicates("tic").verdict == "candidate (weak)").sum())
-    body = ["<h1>Targeted search: nearby M dwarfs with FFI-only coverage</h1>",
-            "<p>M dwarfs within 100 pc that lack 2-min data are searched by the TESS-SPOC FFI pipeline with a 2 h minimum box. "
-            "Around mid and late M dwarfs, transits at P = 1–5 d last 0.5–1.5 h. Each star's sectors (56–86) are stacked and searched at 0.25–25 d with trial durations scaled to the star. "
-            f'Result: 1 candidate, <a href="tic-264003924.html">TIC 264003924.01</a> (reported earlier by others), and {nweak} weak candidates consistent with false alarms.</p>',
+    body = ["<h1>Earlier search: 1,089 nearby M dwarfs</h1>", SUPERSEDED,
+            "<p>NASA's automatic search of the full-frame images looks only for dips of 2 hours or longer. Planets with orbits of 1–5 days around small red dwarfs cross in 0.5–1.5 hours, "
+            "so some can be missed. Each star's sectors (56–86) are stacked and searched at 0.25–25 d with trial durations scaled to the star. "
+            f'Result: one candidate, <a href="tic-264003924.html">TIC 264003924.01</a>, reported earlier by others, and {nweak} stars with a weak signal. '
+            f"Signals this weak are about as common in light curves turned upside down. One of the {nweak}, TIC 167088080, recurred in older data in the main survey; Goyal had reported it on 2026-11-16.</p>",
             h2("Selection"), kv([(a, b) for a, b in funnel])]
     sel_out = sel[["tic", "source_id", "ra", "dec", "tmag", "rstar", "mstar", "n_sectors", "contratio", "snr15_dil", "dur3d_h"]].copy()
     write_csv(sel_out, out, "mdwarf_targets_1089.csv")
@@ -541,7 +550,7 @@ def page_mdwarf(S, out):
                           ("depth_ref_ppm", "Depth", "ppm", "num", 0), ("rp_ref_earth", "Rp", "R⊕", "num", 2), ("snr", "SNR", "", "num", 1),
                           ("sde", "SDE", "", "num", 1), ("n_transits", "Transits", "", "int", 0), ("n_sectors", "Sectors", "", "int", 0),
                           ("tmag", "Tmag", "", "num", 2), ("rstar", "R*", "Rsun", "num", 3), ("reasons", "Reasons", "", "text", 0)],
-                      desc="all detections above the cuts, strongest first", csv="mdwarf_detections_vetted.csv", wrap={"reasons"}).html())
+                      desc="all detections above the cuts, strongest first; a star counts under the verdict of its strongest signal", csv="mdwarf_detections_vetted.csv", wrap={"reasons"}).html())
     notable = pd.DataFrame([
         {"tic": 350933889, "signal": "3.350 d, 3,650 ppm",
          "finding": "EB. Two eclipses at one period, 0.48 apart in phase; the official FFI search found both (sectors 56–69 multi-sector TCEs). "
@@ -553,21 +562,22 @@ def page_mdwarf(S, out):
     body.append(h3("Notable verdicts"))
     body.append(Table(notable, [("tic", "TIC", "", "int", 0), ("signal", "Signal", "", "text", 0), ("finding", "Finding", "", "text", 0)],
                       desc="cases that shaped the vetting rules", csv=tbl_csv(notable, out, "mdwarf_notable_verdicts.csv"), wrap={"finding"}).html())
-    page("m-dwarf-search.html", "M-dwarf search", "".join(body), out)
+    page("m-dwarf-search.html", "Earlier: M dwarfs", "".join(body), out)
 
 
 def page_pilot(S, out):
     P, nov, fz = S["pilot"], S["nov"], S["frozen"]
-    body = ["<h1>USP pilot: 6–24 h orbits, 566 M dwarfs</h1>",
-            "<p>Stars missed by the 3-day ranking but favoured at short periods (5.8 ≤ SNR(1.5 R⊕, 3 d) &lt; 7.3, ≥ 5 sectors, contamination &lt; 0.20). "
-            "Calibration, controls and settings were fixed before the search. The latest third of each star's sectors (at least two) was held out. "
-            "Result: no new candidate.</p>"]
-    body.append(h2("Novelty (star level)"))
+    body = ["<h1>Earlier search: orbits of 6 to 24 hours, 566 red dwarfs</h1>", SUPERSEDED,
+            "<p>566 red dwarfs were searched for planets that orbit in under a day. No new candidate was found. "
+            "Two weak signals were tested against data kept aside for the purpose, and neither came back.</p>",
+            "<p>The stars were missed by the 3-day ranking and favoured at short periods (5.8 ≤ SNR(1.5 R⊕, 3 d) &lt; 7.3, ≥ 5 sectors, contamination &lt; 0.20). "
+            "Calibration, controls and settings were fixed before the search. The latest third of each star's sectors (at least two) was held out.</p>"]
+    body.append(h2("Had anyone reported signals on these stars?"))
     nov = nov.copy()
     nov["class_label"] = nov.novelty_class.map(NOVELTY).fillna(nov.novelty_class)
     cc = nov.class_label.value_counts()
     body.append(kv([(k, f"{v}") for k, v in cc.items()] + [
-        ("Searched by others, nothing reported", str(int(nov.searched_by_others_no_report.notna().sum()))),
+        ("Of all 566: also searched by others, nothing reported", str(int(nov.searched_by_others_no_report.notna().sum()))),
         ("Sources", "ExoFOP TOI, CTOI and per-star records including uploaded files; SPOC 2-min and TESS-SPOC FFI TCEs; TESS EB catalogue; NASA Exoplanet Archive; "
                     "Gaia DR3 variability; 29 Zenodo deposits, GitHub eumemic/exoplanets, Skydex, arXiv:2612.26493 candidates; Zenodo metadata search per TIC. SIMBAD was unavailable on the day."),
         ("Date", "2026-12-19")]))
@@ -579,7 +589,7 @@ def page_pilot(S, out):
     body.append(Table(flagged.sort_values("class_label"), [("tic", "TIC", "", "int", 0), ("class_label", "Class", "", "text", 0),
                                                             ("ffi_tce_periods_h", "FFI TCE periods", "h", "text", 0),
                                                             ("prior_report", "Prior report", "", "text", 0)],
-                      desc="stars with prior reports or official TCEs", csv="usp_pilot_novelty_566.csv", wrap={"prior_report"}).html())
+                      desc=f"stars with prior reports or official TCEs; {len(flagged)} of {len(nov)} stars, the file has all", csv="usp_pilot_novelty_566.csv", wrap={"prior_report"}).html())
     body.append(h2("Calibration: injection-recovery"))
     cal = P["calibration"]
     body.append(f"<p>{cal.tic.nunique()} stars stratified by Tmag, coverage and crowding; {len(cal)} injections. "
@@ -636,7 +646,7 @@ def page_pilot(S, out):
                           ("max_dv_snr", "Max DV SNR", "", "num", 1), ("spot_periods", "Spot periods removed", "h", "text", 0),
                           ("verdict_text", "Verdict", "", "text", 0), ("ours", "Our search (all sectors)", "", "text", 0)],
                       desc="official TCEs at P ≤ 1 d", csv="usp_pilot_official_usp_tces.csv", wrap={"verdict_text"}).html())
-    page("usp-pilot.html", "USP pilot", "".join(body), out)
+    page("usp-pilot.html", "Earlier: short orbits", "".join(body), out)
 
 
 def page_rubin(S, out):
@@ -656,13 +666,14 @@ def page_rubin(S, out):
             j = json.loads(p.read_text())
             nsrc[o], nfp[o] = len(j["sources"]), len(j["forced"])
     kinds = cands.cand.str.split("-").str[0].value_counts()
-    body = ["<h1>Rubin × TESS: which star inside the TESS aperture makes the dip?</h1>",
+    body = ["<h1>Rubin and TESS: which star makes the dip?</h1>",
+            "<p>TESS pixels are large, so several stars share one. The Rubin Observatory sees those stars separately. Its public data are still too sparse to say which star causes any of the dips tested.</p>"
             "<p>For every TESS planet candidate and TESS eclipsing binary south of +10°, Rubin alert objects within 63″ (3 TESS pixels) are tested for dimming at the TESS ephemeris. "
             "Data are public LSST alerts through the Fink broker. Each test is compared with the same statistic at up to 500 random epochs, "
-            "and the measured dimming with the depth the neighbour would need to make the TESS dip. Result: no attribution in the first run; the data are too sparse.</p>"]
+            "and the measured dimming with the depth the neighbour would need to make the TESS dip.</p>"]
     body.append(h2("Coverage (first run)"))
     body.append(kv([
-        ("TESS candidates south of +10°", f"{prose_int(len(cands))}: TOI {prose_int(kinds.get('TOI', 0))}, CTOI {prose_int(kinds.get('CTOI', 0))} (not promoted), TESS EB {prose_int(kinds.get('EB', 0))}"),
+        ("TESS signals south of +10°", f"{prose_int(len(cands))}: TOI {prose_int(kinds.get('TOI', 0))}, CTOI {prose_int(kinds.get('CTOI', 0))} (not promoted), TESS EB {prose_int(kinds.get('EB', 0))}"),
         ("Hosts searched", prose_int(cands.tic.nunique())),
         ("Hosts with a Rubin alert object within 63″", prose_int(objs.tic.nunique())),
         ("Rubin objects near those hosts", prose_int(objs.oid.nunique())),
@@ -685,12 +696,12 @@ def page_rubin(S, out):
     hm = tests[tests.blind_harmonic_of_tess.notna()]
     hmtxt = "; ".join(f"neighbour {r.diaObjectId} of TIC {r.cand.split('-')[1]} has a blind period of {r.blind_period:.4f} d, P/3 of {r.P:.4f} d "
                       f"(G {r.gaia_g_neighbour:.1f}; it would need {r.required_eclipse_depth:.0f}× its own flux, so it cannot be the source)" for r in hm.itertuples())
-    body.append(f"<p>No TESS signal is attributed to a Rubin-resolved neighbour, and none is excluded. One neighbour's blind Lomb-Scargle period is a harmonic of the TESS period: {hmtxt}.</p>"
-                if len(hm) else "<p>No TESS signal is attributed to a Rubin-resolved neighbour, and none is excluded.</p>")
+    body.append(f"<p>No dip is traced to a neighbour by its Rubin measurements. Neighbours marked too faint would have to lose more than all of their light to cause the dip. One neighbour's blind Lomb-Scargle period is a harmonic of the TESS period: {hmtxt}.</p>"
+                if len(hm) else "<p>No dip is traced to a neighbour by its Rubin measurements. Neighbours marked too faint would have to lose more than all of their light to cause the dip.</p>")
     t = tests.copy().sort_values("p_emp")
     t["candidate"] = t.cand.apply(lambda c: f"TIC {c.split('-')[1]}" if c.startswith("EB-") else c.replace("-", " "))
     t["kind"] = t.disp.astype(str).str.replace("EB:morph=", "EB, morphology ", regex=False).str.replace("CTOI:", "CTOI, ", regex=False)
-    t["need"] = t.required_eclipse_depth.apply(lambda v: ("—" if isnan(v) else "> 100 (excluded)" if v > 1 else num(v * 100, 1), v))
+    t["need"] = t.required_eclipse_depth.apply(lambda v: ("—" if isnan(v) else "> 100 (too faint)" if v > 1 else num(v * 100, 1), v))
     t["meas"] = t.measured_frac_depth.apply(lambda v: ("—" if isnan(v) else num(v * 100, 2), v))
     write_csv(tests, out, "rubin_tess_pairs.csv")
     body.append(Table(t, [("candidate", "TESS candidate", "", "text", 0), ("kind", "Type", "", "text", 0), ("P", "P", "d", "num", 4),
@@ -699,7 +710,7 @@ def page_rubin(S, out):
                           ("null_n", "Null epochs", "", "int", 0), ("z", "z", "", "num", 2), ("p_emp", "p", "", "num", 3),
                           ("gaia_g_neighbour", "G", "mag", "num", 2), ("need", "Depth needed", "%", "pair", 0), ("meas", "Depth measured", "%", "pair", 0),
                           ("blind_period", "Blind period", "d", "num", 4)],
-                      desc="every tested pair, most significant first", csv="rubin_tess_pairs.csv").html())
+                      desc="every tested pair, most significant first; negative z means dimming", csv="rubin_tess_pairs.csv").html())
     body.append(h2("Sensitivity: injected eclipses in the real Rubin light curves"))
     inj = inj.copy()
     inj["rec"] = inj.p <= 0.01
@@ -709,7 +720,7 @@ def page_rubin(S, out):
     body.append(Table(sens, [("depth_pct", "Eclipse depth", "%", "num", 0), ("trials", "Trials", "", "int", 0),
                              ("in_window", "Any point in window", "fraction", "num", 2), ("recovered", "Recovered (p ≤ 0.01)", "fraction", "num", 2)],
                       desc="eclipses injected at random ephemerides", csv="rubin_injection_recovery.csv").html())
-    body.append(f"<p>{inj.obj.nunique()} objects with Gaia G; random ephemerides with P 0.5–10 d and 1–4 h eclipses. The limit is sampling, not depth. "
+    body.append(f"<p>{inj.obj.nunique()} objects with Gaia G; random ephemerides with P 0.5–10 d and 1–4 h eclipses. The limit is how often Rubin has observed each star. "
                 "A 5% eclipse on a G ≈ 20 star is ≈ 1,800 nJy against ≈ 150 nJy errors, but about half of the ephemerides put no Rubin point in an eclipse window. "
                 "Sensitivity grows with LSST visits, and the pipeline reruns on new alerts.</p>")
     body.append(h2("Novelty scope"))
@@ -722,19 +733,21 @@ def page_rubin(S, out):
         ("Fink cross-matches", "Gaia DR3, VSX, GCVS, SIMBAD, TNS, Legacy DR8, Mangrove, Milliquas, SPICY, X3HSP, X4LAC; no TESS, TOI or TESS EB cross-match"),
         ("Not covered", "arXiv full text; ExoFOP free-text notes; other brokers' internal cross-matches; TFOP internal products"),
         ("Date", "2026-12-19")]))
-    page("rubin.html", "Rubin × TESS", "".join(body), out)
+    page("rubin.html", "Rubin and TESS", "".join(body), out)
 
 
 def page_s61(S, out):
     d, comp, cand = S["s61_det"], S["s61_comp"], S["s61_cand"]
     vc = d["class"].value_counts().reset_index()
     vc.columns = ["class", "detections"]
-    body = ["<h1>Sector 61, all 2-min light curves</h1>",
+    body = ["<h1>Earlier search: Sector 61</h1>",
+            "<p>The first search: every star with fast (2-minute) measurements in one 27-day TESS observing block, whatever its type.</p>"
             f"<p>{prose_int(d.tic.nunique())} stars with detections out of 10,042 searched (12,211 light curves; 2,169 unusable). "
             "Single sector, 3 passes, 0.5 d to half the baseline. "
             f"All {prose_int(len(d))} detections were classified by catalogue cross-match (TOI, CTOI, TESS EB) and simple cuts. "
             f"{len(cand)} unlisted or new-period signals on {cand.tic.nunique()} stars were then vetted in detail; "
-            f"{int(cand['flags'].isna().sum())} of those carry no flag.</p>"]
+            f"{int(cand['flags'].isna().sum())} of those carry no flag: the automatic checks found no fault. Only the signals listed under follow-up were examined further. "
+            "The others have not been examined and are not planet candidates.</p>"]
     body.append(h2("Classification"))
     body.append(Table(vc, [("class", "Class", "", "text", 0), ("detections", "Detections", "", "int", 0)],
                       desc="first-stage classes; unlisted means not in the catalogues, not vetted", csv=tbl_csv(vc, out, "sector61_classes.csv")).html())
@@ -767,11 +780,42 @@ def page_s61(S, out):
     write_csv(cand, out, "sector61_vetted_193.csv")
     body.append('<p class="dim">All detections with first-stage classes and follow-up notes: <a href="data/sector61_detections.csv">sector61_detections.csv</a>. '
                 'The 193 vetted signals: <a href="data/sector61_vetted_193.csv">sector61_vetted_193.csv</a>.</p>')
-    page("sector-61.html", "Sector 61", "".join(body), out)
+    page("sector-61.html", "Earlier: Sector 61", "".join(body), out)
 
 
 def page_methods(S, out):
-    body = ["<h1>Methods</h1>", h2("Search"), kv([
+    cmp_inj, cmp_null, cmp_n = load_study(S["src"], V2_COMPARE)
+    rows = []
+    for v in ("v2.0", "v2.1", "v2.2"):
+        q, kbad = cmp_inj[cmp_inj.version == v], cmp_null[(cmp_null.version == v) & (cmp_null.outcome == "crossing")].tic.nunique()
+        rows.append({"version": v, "recovery": 100 * q.ok.mean(), "long": 100 * q[q.period_d > 10].ok.mean(), "stars": kbad, "per1000": 1000 * kbad / cmp_n})
+    vs = pd.DataFrame(rows)
+    i3, n3, m3 = load_study(S["src"], V2_STUDY)
+    ok = i3.pivot(index="tic", columns="version", values="ok") if i3.tic.is_unique else i3.assign(k=i3.control_id.str.extract(r"(inj\d+)")[0]).pivot(index="k", columns="version", values="ok")
+    body = ["<h1>Methods</h1>",
+            "<ol><li>Download the light curves and remove slow changes in brightness.</li><li>Fold each light curve at every trial period and keep the best repeating dip.</li>"
+            "<li>Reject impostors: eclipsing binaries, starspots, instrument effects and neighbouring stars.</li>"
+            "<li>Predict the dip in older data that the search has not used, and test it there.</li><li>Check whether anyone has reported the signal before.</li></ol>",
+            "<p>The search code is not public.</p>",
+            h2("Main survey"), kv([
+        ("Light curves", "TESS-SPOC full-frame images, 200 s, sectors 56–86, PDCSAP flux, quality = 0"),
+        ("Two versions", "6 h running median, with and without starspot modulation removed; a star with no modulation is searched once"),
+        ("Trial periods", "0.25–25 d; drift over the baseline at most ⅓ of the shortest trial duration, which is at least 20 min; 7 durations scaled to the star"),
+        ("Detection", "SNR ≥ 7.3, at least 3 transits, and an SDE floor that is higher for long periods and for light curves with spots left in"),
+        ("Variability", "a periodogram peak at P/2, P or 2P, with the transit windows removed, rejects a signal only if a sine fits the folded light curve about as well as a box; so does a similar dip in the inverted light curve"),
+        ("Held-out test", "sectors 27–55; period, epoch and depth recorded with a hash first; the dip must exceed 30 control periods, agree in depth within 3σ and keep one ephemeris across both data sets"),
+        ("Position", "flux-weighted centroid shift in the target pixel files of all sectors, measured against Gaia DR3 positions"),
+        ("Prior reports", "Zenodo by TIC number, ExoFOP, arXiv and community signal lists for every recovered signal")]),
+        h3("How the settings were chosen"),
+        f"<p>Each version was scored once on data that no version had used: artificial transits, and light curves turned upside down. Version 2.1 had shown no false alarm in 2,949 stars, "
+        f"on the light curves used to choose its thresholds. On {prose_int(cmp_n)} fresh stars its rate was {vs.per1000[1]:.1f} per 1,000. A rate measured on the data used for tuning is usually too low.</p>",
+        Table(vs, [("version", "Settings", "", "text", 0), ("recovery", "Artificial transits recovered", "%", "num", 1), ("long", "at 10–20 d", "%", "num", 1),
+                   ("stars", "Stars with a false alarm", "", "int", 0), ("per1000", "per 1,000 stars", "", "num", 1)],
+              desc="v2.1 and v2.2 do not differ measurably in false alarms; v2.0 finds more at 10–20 d, at about ten times the false alarms",
+              csv=tbl_csv(vs, out, "survey_v2_settings.csv")).html(),
+        f"<p>Version 2.3 changed the variability rule. On a second fresh set of {prose_int(len(ok))} artificial transits it recovered {int((ok['v2.3'] & ~ok['v2.2']).sum())} more than version 2.2 and lost {int((ok['v2.2'] & ~ok['v2.3']).sum())}, "
+        f"with the same number of false alarms. The idea comes from the <a href='https://arxiv.org/abs/2611.21758'>NEMESIS</a> survey.</p>",
+        h2("Earlier searches"), kv([
         ("Hardware", "RTX 4070 Ti, CuPy; custom CUDA box-least-squares kernel"),
         ("Kernel", "one block per (light curve, trial frequency); 1,024 phase bins in shared memory, prefix-sum box scan, wrap-around windows; fold phase in double precision"),
         ("Statistic", "signal residue SR = s² / (r(1 − r)); SNR on 1-h binned noise; SDE on the detrended spectrum"),
@@ -779,7 +823,7 @@ def page_methods(S, out):
         ("Light curves", "TESS-SPOC FFI (200 s) and SPOC 2-min PDCSAP; quality = 0"),
         ("Detrending", "running median (6 h for M dwarfs; 18 h for sector 61); upward 4σ clipping; spot modulation prewhitened only when significant and when a sine beats a box at that period"),
         ("Detection cuts", "SNR ≥ 7.3, SDE ≥ 7, ≥ 3 transits (≥ 2 single-sector); candidate level SDE ≥ 12")]),
-        h2("Vetting rules")]
+        h3("Vetting rules")]
     rules = pd.DataFrame([
         ("Known signal", "TOI, CTOI, SPOC 2-min TCE, TESS-SPOC FFI TCE (217,983 DV reports parsed) at a harmonic ≤ 3", "FFI TCE layer added after three 'new' signals were known TCEs"),
         ("Gaia EB neighbour", "Gaia DR3 EB within 2′ at period ratio n/m, n, m ≤ 8", "TIC 455130971 (sector 61) was 7 × a neighbour's period"),
@@ -848,11 +892,11 @@ DATA_DESC = {
     "tic264003924_per_sector.csv": "TIC 264003924 per-sector depth, timing, centroid",
     "tic264003924_triceratops_scenarios.csv": "TIC 264003924 scenario probabilities",
     "tic264003924_neighbours_not_excluded.csv": "TIC 264003924 neighbours still allowed",
-    "survey_v2_stars.csv": "survey v2.2 stars searched, with stellar parameters",
-    "survey_v2_recovered.csv": "survey v2.2 signals recovered in held-out sectors, with first reports",
-    "survey_v2_verdicts.csv": "survey v2.2 verdict counts",
-    "survey_v2_sensitivity.csv": "survey v2.2 injection recovery by radius and period",
-    "survey_v2_settings.csv": "three detection settings scored on the same fresh data",
+    "survey_v2_stars.csv": "every star searched, with stellar parameters",
+    "survey_v2_recovered.csv": "signals recovered in older data, with first reports",
+    "survey_v2_verdicts.csv": "counts at each step from stars to signals",
+    "survey_v2_sensitivity.csv": "fraction of artificial transits recovered, by radius and period",
+    "survey_v2_settings.csv": "three earlier versions of the settings scored on one data set",
     "usp_pilot_novelty_566.csv": "USP pilot star-level novelty",
     "usp_pilot_calibration.csv": "USP pilot injections, one row each",
     "usp_pilot_recovery_detection.csv": "USP pilot recovery grid, detection cuts",
@@ -875,10 +919,12 @@ DATA_DESC = {
 }
 
 
-# Survey v2.2 campaigns: (run, label, target file)
-V2_RUNS = [("v22-20261221-201429", "main list", "targets_survey.csv"), ("v22-20261221-200920", "main list", "targets_survey.csv"),
-           ("v22-20261221-225327", "extension 1", "targets_pool1.csv"), ("v22-20261222-061504", "extension 2", "targets_pool2.csv")]
-V2_STUDY = "tuning-t20261221v22"
+# Main survey campaigns, and the blind first tests of the same signals
+V2_RUNS = ["v23-20261222-084158", "v23-20261222-112035"]
+V2_FIRST = "v22-20261221-225327"
+V2_LISTS = {1: "main list", 2: "main list", 3: "extension 1", 4: "extension 2"}
+V2_STUDY, V2_VERSION = "tuning-t20261222v23", "v2.3"      # sensitivity and false alarms of the version in use
+V2_COMPARE = "tuning-t20261221v22"                          # v2.0, v2.1 and v2.2 on one data set
 V2_BANDS = [(0.25, 1, "0.25–1 d"), (1, 3, "1–3 d"), (3, 10, "3–10 d"), (10, 20.01, "10–20 d")]
 # first public report found, and the published ephemeris where the record gives one
 V2_REPORTS = {
@@ -889,175 +935,298 @@ V2_REPORTS = {
     264003924: ("see its page", "tic-264003924.html", None, None)}
 # localization reused from an earlier campaign where the run's own attempt failed (Gaia archive outage)
 V2_LOC = {264003924: "v21-20261221-121500"}
-V2_CLASS = {"EB: two eclipses": "eclipsing binary (two eclipses)", "below threshold": "below the detection floor", "flagged": "rejected (shape, odd/even, few events)",
+V2_OFF = {167723381}   # the first report had already placed the source on a neighbouring star
+V2_CLASS = {"EB: two eclipses": "eclipsing binary (two eclipses)", "below threshold": "too weak", "flagged": "odd shape, alternating depths or too few events",
             "known FFI TCE": "known official TCE", "known TCE": "known official TCE", "systematic": "spacecraft systematic", "variability": "stellar variability",
             "blend: Gaia EB": "neighbouring eclipsing binary", "blend lead: catalog variable": "possible neighbouring variable",
             "candidate": "sent to the held-out test", "candidate (weak)": "sent to the held-out test"}
 
 
 def word(n):
-    return ("no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine")[n] if n < 10 else str(n)
+    return ("no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve")[n] if n < 13 else str(n)
 
 
-def load_v2(src):
-    """Survey v2.2 results from the campaign folders and the tuning study's review package."""
-    V = {"stars": [], "vet": [], "hold": []}
-    for run, label, targets in V2_RUNS:
-        d = src / "results" / "daily" / run
-        t = pd.read_csv(src / "catalogs" / targets, dtype={"source_id": str})
-        tics = set(pd.read_csv(d / "search_rows.csv", usecols=["tic"]).tic)
-        V["stars"].append(t[t.tic.isin(tics)].drop(columns="tier", errors="ignore").assign(sample=label))
-        V["vet"].append(pd.read_csv(d / "vetting.csv").assign(sample=label))
-        if (d / "holdout_v2.csv").stat().st_size > 5:       # empty when nothing reached the held-out test
-            V["hold"].append(pd.read_csv(d / "holdout_v2.csv").assign(sample=label, run=run))
-    V = {k: pd.concat(v, ignore_index=True) for k, v in V.items()}
-    if V["stars"].tic.duplicated().any():
-        raise SystemExit("a star is counted twice in the v2.2 runs")
-    z = []
-    for _, h in V["hold"].iterrows():
-        val = None
-        for tag in (h.run, f"{h.run}-retry", V2_LOC.get(h.tic, h.run)):
-            f = src / "results" / "validation" / f"{h.tic}_centroid_shift_{tag}.json"
-            if f.exists():
-                val = json.loads(f.read_text())["z_target"]
-        z.append(val)
-    V["hold"]["z_target"] = pd.to_numeric(pd.Series(z), errors="coerce")
-    pk = src / "review" / V2_STUDY
+def load_study(src, name):
+    """Injections, inverted stars and the number of inverted stars searched, from a study's review package."""
+    pk = src / "review" / name
     c, t = pd.read_csv(pk / "controls.csv"), pd.read_csv(pk / "targets.csv")
     c["version"] = c.protocol_version.str.removeprefix("tuning-")
     inj = c[c.control_type == "injection"].copy()
     inj["rp"] = inj.reason.str.extract(r"Rp ([0-9.]+) Earth")[0].astype(float)
     inj["ok"] = inj.outcome == "recovered"
-    V["inj"], V["null"] = inj, c[c.control_type == "inverted"]
-    V["n_null"] = int(((t.selection_tier == "fresh inverted-search star") & (t.search_status == "searched")).sum())
+    return inj, c[c.control_type == "inverted"], int((t.selection_tier.str.contains("inverted-search star") & (t.search_status == "searched")).sum())
+
+
+def load_v2(src):
+    """Main survey results from the campaign folders."""
+    V = {"tics": [], "vet": [], "hold": []}
+    for run in V2_RUNS:
+        d = src / "results" / "daily" / run
+        if json.loads((d / "run_info.json").read_text(encoding="utf-8"))["status"] != "ok":
+            raise SystemExit(f"{run} did not finish")
+        V["tics"].append(pd.read_csv(d / "search_rows.csv", usecols=["tic"]).drop_duplicates())
+        V["vet"].append(pd.read_csv(d / "vetting.csv"))
+        if (d / "holdout_v2.csv").stat().st_size > 5:
+            V["hold"].append(pd.read_csv(d / "holdout_v2.csv").assign(run=run))
+    V = {k: pd.concat(v, ignore_index=True) for k, v in V.items()}
+    t = pd.read_csv(src / "catalogs" / "targets_survey.csv", dtype={"source_id": str})
+    if V["tics"].tic.duplicated().any():
+        raise SystemExit("a star is counted twice")
+    V["stars"] = t[t.tic.isin(V["tics"].tic)].assign(sample=lambda x: x.tier.map(V2_LISTS))
+    first = pd.read_csv(src / "results" / "daily" / V2_FIRST / "holdout_v2.csv")
+    V["blind"] = set(first[first.blind & (first.verdict == "recovered")].tic)
+    z = []
+    for _, h in V["hold"].iterrows():
+        val = None
+        for tag in (h.run, f"{h.run}-retry", V2_LOC.get(h.tic, h.run)):
+            f = src / "results" / "validation" / f"{h.tic}_centroid_shift_{tag}.json"
+            if f.exists() and val is None:
+                val = json.loads(f.read_text())["z_target"]
+        z.append(val)
+    V["hold"]["z_target"] = pd.to_numeric(pd.Series(z), errors="coerce")
+    V["inj"], V["null"], V["n_null"] = load_study(src, V2_STUDY)
+    V["inj"] = V["inj"][V["inj"].version == V2_VERSION]
+    V["null"] = V["null"][V["null"].version == V2_VERSION]
     return V
+
+
+def binomial_interval(k, n):
+    from scipy.stats import beta
+    return (0.0 if k == 0 else beta.ppf(0.025, k, n - k + 1)), beta.ppf(0.975, k + 1, n - k)
 
 
 def page_v2(S, out):
     V = load_v2(S["src"])
     stars, vet, hold, inj = V["stars"], V["vet"], V["hold"], V["inj"]
     n = len(stars)
+    for older, name in ((S["sel"].tic, "M-dwarf search"), (S["nov"].tic, "short-orbit search")):
+        if not set(older) <= set(stars.tic):
+            raise SystemExit(f"{name}: some stars are not in the main survey")
     write_csv(stars[["tic", "source_id", "ra", "dec", "tmag", "rstar", "mstar", "n_sectors", "contratio", "sample"]], out, "survey_v2_stars.csv")
     rec = hold[hold.verdict == "recovered"].copy()
     missing = set(rec.tic) - set(V2_REPORTS)
     if missing:
         raise SystemExit(f"recovered signals without a prior-report entry: {missing}")   # never publish an unchecked signal
-    vr = vet.drop_duplicates(["tic", "hypothesis_id"]).set_index("hypothesis_id")
+    vr = vet.drop_duplicates("hypothesis_id").set_index("hypothesis_id")
     rec["rp"] = [vr.loc[h, "rp_ref_earth"] for h in rec.signal_id]
     rec["report"] = [V2_REPORTS[t][:2] for t in rec.tic]
     rec["dt_min"] = [(lambda P, T0: float("nan") if P is None else abs((r.joint_T0 - T0) - round((r.joint_T0 - T0) / P) * P) * 1440)(*V2_REPORTS[r.tic][2:])
                      for r in rec.itertuples()]
-    on = rec.z_target.lt(3)
-    rec["reading"] = ["on target" if x < 3 else ("no result" if x != x else "from a neighbouring star") for x in rec.z_target]
-    rec["blind_txt"] = rec.blind.map({True: "yes", False: "no"})
-    rec = rec.sort_values(["blind", "snr"], ascending=False)
-    csv = rec[["tic", "joint_P", "joint_T0", "joint_dur_h", "joint_depth_ppm", "rp", "snr", "sde", "window_snr", "control_max", "blind", "z_target", "dt_min"]].copy()
+    if rec.z_target.isna().any():
+        raise SystemExit("a recovered signal has no position check")
+    rec["off"] = rec.z_target >= 3
+    if set(rec[rec.off].tic) != V2_OFF & set(rec.tic):
+        raise SystemExit("position checks disagree with the text about neighbouring stars")
+    rec["source"] = np.where(rec.off, "a neighbouring star", "this star")
+    rec["blind_first"] = rec.tic.isin(V["blind"])
+    rec["blind_txt"] = np.where(rec.blind_first, "yes", "no")
+    rec = rec.sort_values(["blind_first", "off", "snr"], ascending=[False, True, False])
+    csv = rec[["tic", "joint_P", "joint_T0", "joint_dur_h", "joint_depth_ppm", "rp", "snr", "sde", "window_snr", "control_max", "blind_first", "z_target", "dt_min"]].copy()
     csv["first_report"] = [a for a, _ in rec.report]
-    csv["report_url"] = [u for _, u in rec.report]
+    csv["report_url"] = [u if u.startswith("http") else f"https://jackrobling.github.io/planet-hunting/{u}" for _, u in rec.report]
     write_csv(csv, out, "survey_v2_recovered.csv")
     vc = hold.verdict.value_counts()
-    nb = int((rec.blind & on).sum())
-    body = ["<h1>Survey v2.2: nearby M dwarfs, two light-curve versions, held-out test</h1>",
-            f"<p>{prose_int(n)} M dwarfs within 100 pc searched at 0.25–25 d in TESS-SPOC full-frame light curves (sectors 56–86). "
-            f"<b>No new planet candidate.</b> {word(len(rec)).capitalize()} signals recurred in sectors 27–55, which the search had not used. "
-            f"All {word(len(rec))} had been reported by others. {word(nb).capitalize()} of them were found and confirmed here before their reports were known to this project.</p>",
-            h2("Signals recovered in held-out sectors")]
-    body.append(Table(rec, [("tic", "TIC", "", "int", 0), ("joint_P", "P", "d", "num", 5), ("joint_depth_ppm", "Depth", "ppm", "num", 0), ("rp", "Rp", "R⊕", "num", 2),
-                            ("snr", "SNR", "", "num", 1), ("sde", "SDE", "", "num", 1), ("window_snr", "Held-out SNR", "", "num", 1), ("control_max", "Best control", "", "num", 1),
-                            ("blind_txt", "Blind", "", "text", 0), ("z_target", "Offset", "σ", "num", 1), ("reading", "Source", "", "text", 0),
-                            ("dt_min", "Timing", "min", "num", 1), ("report", "First report found", "", "link", 0)],
-                      desc="blind: held-out data unseen by this project when the prediction was registered; timing: difference between this ephemeris and the published one",
-                      csv="survey_v2_recovered.csv").html())
-    body.append(f"<p>{word(int(on.sum())).capitalize()} of these are planet candidates, and none is a confirmed planet. Credit for them belongs to the authors linked in the table. "
-                "The two blind recoveries are independent support: a separate search and vetting chain reached the same periods and transit times. "
-                "<a href=\"https://zenodo.org/records/24848635\">Goyal</a> describes TIC 356199013 as the weakest of his four candidates, because its transit is long for the star.</p>")
-    body.append(h2("From stars to signals"))
-    vet["verdict"] = vet["class"].map(V2_CLASS).fillna(vet["class"])
-    counts = vet.verdict.value_counts().rename_axis("verdict").reset_index(name="signals")
-    body.append(kv([("Stars searched", prose_int(n)), ("Signals vetted (at least 3 transits)", prose_int(len(vet))),
-                    ("Sent to the held-out test", str(len(hold))),
-                    ("Recovered", str(int(vc.get("recovered", 0)))), ("Not recovered", str(int(vc.get("not_recovered", 0)))),
-                    ("No usable held-out data, untested", str(int(vc.get("inadequate_coverage", 0))))]))
-    body.append(Table(counts, [("verdict", "Verdict", "", "text", 0), ("signals", "Signals", "", "int", 0)], desc="light-curve and catalogue vetting",
-                      csv=tbl_csv(counts, out, "survey_v2_verdicts.csv")).html())
-    body.append(h2("What the search can find"))
-    i22 = inj[inj.version == "v2.2"]
+    k = len(rec)
+    ncand, nfail, nopen = int((~rec.off).sum()), int(vc.get("not_recovered", 0)), int(vc.get("inadequate_coverage", 0))
+    if ncand + 1 != k or len(hold) != k + nfail + nopen:
+        raise SystemExit("the opening text assumes one signal from a neighbouring star and no other outcome")
+    blind = sorted(V["blind"] & set(rec.tic), reverse=True)
+    W = lambda x: word(x).capitalize()  # noqa: E731
+    body = [f"<h1>Main survey: {prose_int(n)} nearby red dwarfs</h1>",
+            f"<p>Version {V2_VERSION[1:]}, December 2026. The search covered red dwarfs within 100 parsecs (326 light-years) and orbits from 6 hours to 25 days, "
+            "using TESS images from sectors 56–86 (September 2022 to December 2024). <b>It found no new planet candidate.</b></p>",
+            f"<p>{W(len(hold))} signals passed the checks for false alarms. Each was then tested against older TESS data, sectors 27–55, that the search had not used: "
+            f"the period and timing were written down first, and the older data had to show the dip at the predicted times. "
+            f"{W(k)} passed{f', {word(nfail)} failed' if nfail else ''}{f', and {word(nopen)} had no usable older data' if nopen else ''}.</p>",
+            f"<p>Other people had already reported all {word(k)}. {W(ncand)} are planet candidates and none is a confirmed planet. "
+            "The other, TIC 167723381, comes from a neighbouring star, as Goyal had already found. "
+            f"For {' and '.join(f'TIC {t}' for t in blind)} the first test was blind: none of the older data had been downloaded when the prediction was written down, "
+            "and the published reports were not yet known here.</p>",
+            h2(f"The {word(k)} signals")]
+    body.append(Table(rec, [("tic", "TIC", "", "int", 0), ("report", "First report found", "", "link", 0), ("joint_P", "Period", "d", "num", 5), ("rp", "Radius", "R⊕", "num", 2),
+                            ("source", "Dip comes from", "", "text", 0), ("blind_txt", "Blind test", "", "text", 0), ("joint_depth_ppm", "Depth", "ppm", "num", 0),
+                            ("snr", "SNR", "", "num", 1), ("sde", "SDE", "", "num", 1), ("window_snr", "SNR in older data", "", "num", 1),
+                            ("control_max", "Best of 30 false periods", "", "num", 1), ("z_target", "Offset", "σ", "num", 1), ("dt_min", "Timing", "min", "num", 1)],
+                      desc="radius if the dip is a planet crossing this star; offset: distance of the dip from the star, in units of its uncertainty; "
+                           "timing: difference from the published transit times", csv="survey_v2_recovered.csv").html())
+    body.append("<p>A second search with separate software that reaches the same period and transit times makes a signal more credible. "
+                'The author of the first report calls TIC 356199013 the weakest of <a href="https://zenodo.org/records/24848635">four new candidates</a>, because its transit is long for the star.</p>')
+    body.append(h2("What the search can and cannot find"))
     rows = []
-    for rp, g in i22.groupby("rp"):
+    for rp, g in inj.groupby("rp"):
         row = {"rp": rp}
-        for k, (a, b, _) in enumerate(V2_BANDS):
-            q = g[(g.period_d > a) & (g.period_d <= b)]
-            row[f"b{k}"], row[f"n{k}"] = q.ok.mean(), len(q)
+        for b, (lo, hi, _) in enumerate(V2_BANDS):
+            q = g[(g.period_d > lo) & (g.period_d <= hi)]
+            row[f"b{b}"], row[f"n{b}"] = q.ok.mean(), len(q)
         rows.append(row)
     grid = pd.DataFrame(rows)
-    named = grid.rename(columns={**{f"b{k}": f"recovered {l}" for k, (_, _, l) in enumerate(V2_BANDS)}, **{f"n{k}": f"injected {l}" for k, (_, _, l) in enumerate(V2_BANDS)}})
-    body.append(f"<p>{prose_int(len(i22))} synthetic transits were added to the raw light curves of {i22.tic.nunique()} main-list stars that had not been used to choose the settings. "
-                "The fractions passed detection and vetting. Transits were box-shaped. Stars in the extension lists have fewer sectors, so recovery there is lower.</p>")
-    body.append(Table(grid, [("rp", "Rp", "R⊕", "num", 1)] + [(f"b{k}", l, "", "num", 2) for k, (_, _, l) in enumerate(V2_BANDS)],
-                      desc="fraction recovered, by orbital period", csv=tbl_csv(named, out, "survey_v2_sensitivity.csv")).html())
-    body.append(h2("False alarms, and a zero that did not last"))
-    rows = []
-    for v in ("v2.0", "v2.1", "v2.2"):
-        g, k = inj[inj.version == v], V["null"][(V["null"].version == v) & (V["null"].outcome == "crossing")].tic.nunique()
-        lg = g[g.period_d > 10]
-        rows.append({"version": v, "recovery": 100 * g.ok.mean(), "long": 100 * lg.ok.mean(), "stars": k, "per1000": 1000 * k / V["n_null"]})
-    vs = pd.DataFrame(rows)
-    f21 = vs.set_index("version").per1000["v2.1"]
-    body.append(f"<p>Three versions of the detection settings were scored once on the same fresh data: the injections above and {prose_int(V['n_null'])} M dwarfs that no version had seen, "
-                "with their light curves turned upside down so that every detection is false. The v2.2 settings were fixed before this test. "
-                f"Version 2.1 had shown no false alarm in 2,949 stars, on the light curves used to choose its thresholds. On fresh stars its rate was {f21:.1f} per 1,000. "
-                "A rate measured on the data used for tuning is usually too low.</p>")
-    body.append(Table(vs, [("version", "Settings", "", "text", 0), ("recovery", "Injections recovered", "%", "num", 1), ("long", "of those at 10–20 d", "%", "num", 1),
-                           ("stars", "Stars with a false alarm", "", "int", 0), ("per1000", "per 1,000 stars", "", "num", 1)],
-                      desc="v2.1 and v2.2 do not differ measurably in false alarms; v2.0 finds more at 10–20 d, at about ten times the false alarms",
-                      csv=tbl_csv(vs, out, "survey_v2_settings.csv")).html())
-    body.append(h2("Method"))
-    body.append("<ul><li>Two versions of each light curve are searched: one with starspot modulation removed and one without. Stars with no modulation to remove are searched once.</li>"
-                "<li>Trial periods follow the shortest transit searched, 20 min.</li>"
-                "<li>Vetting tests for a second eclipse, odd/even depth differences, sinusoidal shape, official TESS-SPOC detections, and eclipsing binaries among Gaia neighbours. Periodogram checks for variability exclude the transit windows, because a deep, frequent transit produces its own periodogram peak.</li>"
-                "<li>For each survivor the period, epoch and depth are recorded with a hash before the test. A test is blind when none of the star's sector 27–55 data had been downloaded by then. A recovery must beat 30 control periods and keep one ephemeris across both data sets.</li>"
-                "<li>Difference images locate the source for signals that recur.</li></ul>")
-    page("survey-v2.html", "Survey v2.2", "".join(body), out)
-    S["v2"] = {"n": n, "rec": len(rec), "blind": nb, "fa": vs.set_index("version").per1000["v2.2"]}
+    ns = [int(x) for b in range(len(V2_BANDS)) for x in grid[f"n{b}"]]
+    named = grid.rename(columns={**{f"b{b}": f"recovered {l}" for b, (_, _, l) in enumerate(V2_BANDS)}, **{f"n{b}": f"injected {l}" for b, (_, _, l) in enumerate(V2_BANDS)}})
+    g2 = grid.set_index("rp")
+    lists = stars.groupby("sample").agg(stars=("tic", "size"), sectors=("n_sectors", "median")).reset_index()
+    msec = lists.set_index("sample").sectors
+    body.append(f"<p>{prose_int(len(inj))} artificial transits were added to real light curves of main-list stars, and the table gives the fraction that the search and its checks kept. "
+                f"Most planets of twice Earth's size on orbits under 3 days are found. Most planets of Earth's size are missed. "
+                f"Large planets on orbits under a day ({g2.b0[3.0]:.2f} at 3 R⊕) are often rejected by the checks, because deep, frequent dips resemble eclipsing binaries or starspots.</p>")
+    body.append(Table(grid, [("rp", "Radius", "R⊕", "num", 1)] + [(f"b{b}", l, "", "num", 2) for b, (_, _, l) in enumerate(V2_BANDS)],
+                      desc=f"fraction recovered by orbital period; main-list stars only, {min(ns)}–{max(ns)} artificial transits per cell; orbits of 20–25 d were searched and not tested",
+                      csv=tbl_csv(named, out, "survey_v2_sensitivity.csv")).html())
+    body.append(f"<p>The extension lists have fewer sectors per star (median {msec['extension 1']:.0f} and {msec['extension 2']:.0f}, against {msec['main list']:.0f}), so the search finds less there.</p>")
+    body.append(h2(f"From {prose_int(n)} stars to {word(k)} signals"))
+    vet = vet.copy()
+    vet["verdict"] = vet["class"].map(V2_CLASS).fillna(vet["class"])
+    counts = vet.verdict.value_counts()
+    sent = counts.pop("sent to the held-out test")
+    steps = pd.DataFrame([("Stars searched", n), ("Repeating dips with at least 3 transits", len(vet))]
+                         + [(f"rejected: {a}", b) for a, b in counts.items()]
+                         + [("Tested against older data", sent), ("dip present at the predicted times", k), ("dip absent", nfail), ("no usable older data", nopen)], columns=["step", "count"])
+    if sent != len(hold):
+        raise SystemExit("vetting and held-out counts disagree")
+    body.append(Table(steps, [("step", "Step", "", "text", 0), ("count", "Number", "", "int", 0)], desc="in the order of the search",
+                      csv=tbl_csv(steps, out, "survey_v2_verdicts.csv")).html())
+    body.append(h2("How often it is fooled"))
+    bad = V["null"][V["null"].outcome == "crossing"].tic.nunique()
+    lo, hi = binomial_interval(bad, V["n_null"])
+    rate = 1000 * bad / V["n_null"]
+    body.append(f"<p>Turned upside down, a light curve contains no transits, so every signal found in it is false. In {prose_int(V['n_null'])} upside-down light curves, "
+                f"none of them used to choose the settings, {word(bad)} stars gave a signal that passed all checks: {rate:.1f} per 1,000 stars (95% range {1000 * lo:.1f}–{1000 * hi:.1f}). "
+                f"At that rate about {rate * n / 1000:.0f} false alarms are expected among {prose_int(n)} stars. The test against older data exists to remove them.</p>")
+    body.append(h2("How the search works"))
+    body.append("<ul><li>Each star's light curve is folded at hundreds of thousands of trial periods, and the best repeating dip is kept.</li>"
+                "<li>Two versions of each light curve are searched: one with starspot modulation removed and one without.</li>"
+                "<li>Checks look for a second eclipse, alternating depths, a wave-like shape, official TESS-SPOC detections, and eclipsing binaries among neighbouring stars.</li>"
+                "<li>For each survivor the period, timing and depth are recorded before the test against older data. To pass, the dip must beat 30 false periods and keep one timing across both data sets.</li>"
+                "<li>Images taken during and outside the dips show which star loses light.</li></ul>"
+                '<p>Details are in <a href="methods.html">Methods</a>.</p>')
+    body.append(h2("Star lists"))
+    body.append(Table(lists, [("sample", "List", "", "text", 0), ("stars", "Stars", "", "int", 0), ("sectors", "Median sectors", "", "num", 0)],
+                      desc="the main list holds the stars where a small planet is easiest to see; the extensions add stars with weaker or shorter data",
+                      csv="survey_v2_stars.csv").html())
+    page("survey-v2.html", "Main survey", "".join(body), out)
+    a = rec[rec.tic == 264003924]
+    S["v2_264"] = a.iloc[0].to_dict() if len(a) else None
+    S["v2"] = {"n": n, "k": k, "ncand": ncand, "fa": rate, "falo": 1000 * lo, "fahi": 1000 * hi, "grid": g2, "version": V2_VERSION}
+
+
+GLOSSARY = [
+    ("TESS", "NASA satellite that measures the brightness of stars across the sky."),
+    ("Sector", "One TESS observing block of about 27 days on one patch of sky."),
+    ("Light curve", "A star's brightness over time."),
+    ("Transit", "The dip in brightness when a planet crosses in front of its star."),
+    ("Red dwarf, M dwarf", "A small, cool star. Most stars near the Sun are red dwarfs."),
+    ("TIC number", "A star's number in the TESS Input Catalog. The suffix .01 marks the first signal on that star."),
+    ("Candidate", "A signal that looks like a planet and has not been confirmed."),
+    ("Confirmed or validated planet", "Confirmed by other measurements, or shown statistically to be almost certainly a planet."),
+    ("TOI, CTOI", "A signal on the official TESS list, and one submitted by the community."),
+    ("SPOC, TESS-SPOC", "NASA's processing of TESS data, and its version for the full-frame images."),
+    ("TCE", "A signal that the official processing flags automatically."),
+    ("FFI, 2-min data", "Full-frame images of the whole field, and faster measurements of selected stars."),
+    ("Period (P)", "The time for one orbit, in days (d) or hours (h)."),
+    ("Depth, ppm", "How much light is lost, in parts per million. 1,000 ppm is 0.1%."),
+    ("R⊕", "Earth's radius."),
+    ("T14, BTJD", "The duration of a transit, and the TESS day count used for times (BJD − 2457000)."),
+    ("Tmag", "Brightness in the TESS band, in magnitudes. A larger number is a fainter star."),
+    ("SNR", "Signal-to-noise ratio: the strength of the dip compared with the noise."),
+    ("SDE", "Signal detection efficiency: how far the best period stands out from all other periods tried."),
+    ("Eclipsing binary (EB)", "Two stars that eclipse each other. The most common impostor."),
+    ("Blend", "A dip that comes from another star in the same pixels."),
+    ("Centroid test, offset", "Checks which star the lost light comes from. An offset above 3σ points to another star."),
+    ("Spot modulation, rotation", "Brightness changes as a spotted star turns."),
+    ("Vetting", "The checks that reject impostors."),
+    ("Injection and recovery", "Adding artificial transits to real data to count how many are found."),
+    ("Inverted light curve", "Data turned upside down, so that any transit found in it is false."),
+    ("Held-out data, blind test", "Data kept out of the search, and a test on data that had not been seen."),
+    ("FPP, NFPP", "The calculated chance that a signal is something other than a planet on this star, and that it comes from a known nearby star."),
+    ("Ultra-short period (USP)", "An orbit of less than a day."),
+    ("Rubin, LSST", "The Rubin Observatory in Chile and its sky survey, which separates stars that TESS sees as one."),
+]
+COLUMNS = [
+    ("tic, source_id", "TESS Input Catalog and Gaia DR3 numbers of the star"),
+    ("ra, dec", "position in degrees"), ("tmag, rstar, mstar", "TESS magnitude; radius and mass in solar units"),
+    ("n_sectors, n_transits", "sectors searched; transits with data"),
+    ("contratio", "light from neighbouring stars divided by the light of the star (TIC)"),
+    ("snr15_dil", "expected SNR of a 1.5 R⊕ planet on a 3-day orbit, neighbouring light included"),
+    ("joint_P, joint_T0", "period (d) and transit time (BTJD) fitted to the searched and older data together"),
+    ("joint_dur_h, joint_depth_ppm", "duration (h) and depth (ppm) of that fit"), ("rp, rp_ref_earth", "planet radius in Earth radii"),
+    ("window_snr, control_max", "SNR in the older data at the predicted period, and the best value of 30 false periods"),
+    ("blind_first", "true if the older data had not been downloaded when the first prediction was recorded"),
+    ("z_target", "distance of the dip from the star, in units of its uncertainty"),
+    ("dt_min", "difference from the published transit times, in minutes"),
+    ("oe_sigma, sec_sigma", "difference between odd and even transits, and depth of a second eclipse, in σ"),
+    ("sample", "star list: main list, extension 1 or extension 2"),
+]
+
+
+def page_glossary(S, out):
+    body = ["<h1>Glossary</h1>", kv([(a, esc(b)) for a, b in GLOSSARY], tid="glossary"), h2("Columns in the data files"),
+            kv([(a, esc(b)) for a, b in COLUMNS], tid="columns")]
+    page("glossary.html", "Glossary", "".join(body), out)
+
+
+FILE_GROUPS = [("Main survey", "survey_v2_"), ("TIC 264003924", "tic264003924_"), ("Earlier: M dwarfs", "mdwarf_"), ("Earlier: short orbits", "usp_pilot_"),
+               ("Earlier: Sector 61", "sector61_"), ("Rubin and TESS", "rubin_"), ("Methods", "methods_"), ("Methods", "site_")]
+FILES_FIRST = ["survey_v2_stars.csv", "survey_v2_recovered.csv", "survey_v2_sensitivity.csv", "mdwarf_detections_vetted.csv", "sector61_detections.csv"]
 
 
 def page_index(S, out):
-    fit, rob, tri = S["fit"], S["rob"], S["tri"]
-    cand, pc, inj = S["cand"], S["pilot"], S["rubin_inj"]
-    s = tri["summary"]
-    vc = cand.drop_duplicates("tic")["class"].map(VERDICT).value_counts()
-    rec = pc["calibration"][pc["calibration"].rp == 1.5].groupby("P_h").recovered_exact.mean()
+    v, cand = S["v2"], S["cand"]
+    g = v["grid"]
+    vc = cand.sort_values("snr", ascending=False).drop_duplicates("tic")["class"].map(VERDICT).value_counts()
+    nweak = int(cand.drop_duplicates("tic")["class"].map(VERDICT).eq("candidate (weak)").sum())
+    nstar = cand.tic.nunique()
+    two = 10 * (g.b0[2.0] * g.n0[2.0] + g.b1[2.0] * g.n1[2.0]) / (g.n0[2.0] + g.n1[2.0])
+    kinds = S["rubin_cands"].cand.str.split("-").str[0].value_counts()
+    neb = int(kinds.get("EB", 0))
     rows = pd.DataFrame([
-        {"work": ("TIC 264003924.01", "tic-264003924.html"), "status": "independent detection of a previously reported candidate",
-         "numbers": f"P {rob['ephemeris']['P']:.7f} d (8.04 h); Rp {fit['rp_earth'][1]:.2f} R⊕; with the centroid constraint FPP {s['FPP_centroid'][0]:.3f}, NFPP {s['NFPP_centroid'][0]:.5f} "
-                    f"(NFPP {s['NFPP'][0]:.4f} without); likely planet only with that constraint; not validated; no high-resolution imaging"},
-        {"work": ("M-dwarf FFI search", "m-dwarf-search.html"), "status": f"{prose_int(len(S['sel']))} stars, {cand.tic.nunique()} with detections",
-         "numbers": ", ".join(f"{k} {v}" for k, v in vc.items())},
-        {"work": ("Survey v2.2", "survey-v2.html"), "status": f"{prose_int(S['v2']['n'])} stars; no new candidate",
-         "numbers": f"{S['v2']['rec']} signals recovered in held-out data, all reported earlier by others, {S['v2']['blind']} of them recovered blind; "
-                    f"{S['v2']['fa']:.1f} false alarms per 1,000 fresh stars"},
-        {"work": ("USP pilot (6–24 h)", "usp-pilot.html"), "status": "566 stars; no new candidate",
-         "numbers": "recovery at 1.5 R⊕: " + ", ".join(f"{int(k)} h {v:.2f}" for k, v in rec.items()) + "; "
-                    f"{int(pc['usp_tce_diagnosis'].verdict.str.startswith('spot').sum())} of {len(pc['usp_tce_diagnosis'])} official USP TCEs are spot modulation"},
-        {"work": ("Rubin × TESS", "rubin.html"), "status": f"{prose_int(len(S['rubin_cands']))} TESS candidates; {S['rubin_tests'].cand.nunique()} testable",
-         "numbers": f"no attribution; injected-eclipse recovery {inj[inj.depth == 0.5].p.le(0.01).mean():.2f} at 50% depth (limited by sampling)"},
-        {"work": ("Sector 61 (2-min)", "sector-61.html"), "status": "first run",
-         "numbers": f"{prose_int(len(S['s61_det']))} detections classified, {len(S['s61_cand'])} vetted in detail; completeness from {prose_int(S['s61_comp'].injected.sum())} injections"},
+        {"work": ("Main survey", "survey-v2.html"), "what": f"{prose_int(v['n'])} red dwarfs, orbits of 6 hours to 25 days",
+         "result": f"No new candidate. {word(v['k']).capitalize()} signals recovered in older data, all reported earlier by others"},
+        {"work": ("TIC 264003924", "tic-264003924.html"), "what": "One star in detail",
+         "result": "A possible planet slightly larger than Earth on an 8-hour orbit, first reported by others; unconfirmed"},
+        {"work": ("Rubin and TESS", "rubin.html"), "what": f"{prose_int(len(S['rubin_cands']))} TESS signals ({prose_int(len(S['rubin_cands']) - neb)} on planet-candidate lists, {prose_int(neb)} eclipsing binaries); {S['rubin_tests'].cand.nunique()} testable",
+         "result": "Too little Rubin data so far to say which star causes a dip"},
+        {"work": ("Earlier: M dwarfs", "m-dwarf-search.html"), "what": f"{prose_int(len(S['sel']))} red dwarfs, all included in the main survey",
+         "result": f"{nstar} stars showed a signal: TIC 264003924, {nweak} weak signals, and {nstar - nweak - 1} rejected or already known"},
+        {"work": ("Earlier: short orbits", "usp-pilot.html"), "what": f"{len(S['nov'])} red dwarfs, all included in the main survey", "result": "No new candidate"},
+        {"work": ("Earlier: Sector 61", "sector-61.html"), "what": "10,042 stars of all types, one 27-day block",
+         "result": f"{prose_int(len(S['s61_det']))} detections sorted, {len(S['s61_cand'])} checked in detail"},
     ])
-    body = ["<h1>planet-hunting</h1>",
-            "<p>A GPU transit search of TESS light curves of nearby M dwarfs, with vetting, novelty checks and Rubin cross-checks. "
-            "The results include the false positives and why each was rejected.</p>",
+    body = ["<h1>Searching for planets around nearby red dwarfs</h1>",
+            "<p>NASA's TESS satellite records the brightness of stars. When a planet crosses in front of its star, the star dims slightly, and the dip repeats on every orbit. "
+            f"I searched the TESS data of {prose_int(v['n'])} red dwarfs within 326 light-years (100 parsecs) for such dips, on a home PC.</p>",
+            f'<p><b>No new planet candidate was found.</b> {word(v["k"]).capitalize()} signals passed the checks and appeared again in older TESS data that the search had not used. '
+            f'Other people had already reported all {word(v["k"])}, and they are credited in the <a href="survey-v2.html">main survey</a>. {word(v["ncand"]).capitalize()} are planet candidates: '
+            "they look like planets, and nobody has confirmed them. The other comes from a neighbouring star.</p>",
+            f"<p>In tests with artificial signals, the search found about {round(two)} in 10 planets of twice Earth's size on orbits shorter than 3 days. It missed most planets of Earth's size.</p>",
             h2("Results"),
-            Table(rows, [("work", "Work", "", "link", 0), ("status", "Status", "", "text", 0), ("numbers", "Key numbers", "", "text", 0)],
-                  desc="one line per piece of work", wrap={"numbers", "status"}).html(),
-            h2("Data")]
-    files = sorted((out / "data").glob("*.csv"))
-    meta = pd.DataFrame([{"file": (f.name, f"data/{f.name}"), "contents": DATA_DESC.get(f.name, ""),
-                          "rows": sum(1 for _ in open(f, encoding="utf-8")) - 1, "kb": f.stat().st_size / 1024} for f in files])
-    body.append(Table(meta, [("file", "File", "", "link", 0), ("contents", "Contents", "", "text", 0), ("rows", "Rows", "", "int", 0), ("kb", "Size", "kB", "num", 1)],
+            Table(rows, [("work", "Search", "", "link", 0), ("what", "What was searched", "", "text", 0), ("result", "What came out", "", "text", 0)],
+                  wrap={"what", "result"}).html(),
+            h2("Why red dwarfs, and why search again"),
+            "<p>Red dwarfs are small, so a small planet blocks a larger share of their light. NASA's automatic search of the full-frame images looks only for dips of 2 hours or longer, "
+            "and planets close to red dwarfs often cross faster. Finding a signal a second time, with separate software, makes a real one more credible. "
+            "The star lists, sensitivity and error rates let others see what has been covered.</p>",
+            h2("For exoplanet searchers"),
+            kv([("Data", "TESS-SPOC full-frame light curves, 200 s, sectors 56–86; held-out test in sectors 27–55"),
+                ("Stars", f'{prose_int(v["n"])} M dwarfs within 100 pc without 2-min data, TOI or CTOI (<a href="data/survey_v2_stars.csv">list</a>)'),
+                ("Periods", "0.25–25 d, at least 3 transits, trial durations scaled to the star, 20 min minimum"),
+                ("Recovery, main list", f"2 R⊕: {g.b0[2.0]:.2f} below 1 d, {g.b1[2.0]:.2f} at 1–3 d; 1.4 R⊕: {g.b0[1.4]:.2f} below 1 d; 1 R⊕: {g.b0[1.0]:.2f} below 1 d"),
+                ("False alarms", f"{v['fa']:.1f} per 1,000 stars before the held-out test (95% {v['falo']:.1f}–{v['fahi']:.1f})"),
+                ("Reuse", f'tables CC BY 4.0; <a href="{REPO}/blob/main/CITATION.cff">citation</a>; the search code is not public')]),
+            '<p>Terms and column names are defined in the <a href="glossary.html">glossary</a>. Errors found and fixed are listed in <a href="methods.html">Methods</a>.</p>',
+            h2("Data files")]
+    files = sorted((out / "data").glob("*.csv"), key=lambda f: (FILES_FIRST.index(f.name) if f.name in FILES_FIRST else 99, f.name))
+    order = {a: i for i, (a, _) in enumerate(FILE_GROUPS)}
+    meta = []
+    for f in files:
+        grp = next((a for a, pre in FILE_GROUPS if f.name.startswith(pre)), None)
+        if grp is None or f.name not in DATA_DESC:
+            raise SystemExit(f"{f.name}: no group or description")
+        meta.append({"group": grp, "file": (f.name, f"data/{f.name}"), "contents": DATA_DESC[f.name],
+                     "rows": sum(1 for _ in open(f, encoding="utf-8")) - 1, "kb": f.stat().st_size / 1024})
+    meta = pd.DataFrame(sorted(meta, key=lambda m: order[m["group"]]))
+    body.append(Table(meta, [("group", "Search", "", "text", 0), ("file", "File", "", "link", 0), ("contents", "Contents", "", "text", 0), ("rows", "Rows", "", "int", 0), ("kb", "Size", "kB", "num", 1)],
                       desc="CSV, UTF-8").html())
     body.append("<p class='dim'>Periods in days unless the header unit is h; times in BTJD = BJD_TDB − 2457000; depths in ppm; planet radii in Earth radii, stellar radii in solar radii.</p>")
-    page("index.html", "Summary", "".join(body), out)
+    page("index.html", "Overview", "".join(body), out)
 
 
 def privacy_check(out):
@@ -1081,13 +1250,14 @@ def main():
     (out / "site.css").write_text(CSS.strip() + "\n", encoding="utf-8")
     (out / "site.js").write_text(JS.strip() + "\n", encoding="utf-8")
     S = load(src)
+    page_v2(S, out)
     page_tic(S, out)
     page_mdwarf(S, out)
     page_pilot(S, out)
     page_rubin(S, out)
     page_s61(S, out)
     page_methods(S, out)
-    page_v2(S, out)
+    page_glossary(S, out)
     page_index(S, out)          # last: lists the data files
     privacy_check(out)
     print("built:", sorted(p.name for p in out.glob("*.html")), len(list((out / "data").glob("*.csv"))), "csv")
