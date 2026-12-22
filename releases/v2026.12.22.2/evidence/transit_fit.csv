@@ -1,0 +1,15 @@
+parameter,unit,value,plus,minus
+Period,d,0.90366632,1.89e-06,1.81e-06
+Mid-transit time (BTJD = BJD_TDB - 2457000),d,2785.6686,0.0012,0.00114
+Planet/star radius ratio,,0.030216613,0.00159,0.00157
+Impact parameter,,0.26632201,0.173,0.176
+Scaled semi-major axis a/R*,,6.6516773,0.269,0.269
+Stellar density (prior from M* and R*),g/cm3,6.8173841,0.861,0.793
+Planet radius,R_Earth,1.4902831,0.0912,0.0881
+Depth (Rp/R*)^2,ppm,913.04372,98.5,92.4
+Duration T14,h,1.0265689,0.0448,0.0518
+Inclination,deg,87.716778,1.52,1.57
+"Equilibrium temperature, zero albedo",K,925.32265,19.3,18.2
+Insolation,S_Earth,122.16134,10.5,9.31
+Semi-major axis,AU,0.013979642,0.000714,0.000676
+"Fit/expected stellar density, density left free",,0.77127827,0.397,0.523

@@ -1,0 +1,5 @@
+{
+ "FPP_neighbours_excluded": 0.03415945187038123,
+ "scatter": 0.0006568342114965273,
+ "note": "TRICERATOPS scenario probabilities with all nearby-star scenarios removed: every Gaia neighbour able to cause the dip is excluded"
+}

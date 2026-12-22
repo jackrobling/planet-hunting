@@ -1,0 +1,143 @@
+{
+ "version": "v2026.12.22.2",
+ "runs": [
+  {
+   "run_id": "tic154904433-candidate-r2",
+   "manifest_sha256": "d275c89c23461a830d2e7eba2fac8f1b113f5ddf1fe0821b708e02e0fbe98b15"
+  }
+ ],
+ "supplements": [
+  {
+   "path": "evidence/check_signal.py",
+   "sha256": "56a895de515d85689884d505c9c708c00fa64099e1e206ac89386c1be5c96399"
+  },
+  {
+   "path": "evidence/depth_by_sector.csv",
+   "sha256": "027ceff31f89504421bd97dc1f909dd011e267cafdf99305d17b1591d7e6b2f4"
+  },
+  {
+   "path": "evidence/fig1_folded.png",
+   "sha256": "a75bea2087000ce054f9d3131189cad5b9042a69a038e47ee705cf7446f2545e"
+  },
+  {
+   "path": "evidence/fig2_three_data_sets.png",
+   "sha256": "66505f9dc068f94efbb0ade37e7b37bbe29eb8d3d75c90308125e7ca8b68fcc2"
+  },
+  {
+   "path": "evidence/fig3_depth_by_sector.png",
+   "sha256": "abee92eef0d6206bb03a82e49ae97f26f48a5a686bc27929d00043773e7aab0e"
+  },
+  {
+   "path": "evidence/fig4_registered_test.png",
+   "sha256": "78faef65376241a51582012e2988414d6505521679c9d07e7b1cd4e1417c89ee"
+  },
+  {
+   "path": "evidence/fig5_position.png",
+   "sha256": "11f4d96f07ae5d363ad168938985cee5d9ef7bcb03017a8f8b24b61b895b6ca9"
+  },
+  {
+   "path": "evidence/fig6_pixel_test.png",
+   "sha256": "03b21fc17d1271c5e1885cb9506936f4644cf1aaad0255d1a146ccf9d84926ea"
+  },
+  {
+   "path": "evidence/lightcurve.csv.gz",
+   "sha256": "c57f216011f88f63ae5ccdbe5f153eec6333d22af1d6ac9c08b0f874debf67dd"
+  },
+  {
+   "path": "evidence/neighbours.csv",
+   "sha256": "d89d6f563b24abd0a1b1c4f147ec8feb1f0d5810f4891eaaafe4b556c9357cea"
+  },
+  {
+   "path": "evidence/odd_even_secondary.csv",
+   "sha256": "d94f2df00768f4b07580d51f47cae913898e7aa7e9af5e7898f1fb5aeb6a3016"
+  },
+  {
+   "path": "evidence/pixel_test_free_positions.csv",
+   "sha256": "1ae2db3496cfc7ae86a259cc0ccca4ac366d3ac0c843c6fcbac8dd5dca37da60"
+  },
+  {
+   "path": "evidence/pixel_test_images.csv",
+   "sha256": "c278209adede2e6258e33c45349817b6db80a6e5f67a133ec3d56a22dc2927ab"
+  },
+  {
+   "path": "evidence/pixel_test_map.csv",
+   "sha256": "f1b7472ab49e22ebfa40d422b9eb342d87cd0137f97aa76a789a15653a13c194"
+  },
+  {
+   "path": "evidence/pixel_test_validation.csv",
+   "sha256": "fd169b4e5208111969f14e2232cdf700facbc0699156c99758d917224f5466f4"
+  },
+  {
+   "path": "evidence/position_by_sector.csv",
+   "sha256": "35080f6968758b64dab73bb7e184e9611b838afdae130db1e0a5e9f8b5797ba6"
+  },
+  {
+   "path": "evidence/position_fit.json",
+   "sha256": "b81b32f51d047de9ff4fc8f1d9ad04432a05ae7703a7e8ef41ca1d6a444ae875"
+  },
+  {
+   "path": "evidence/position_fit_update.json",
+   "sha256": "5f9fed0c8862f88aa8a66141d378211f8a9a7338adf3d9221aaab9f6cb46e923"
+  },
+  {
+   "path": "evidence/registered_test_controls.csv",
+   "sha256": "687271825e1292cf99bc2a148a451b387fe8b365fc7918a3e8c54ac75efbc4f4"
+  },
+  {
+   "path": "evidence/registration_blind_test.json",
+   "sha256": "ef915bcf2e5ba8b919aaa92d4933a32898ed54203328ce91f5dd3eb050f26700"
+  },
+  {
+   "path": "evidence/registration_pixel_test.json",
+   "sha256": "45f831e49a32fc5ebadb74b2082f89d62b76007bf35ea4cc7c4673aca0e983bd"
+  },
+  {
+   "path": "evidence/registration_third_test.json",
+   "sha256": "60fdbb843c327b7f35cf596776c5746c9f6d1d88a4e7c3d3640a462fb00d3f61"
+  },
+  {
+   "path": "evidence/result_blind_test.json",
+   "sha256": "3dc54be851076543eac0fa96f74ff54ccbc67312da804895449e114af80956dc"
+  },
+  {
+   "path": "evidence/result_pixel_test.json",
+   "sha256": "109284d4f7096f7a84d3825ab7adea8ef73561020c4fc1fba590a886b7917aca"
+  },
+  {
+   "path": "evidence/result_third_test.json",
+   "sha256": "29f99c3f4d760e73791e38a7cc454b7ceaee7438646df6c5a0b50b9aa441c68e"
+  },
+  {
+   "path": "evidence/transit_fit.csv",
+   "sha256": "726d538df6d9e142f19d193a05c5732d8bf318aaa52937ece32939a829c4b2ef"
+  },
+  {
+   "path": "evidence/transit_fit_posterior_sample.csv",
+   "sha256": "2b317b8b3b9f313bbf297e95aa2e33e53045f0dc36dc05cdae37c43e3708db46"
+  },
+  {
+   "path": "evidence/transits_observed.csv",
+   "sha256": "d8cc14bfce92af205aacc0d863d5d86c20ab6596e39fc605d7f0a2af12399a91"
+  },
+  {
+   "path": "evidence/transits_predicted_2027.csv",
+   "sha256": "578247aafafc0df38d6a9f0a95359f17a9c6bc9e9b41df0a26b8941e4d222efb"
+  },
+  {
+   "path": "evidence/triceratops_neighbours_excluded.json",
+   "sha256": "f414b7a112dcc9a732fbddb0d4454cb9f46c81fe862b73c62ae9b3010f0838ca"
+  },
+  {
+   "path": "evidence/triceratops_scenarios.csv",
+   "sha256": "86359e761644fee23b222f4306561ed49e0afcdd338d14855c24e246ddeef6bc"
+  },
+  {
+   "path": "evidence/triceratops_summary.json",
+   "sha256": "fa345366c42bb11d9618455edc5c0320f159a73403726b740006b93e4244065d"
+  },
+  {
+   "path": "README.md",
+   "sha256": "39b8aea19b22beba96a9f037087cf49ad9aeec02f8286c53aaafc4a19d57ddbf"
+  }
+ ]
+}

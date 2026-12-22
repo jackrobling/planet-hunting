@@ -9,3 +9,5 @@
 /releases/*
 !/releases/v2026.12.22.1/
 !/releases/v2026.12.22.1/**
+!/releases/v2026.12.22.2/
+!/releases/v2026.12.22.2/**
