@@ -1,0 +1,40 @@
+{
+  "limitations": "Discovery SNR 7.33 is just above the threshold of 7.3. Earlier versions of the search measured 7.27 and passed it over; version 2.4, which weights sectors by noise, was adopted for other reasons and before this signal was seen. The registrations are dated by this project's own records until this release. No ground-based follow-up. Not statistically validated.",
+  "methods_version": "pipeline-v2.4 (search and blind test); follow-up fit and registered test of 2026-12-22",
+  "run_date": "2026-12-22",
+  "run_id": "tic154904433-candidate",
+  "run_status": "complete",
+  "schema_version": 1,
+  "selection": "One signal of 18 that reached the held-out test in a search of 6,138 M dwarfs on 2026-12-22 (run v24-20261222-140754).",
+  "software_version": "Python 3.13.12; cupy-cuda12x 14.3.0; numpy 2.5.5; pandas 2.3.3; astropy 8.0.3",
+  "tables": {
+    "controls": {
+      "note": "",
+      "status": "complete"
+    },
+    "holdout": {
+      "note": "",
+      "status": "complete"
+    },
+    "localization": {
+      "note": "",
+      "status": "complete"
+    },
+    "novelty": {
+      "note": "No earlier report found in these sources. The NEMESIS II table is not public.",
+      "status": "partial"
+    },
+    "observations": {
+      "note": "Sectors 19, 20, 25 and 26 (split control) are the registered third test, never used in the search or the held-out test. The tp files are target pixels.",
+      "status": "complete"
+    },
+    "signals": {
+      "note": "SNR is the square root of the chi-square improvement of the 12-sector transit fit; SDE applies to the discovery search only.",
+      "status": "complete"
+    },
+    "targets": {
+      "note": "",
+      "status": "complete"
+    }
+  }
+}

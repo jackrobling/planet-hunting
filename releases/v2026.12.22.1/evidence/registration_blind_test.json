@@ -1,0 +1,22 @@
+{
+ "registered_utc": "2026-12-22T20:44:21+00:00",
+ "protocol": "2",
+ "method": "pipeline-v2.4",
+ "run_id": "v24-20261222-140754",
+ "code_rev": "b260a995637abbc43bc66e816b71b854eff1c9b0",
+ "signal_id": "v24-20261222-140754-154904433-h1",
+ "tic": 154904433,
+ "stream": "prewhitened",
+ "P": 0.9036618520421056,
+ "T0": 2912.183684101365,
+ "dur_h": 0.9073272280767557,
+ "depth_ppm": 998.2985413973743,
+ "snr": 7.325902998521819,
+ "sde": 9.234358706073788,
+ "discovery_sectors": "59,73,74,79,86",
+ "hold_sectors": "40,47,52",
+ "expected_snr": 5.674620061841197,
+ "blind": true,
+ "preexisting_holdout_files": 0,
+ "in_protocol1_study": false
+}

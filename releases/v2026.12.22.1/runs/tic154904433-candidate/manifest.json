@@ -1,0 +1,46 @@
+{
+  "files": {
+    "controls.csv": {
+      "bytes": 356535,
+      "rows": 2000,
+      "sha256": "829a834884ddbd61cfc504966ddd3c6eaeb689d28be418b264e0f8a2acf7c7ba"
+    },
+    "holdout.csv": {
+      "bytes": 762,
+      "rows": 2,
+      "sha256": "c1f028e689dda7ac6363c80cd3433b2bd2604a8fb3cf927e62ee641f31bcff08"
+    },
+    "localization.csv": {
+      "bytes": 612,
+      "rows": 1,
+      "sha256": "d911bb67cad2ff9fbd85244d906e7e237b704e13944d5c862772d3c85c5b0656"
+    },
+    "novelty.csv": {
+      "bytes": 2102,
+      "rows": 13,
+      "sha256": "7ff89e96ce9f82820b8b19568e158eb0c428f5ba41c0f69dc7fa6bedb6ebfe72"
+    },
+    "observations.csv": {
+      "bytes": 6029,
+      "rows": 20,
+      "sha256": "7497624c17ac6baee48bbf621d43fb02106c7065f8419c750348d71043eda46a"
+    },
+    "run.json": {
+      "bytes": 1756,
+      "sha256": "5e7a1a90d1db1afda995882e07052827dc9212432612a67a65740338d8980bdd"
+    },
+    "signals.csv": {
+      "bytes": 406,
+      "rows": 1,
+      "sha256": "75b43791f47d5fdd35815ec8d576bb4d7bf0010582ba25b5216da8f992ae515d"
+    },
+    "targets.csv": {
+      "bytes": 200,
+      "rows": 1,
+      "sha256": "022953badd2c5e59cebb9a8bc8dc7303e59c06b6dea30fa5b7f7c4bc75d83a18"
+    }
+  },
+  "review_status": "unreviewed",
+  "run_id": "tic154904433-candidate",
+  "schema_version": 1
+}

@@ -5,7 +5,7 @@ When my office is cold and the sky is clear for solar I use my PC as a space hea
 
 NASA's TESS satellite records the brightness of stars. When a planet crosses in front of its star, the star dims slightly, and the dip repeats on every orbit. I searched the TESS data of 6,138 red dwarfs within 326 light-years for such dips, on a home PC.
 
-**No new planet candidate was found.** Five signals passed the checks and appeared again in older data that the search had not used. Other people had already reported all five, and they are credited in the [main survey](https://jackrobling.github.io/planet-hunting/survey-v2.html).
+**One new planet candidate was found: [TIC 154904433.01](releases/v2026.12.22.1/README.md)**, about 1.5 times the size of Earth, on a 21.7-hour orbit around a red dwarf 294 light-years away. It has not been confirmed. No earlier report was found on 22 December 2026. The search also recovered signals that other people had already reported; they are credited in the [main survey](https://jackrobling.github.io/planet-hunting/survey-v2.html).
 
 | Page | Contents |
 |---|---|
@@ -30,7 +30,7 @@ This repository hosts the public results, methods and selected data tables. The 
 
 ## Reusing the research
 
-The survey is intended to be independently checked and reused. Use the [data dictionary](DATA_DICTIONARY.md) for the versioned exchange format, [publication and corrections policy](PUBLICATION.md) for provenance and limitations, and [CITATION.cff](CITATION.cff) to cite the project. There is no numbered release yet; [releases](https://github.com/jackrobling/planet-hunting/releases) will hold reviewed snapshots. The website tables use their own columns, defined in the [glossary](https://jackrobling.github.io/planet-hunting/glossary.html).
+The survey is intended to be independently checked and reused. Use the [data dictionary](DATA_DICTIONARY.md) for the versioned exchange format, [publication and corrections policy](PUBLICATION.md) for provenance and limitations, and [CITATION.cff](CITATION.cff) to cite the project. Reviewed snapshots are in [releases](https://github.com/jackrobling/planet-hunting/releases) and in the `releases` folder, and `verify_release.py` checks their files. The website tables use their own columns, defined in the [glossary](https://jackrobling.github.io/planet-hunting/glossary.html).
 
 The catalogue preserves negative results, weak signals, known recoveries and suspected contaminants alongside candidate leads. Absence of a catalog match is bounded by the searches recorded; a detected or recovered event is not a validated planet. Version-specific release notes should identify data products, scientific method revisions, coverage gaps and any change in interpretation.
 

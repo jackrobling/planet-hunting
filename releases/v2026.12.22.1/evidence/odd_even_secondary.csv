@@ -1,0 +1,7 @@
+test,depth_ppm,depth_err_ppm
+all transits,725.0,75.0
+odd transits,710.0,107.0
+even transits,740.0,107.0
+"phase 0.5 (second eclipse, or true period P/2)",-110.0,75.0
+phase 0.25,-37.0,76.0
+phase 0.75,114.0,75.0

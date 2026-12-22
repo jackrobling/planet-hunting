@@ -1,0 +1,2 @@
+# Released files keep their exact bytes: their SHA-256 values are published.
+releases/** -text
