@@ -1,10 +1,15 @@
-verdict,signals
-below the detection floor,535
-eclipsing binary (two eclipses),453
-"rejected (shape, odd/even, few events)",140
-known official TCE,38
-neighbouring eclipsing binary,18
-sent to the held-out test,12
-spacecraft systematic,11
-stellar variability,6
-possible neighbouring variable,1
+step,count
+Stars searched,6138
+Repeating dips with at least 3 transits,1215
+rejected: too weak,537
+rejected: eclipsing binary (two eclipses),439
+"rejected: odd shape, alternating depths or too few events",135
+rejected: neighbouring eclipsing binary,36
+rejected: known official TCE,36
+rejected: spacecraft systematic,13
+rejected: stellar variability,6
+rejected: possible neighbouring variable,1
+Tested against older data,12
+dip confirmed at the predicted times,5
+dip not confirmed,6
+no usable older data,1

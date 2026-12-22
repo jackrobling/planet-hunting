@@ -1079,7 +1079,7 @@ def page_v2(S, out):
     sent = counts.pop("sent to the held-out test")
     steps = pd.DataFrame([("Stars searched", n), ("Repeating dips with at least 3 transits", len(vet))]
                          + [(f"rejected: {a}", b) for a, b in counts.items()]
-                         + [("Tested against older data", sent), ("dip present at the predicted times", k), ("dip absent", nfail), ("no usable older data", nopen)], columns=["step", "count"])
+                         + [("Tested against older data", sent), ("dip confirmed at the predicted times", k), ("dip not confirmed", nfail), ("no usable older data", nopen)], columns=["step", "count"])
     if sent != len(hold):
         raise SystemExit("vetting and held-out counts disagree")
     body.append(Table(steps, [("step", "Step", "", "text", 0), ("count", "Number", "", "int", 0)], desc="in the order of the search",
