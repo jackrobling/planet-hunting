@@ -5,14 +5,14 @@ When my office is cold and the sky is clear for solar I use my PC as a space hea
 
 Archived at Zenodo: [doi:10.5281/zenodo.25547464](https://doi.org/10.5281/zenodo.25547464) (always the latest version)
 
-NASA's TESS satellite records the brightness of stars. When a planet crosses in front of its star, the star dims slightly, and the dip repeats on every orbit. I searched the TESS data of 6,138 red dwarfs within 326 light-years for such dips, on a home PC.
+NASA's TESS satellite records the brightness of stars. When a planet crosses in front of its star, the star dims slightly, and the dip repeats on every orbit. I searched the TESS data of 7,335 red dwarfs within 326 light-years for such dips, on a home PC.
 
 **One planet candidate was found that, as far as we know, nobody had proposed before: [TIC 154904433.01](releases/v2026.12.22.4/README.md)**, about 1.5 times the size of Earth, on a 21.7-hour orbit around a red dwarf 294 light-years away. It has not been confirmed. Eumemic's automated search had detected the same signal earlier (8 October 2026) and rejected it on one of 17 tests; the first versions of this page missed that. The search also recovered signals that other people had already reported; they are credited in the [main survey](https://jackrobling.github.io/planet-hunting/survey-v2.html).
 
 | Page | Contents |
 |---|---|
 | [Overview](https://jackrobling.github.io/planet-hunting/) | What was searched and what came out; all CSV downloads |
-| [Main survey](https://jackrobling.github.io/planet-hunting/survey-v2.html) | 6,138 nearby red dwarfs: signals, sensitivity, false-alarm rate, star list |
+| [Main survey](https://jackrobling.github.io/planet-hunting/survey-v2.html) | 7,335 nearby red dwarfs: signals, sensitivity, false-alarm rate, star list |
 | [TIC 264003924](https://jackrobling.github.io/planet-hunting/tic-264003924.html) | Independent detection and vetting of a previously reported 8-hour candidate |
 | [Rubin and TESS](https://jackrobling.github.io/planet-hunting/rubin.html) | Rubin alerts used to identify which star in a TESS aperture makes the dip |
 | [Earlier: M dwarfs](https://jackrobling.github.io/planet-hunting/m-dwarf-search.html) | 1,089 nearby red dwarfs; every detection with its verdict and reasons |
