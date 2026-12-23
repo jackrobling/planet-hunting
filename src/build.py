@@ -791,7 +791,7 @@ def page_methods(S, out):
         q, kbad = cmp_inj[cmp_inj.version == v], cmp_null[(cmp_null.version == v) & (cmp_null.outcome == "crossing")].tic.nunique()
         rows.append({"version": v, "recovery": 100 * q.ok.mean(), "long": 100 * q[q.period_d > 10].ok.mean(), "stars": kbad, "per1000": 1000 * kbad / cmp_n})
     vs = pd.DataFrame(rows)
-    i3, n3, m3 = load_study(S["src"], V2_STUDY)
+    i3, n3, m3 = load_study(S["src"], "tuning-t20261222v23")
     ok = i3.pivot(index="tic", columns="version", values="ok") if i3.tic.is_unique else i3.assign(k=i3.control_id.str.extract(r"(inj\d+)")[0]).pivot(index="k", columns="version", values="ok")
     body = ["<h1>Methods</h1>",
             "<ol><li>Download the light curves and remove slow changes in brightness.</li><li>Fold each light curve at every trial period and keep the best repeating dip.</li>"
@@ -800,8 +800,9 @@ def page_methods(S, out):
             "<p>The search code is not public.</p>",
             h2("Main survey"), kv([
         ("Light curves", "TESS-SPOC full-frame images, 200 s, sectors 56–86, PDCSAP flux, quality = 0; MIT QLP, SAP flux, sectors 87–98 where TESS-SPOC has none; each sector weighted by its noise"),
-        ("Two versions", "6 h running median, with and without starspot modulation removed; a star with no modulation is searched once"),
+        ("Two versions", "running Tukey biweight, 10 h window, flares masked; with and without starspot modulation removed; a star with no modulation is searched once"),
         ("Trial periods", "0.25–25 d; drift over the baseline at most ⅓ of the shortest trial duration, which is at least 20 min; 7 durations scaled to the star"),
+        ("Impostor checks", "second eclipse and odd-even depth measured against the correlated noise of the light curve, and rejected only if they are also a sizeable part of the main dip"),
         ("Detection", "SNR ≥ 7.3, at least 3 transits, and an SDE floor that is higher for long periods and for light curves with spots left in"),
         ("Variability", "a periodogram peak at P/2, P or 2P, with the transit windows removed, rejects a signal only if a sine fits the folded light curve about as well as a box; so does a similar dip in the inverted light curve"),
         ("Held-out test", "sectors 27–55; period, epoch and depth recorded with a hash first; the dip must exceed 30 control periods, agree in depth within 3σ and keep one ephemeris across both data sets"),
@@ -818,6 +819,9 @@ def page_methods(S, out):
         f"with the same number of false alarms. The idea comes from the <a href='https://arxiv.org/abs/2611.21758'>NEMESIS</a> survey.</p>",
         (lambda q: f"<p>Version 2.4 added the QLP sectors and the weights. On {prose_int(int((q[0].version == 'spoc').sum()))} artificial transits in 1,503 stars with QLP data it recovered {int(q[0][q[0].version == 'spoc_qlp'].ok.sum())}, "
                    f"against {int(q[0][q[0].version == 'spoc'].ok.sum())} for version 2.3, with 3 against 4 false alarms in {prose_int(q[2])} stars.</p>")(load_study(S["src"], V2_STUDY4)),
+        (lambda q: f"<p>Version 2.5 changed the removal of slow brightness changes and the impostor checks. On {prose_int(int((q[0].version == 'v2.5').sum()))} artificial transits in stars that no version had used, it recovered {int(q[0][q[0].version == 'v2.5'].ok.sum())}, "
+                   f"against {int(q[0][q[0].version == 'v2.4'].ok.sum())} for version 2.4. In {prose_int(q[2])} upside-down light curves, {q[1][(q[1].version == 'v2.5') & (q[1].outcome == 'crossing')].tic.nunique()} against {q[1][(q[1].version == 'v2.4') & (q[1].outcome == 'crossing')].tic.nunique()} stars gave a false alarm. "
+                   "It masks flares, which can make the upside-down test look better than it is. A second test, with the two halves of every sector exchanged, gave 2 against 3 false alarms in 1,104 stars.</p>")(load_study(S["src"], V2_STUDY)),
         h2("Earlier searches"), kv([
         ("Hardware", "RTX 4070 Ti, CuPy; custom CUDA box-least-squares kernel"),
         ("Kernel", "one block per (light curve, trial frequency); 1,024 phase bins in shared memory, prefix-sum box scan, wrap-around windows; fold phase in double precision"),
@@ -925,11 +929,12 @@ DATA_DESC = {
 
 
 # Main survey campaigns, and the blind first tests of the same signals
-V2_RUNS = ["v24-20261222-140754"]
+V2_RUNS = ["v25-20261223-010439"]
+V2_PREV = "v24-20261222-140754"          # found TIC 154904433.01; also tested TIC 264003924
 V2_FIRST = "v22-20261221-225327"
-V2_LISTS = {1: "main list", 2: "main list", 3: "extension 1", 4: "extension 2"}
-V2_STUDY, V2_VERSION = "tuning-t20261222v23", "v2.3"      # sensitivity on the main list; v2.4 has the same thresholds
-V2_STUDY4, V2_NOW = "tuning-t20261222v24", "2.4"            # QLP sectors: gain and false alarms
+V2_LISTS = {1: "main list", 2: "main list", 3: "extension 1", 4: "extension 2", 5: "extension 3"}
+V2_STUDY, V2_VERSION = "tuning-t20261223v25", "v2.5"      # sensitivity and false alarms, on stars no version was tuned on
+V2_STUDY4, V2_NOW = "tuning-t20261222v24", "2.5"            # QLP sectors: gain of version 2.4 (Methods)
 NEW = 154904433
 RELEASE = REPO + "/tree/v2026.12.22.4/releases/v2026.12.22.4"
 DOI = "10.5281/zenodo.25547464"      # Zenodo: always the latest version
@@ -941,11 +946,13 @@ V2_REPORTS = {
     456905345: ("Eumemic tables, 2026-10-08; as a candidate: Wachter, 2026-11-20", EUM, 3.5917431072917188, 1765.377056498055),      # Wachter: zenodo 24391920
     356199013: ("Goyal, 2026-11-16", "https://zenodo.org/records/24290801", 3.718456, 2855.6521),
     167088080: ("Eumemic tables, 2026-10-08; as a candidate: Goyal, 2026-11-16", EUM, 0.9799488801671568, 1325.5903088319803),      # Goyal: zenodo 24290801
+    372784556: ("Eumemic tables, 2026-10-08, at twice the period; as a candidate: Reckling, 2026-10-26", EUM, None, None),      # Reckling: zenodo 23661563
+    229479346: ("Gathright, 2026-11-28, on a neighbouring star", "https://zenodo.org/records/24621292", None, None),
     167723381: ("Goyal, 2026-11-16", "https://zenodo.org/records/24290801", None, None),
     264003924: ("see its page", "tic-264003924.html", None, None)}
 # localization reused from an earlier campaign where the run's own attempt failed (Gaia archive outage)
 V2_LOC = {264003924: "v21-20261221-121500"}
-V2_OFF = set()
+V2_OFF = {229479346}
 V2_CLASS = {"EB: two eclipses": "eclipsing binary (two eclipses)", "below threshold": "too weak", "flagged": "odd shape, alternating depths or too few events",
             "known FFI TCE": "known official TCE", "known TCE": "known official TCE", "systematic": "spacecraft systematic", "variability": "stellar variability",
             "blend: Gaia EB": "neighbouring eclipsing binary", "blend lead: catalog variable": "possible neighbouring variable",
@@ -997,8 +1004,11 @@ def load_v2(src):
     V["hold"]["z_target"] = pd.to_numeric(pd.Series(z), errors="coerce")
     V["inj"], V["null"], V["n_null"] = load_study(src, V2_STUDY)
     V["inj"] = V["inj"][V["inj"].version == V2_VERSION]
-    V["inj4"], V["null"], V["n_null"] = load_study(src, V2_STUDY4)
-    V["null"] = V["null"][V["null"].version == "spoc_qlp"]
+    V["inj_prev"] = load_study(src, V2_STUDY)[0].query("version == 'v2.4'")
+    V["null"] = V["null"][V["null"].version == V2_VERSION]
+    prev = pd.read_csv(src / "results" / "daily" / V2_PREV / "holdout_v2.csv")
+    V["prev"] = prev[prev.verdict == "recovered"].set_index("tic")
+    V["qlp"] = int(pd.read_csv(src / "review" / f"campaign-{V2_RUNS[0]}" / "observations.csv", usecols=["tic", "product_version"], dtype=str).query("product_version == 'q01'").tic.nunique())
     return V
 
 
@@ -1040,28 +1050,32 @@ def page_v2(S, out):
     vc = hold.verdict.value_counts()
     k = len(rec)
     ncand, nfail, nopen = int((~rec.off).sum()), int(vc.get("not_recovered", 0)), int(vc.get("inadequate_coverage", 0))
-    if ncand != k or NEW not in set(rec.tic) or len(hold) != k + nfail + nopen:
-        raise SystemExit("the opening text assumes one new signal, all on target, and no other outcome")
+    if ncand != k - 1 or NEW in set(rec.tic) or 264003924 in set(hold.tic) or NEW not in V["prev"].index or 264003924 not in V["prev"].index or len(hold) != k + nfail + nopen:
+        raise SystemExit("the opening text assumes no new signal, one off target, and two earlier candidates not tested")
+    sr = pd.read_csv(S["src"] / "results" / "daily" / V2_RUNS[0] / "search_rows.csv").query("tic == @NEW and stream == 'prewhitened'").iloc[0]
     blind = sorted(V["blind"] & set(rec.tic), reverse=True)
     W = lambda x: word(x).capitalize()  # noqa: E731
     body = [f"<h1>Main survey: {prose_int(n)} nearby red dwarfs</h1>",
             f"<p>Version {V2_NOW}, December 2026. The search covered red dwarfs within 100 parsecs (326 light-years) and orbits from 6 hours to 25 days, "
-            f'using TESS images from sectors 56–98 (September 2022 to January 2026). <b>It found one planet candidate that, as far as we know, nobody had proposed before: <a href="tic-154904433.html">TIC 154904433.01</a>.</b> It has not been confirmed.</p>',
+            f"using TESS images from sectors 56–98 (September 2022 to January 2026). It found no new planet candidate.</p>",
+            f'<p>The previous version, 2.4, found one candidate that, as far as we know, nobody had proposed before: <a href="tic-154904433.html">TIC 154904433.01</a>. It has not been confirmed. '
+            f"Version {V2_NOW} finds more planets in tests, but it did not select this one. It measures the same dip just below two of its limits: SNR {sr.snr:.2f}, where 7.3 is needed, and SDE {sr.sde:.2f}, where 9 is needed.</p>",
             f"<p>{W(len(hold))} signals passed the checks for false alarms. Each was then tested against older TESS data, sectors 27–55, that the search had not used: "
             f"the period and timing were written down first, and the older data had to show the dip at the predicted times. "
             f"{W(k)} passed{f', {word(nfail)} failed' if nfail else ''}{f', and {word(nopen)} had no usable older data' if nopen else ''}.</p>",
-            f"<p>Other people had already reported {word(k - 1)} of the {word(k)}. An automated search by Eumemic had also detected the other one, TIC {NEW}, and rejected it. All {word(k)} are planet candidates and none is a confirmed planet. "
-            f"For {', '.join(f'TIC {t}' for t in blind[:-1])} and TIC {blind[-1]} the first test was blind: none of the older data had been downloaded when the prediction was written down, "
-            "and no published report was known here.</p>",
-            "<p>One of those that failed, TIC 372784556, narrowly missed one of the two checks. Reckling (<a href='https://zenodo.org/records/23661563'>2026-10-26</a>) and "
-            "Hoyer (<a href='https://zenodo.org/records/25055686'>2026-12-10</a>) had reported it with the same period, 0.4981 days. "
-            "TIC 167723381 also failed. An earlier version had recovered it, and its dip comes from a neighbouring star, as Goyal had already found.</p>",
+            f"<p>Other people had already reported all {word(k)}. {W(ncand)} are planet candidates and none is a confirmed planet. The dip of TIC 229479346 comes from a fainter star about 32″ away, as Gathright had found. "
+            f"For {', '.join(f'TIC {t}' for t in blind[:-1])} and TIC {blind[-1]} the first test was blind: none of the older data had been downloaded when the prediction was written down.</p>",
+            "<p>TIC 372784556 had narrowly failed in earlier versions. It passed after the older data were cleaned in the same way as the newer data. "
+            "Those older data had been looked at before, so this is not an independent test. "
+            "Reckling (<a href='https://zenodo.org/records/23661563'>2026-10-26</a>) and Hoyer (<a href='https://zenodo.org/records/25055686'>2026-12-10</a>) had reported it with the same period, 0.4981 days.</p>",
+            f'<p><a href="tic-264003924.html">TIC 264003924</a> was not tested in this version because of an error. A rule removes dips whose period is shared by five or more stars, which points to the spacecraft. It counted dips instead of stars, and one other star had three at this period. '
+            "The rule has been corrected since. Version 2.4 had confirmed this dip in the older data.</p>",
             h2(f"The {word(k)} signals")]
     body.append(Table(rec, [("tic", "TIC", "", "int", 0), ("report", "First report found", "", "link", 0), ("joint_P", "Period", "d", "num", 5), ("rp", "Radius", "R⊕", "num", 2),
                             ("source", "Dip comes from", "", "text", 0), ("blind_txt", "Blind test", "", "text", 0), ("joint_depth_ppm", "Depth", "ppm", "num", 0),
                             ("snr", "SNR", "", "num", 1), ("sde", "SDE", "", "num", 1), ("window_snr", "SNR in older data", "", "num", 1),
                             ("control_max", "Best of 30 false periods", "", "num", 1), ("z_target", "Offset", "σ", "num", 1), ("dt_min", "Timing", "min", "num", 1)],
-                      desc="radius if the dip is a planet crossing this star; offset: distance of the dip from the star, in units of its uncertainty; "
+                      desc="radius if the dip is a planet crossing this star; blind test: whether the first test of the signal, in any version, was blind; offset: distance of the dip from the star, in units of its uncertainty; "
                            "timing: difference from the published transit times", csv="survey_v2_recovered.csv").html())
     body.append("<p>A second search with separate software that reaches the same period and transit times makes a signal more credible. "
                 'The author of the first report calls TIC 356199013 the weakest of <a href="https://zenodo.org/records/24848635">four new candidates</a>, because its transit is long for the star.</p>')
@@ -1079,16 +1093,15 @@ def page_v2(S, out):
     g2 = grid.set_index("rp")
     lists = stars.groupby("sample").agg(stars=("tic", "size"), sectors=("n_sectors", "median")).reset_index()
     msec = lists.set_index("sample").sectors
-    body.append(f"<p>{prose_int(len(inj))} artificial transits were added to real light curves of main-list stars, and the table gives the fraction that the search and its checks kept. "
-                f"Most planets of twice Earth's size on orbits under 3 days are found. Most planets of Earth's size are missed. "
-                f"Large planets on orbits under a day ({g2.b0[3.0]:.2f} at 3 R⊕) are often rejected by the checks, because deep, frequent dips resemble eclipsing binaries or starspots.</p>")
+    if min(g2.b0[2.0], g2.b1[2.0]) < 0.6 or max(g2.b0[1.0], g2.b1[1.0]) > 0.2 or min(g2.b0[3.0], g2.b1[3.0], g2.b2[3.0]) < 0.85:
+        raise SystemExit("the sensitivity text disagrees with the table")
+    body.append(f"<p>{prose_int(len(inj))} artificial transits were added to real light curves of {prose_int(inj.tic.nunique())} stars from the main list and extension 3 in which version 2.4 had found no signal, and the table gives the fraction that the search and its checks kept. "
+                f"Most planets of twice Earth's size on orbits under 3 days are found, and nearly all of three times Earth's size on orbits under 10 days. Planets of Earth's size are almost all missed.</p>")
     body.append(Table(grid, [("rp", "Radius", "R⊕", "num", 1)] + [(f"b{b}", l, "", "num", 2) for b, (_, _, l) in enumerate(V2_BANDS)],
-                      desc=f"fraction recovered by orbital period; main-list stars only, {min(ns)}–{max(ns)} artificial transits per cell; orbits of 20–25 d were searched and not tested",
+                      desc=f"fraction recovered by orbital period; {min(ns)}–{max(ns)} artificial transits per cell; orbits of 20–25 d were searched and not tested",
                       csv=tbl_csv(named, out, "survey_v2_sensitivity.csv")).html())
-    a4 = V["inj4"].groupby("version").ok.mean()
-    body.append(f"<p>The table was measured with version 2.3. Version {V2_NOW} keeps its thresholds, weights each sector by its noise, and adds sectors 87–98 from MIT's Quick-Look Pipeline for 1,689 stars. "
-                f"On those stars it recovered {100 * a4['spoc_qlp']:.0f}% of artificial transits, against {100 * a4['spoc']:.0f}% without the new sectors.</p>")
-    body.append(f"<p>The extension lists have fewer sectors per star (median {msec['extension 1']:.0f} and {msec['extension 2']:.0f}, against {msec['main list']:.0f}), so the search finds less there.</p>")
+    body.append(f"<p>On the same artificial transits, version 2.4 recovered {100 * V['inj_prev'].ok.mean():.1f}% and version {V2_NOW} {100 * inj.ok.mean():.1f}%. Neither had been adjusted on these stars.</p>")
+    body.append(f"<p>The extension lists have fewer TESS-SPOC sectors per star (median {msec['extension 1']:.0f}, {msec['extension 2']:.0f} and {msec['extension 3']:.0f}, against {msec['main list']:.0f}), so the search finds less there.</p>")
     body.append(h2(f"From {prose_int(n)} stars to {word(k)} signals"))
     vet = vet.copy()
     vet["verdict"] = vet["class"].map(V2_CLASS).fillna(vet["class"])
@@ -1116,12 +1129,12 @@ def page_v2(S, out):
                 "<li>Images taken during and outside the dips show which star loses light.</li></ul>"
                 '<p>Details are in <a href="methods.html">Methods</a>.</p>')
     body.append(h2("Star lists"))
-    body.append(Table(lists, [("sample", "List", "", "text", 0), ("stars", "Stars", "", "int", 0), ("sectors", "Median sectors", "", "num", 0)],
+    body.append(Table(lists, [("sample", "List", "", "text", 0), ("stars", "Stars", "", "int", 0), ("sectors", "Median TESS-SPOC sectors", "", "num", 0)],
                       desc="the main list holds the stars where a small planet is easiest to see; the extensions add stars with weaker or shorter data",
                       csv="survey_v2_stars.csv").html())
     page("survey-v2.html", "Main survey", "".join(body), out)
-    a = rec[rec.tic == 264003924]
-    S["v2_264"] = a.iloc[0].to_dict() if len(a) else None
+    S["v2_264"] = V["prev"].loc[264003924].to_dict()
+    S["qlp"] = V["qlp"]
     S["v2"] = {"n": n, "k": k, "ncand": ncand, "fa": rate, "falo": 1000 * lo, "fahi": 1000 * hi, "grid": g2, "version": V2_NOW}
 
 
@@ -1253,7 +1266,7 @@ def page_index(S, out):
         {"work": ("TIC 154904433", "tic-154904433.html"), "what": "One star in detail",
          "result": "A new candidate: a possible planet 1.5 times the size of Earth on a 21.7-hour orbit; unconfirmed"},
         {"work": ("Main survey", "survey-v2.html"), "what": f"{prose_int(v['n'])} red dwarfs, orbits of 6 hours to 25 days",
-         "result": f"{word(v['k']).capitalize()} signals recovered in older data: one new candidate and {word(v['k'] - 1)} reported earlier by others"},
+         "result": f"Version 2.4: one new candidate, TIC 154904433.01. Version {v['version']}: {word(v['k'])} signals recovered in older data, all reported earlier by others"},
         {"work": ("TIC 264003924", "tic-264003924.html"), "what": "One star in detail",
          "result": "A possible planet slightly larger than Earth on an 8-hour orbit, first reported by others; unconfirmed"},
         {"work": ("Rubin and TESS", "rubin.html"), "what": f"{prose_int(len(S['rubin_cands']))} TESS signals ({prose_int(len(S['rubin_cands']) - neb)} on planet-candidate lists, {prose_int(neb)} eclipsing binaries); {S['rubin_tests'].cand.nunique()} testable",
@@ -1269,7 +1282,7 @@ def page_index(S, out):
             f"I searched the TESS data of {prose_int(v['n'])} red dwarfs within 326 light-years (100 parsecs) for such dips, on a home PC.</p>",
             f'<p><b>One planet candidate was found that, as far as we know, nobody had proposed before: <a href="tic-154904433.html">TIC 154904433.01</a></b>, about 1.5 times the size of Earth, on a 21.7-hour orbit around a star 294 light-years away. '
             "It looks like a planet, and nobody has confirmed it. Eumemic’s automated search had detected the same signal in October 2026 and rejected it.</p>",
-            f'<p>{word(v["k"] - 1).capitalize()} more candidates were found that other people had already reported. They are credited in the <a href="survey-v2.html">main survey</a>.</p>',
+            f'<p>{word(v["ncand"] + 1).capitalize()} more candidates were found that other people had already reported. They are credited in the <a href="survey-v2.html">main survey</a> and on the page of <a href="tic-264003924.html">TIC 264003924</a>.</p>',
             f"<p>In tests with artificial signals, the search found about {round(two)} in 10 planets of twice Earth's size on orbits shorter than 3 days. It missed most planets of Earth's size.</p>",
             h2("Results"),
             Table(rows, [("work", "Search", "", "link", 0), ("what", "What was searched", "", "text", 0), ("result", "What came out", "", "text", 0)],
@@ -1279,10 +1292,10 @@ def page_index(S, out):
             "and planets close to red dwarfs often cross faster. Finding a signal a second time, with separate software, makes a real one more credible. "
             "The star lists, sensitivity and error rates let others see what has been covered.</p>",
             h2("For exoplanet searchers"),
-            kv([("Data", "TESS-SPOC full-frame light curves, 200 s, sectors 56–86, and QLP light curves of sectors 87–98 for 1,689 stars; held-out test in sectors 27–55"),
+            kv([("Data", f"TESS-SPOC full-frame light curves, 200 s, sectors 56–86, and QLP light curves of sectors 87–98 for {prose_int(S['qlp'])} stars; held-out test in sectors 27–55"),
                 ("Stars", f'{prose_int(v["n"])} M dwarfs within 100 pc without 2-min data, TOI or CTOI (<a href="data/survey_v2_stars.csv">list</a>)'),
                 ("Periods", "0.25–25 d, at least 3 transits, trial durations scaled to the star, 20 min minimum"),
-                ("Recovery, main list", f"2 R⊕: {g.b0[2.0]:.2f} below 1 d, {g.b1[2.0]:.2f} at 1–3 d; 1.4 R⊕: {g.b0[1.4]:.2f} below 1 d; 1 R⊕: {g.b0[1.0]:.2f} below 1 d"),
+                ("Recovery", f"2 R⊕: {g.b0[2.0]:.2f} below 1 d, {g.b1[2.0]:.2f} at 1–3 d; 1.4 R⊕: {g.b0[1.4]:.2f} below 1 d; 1 R⊕: {g.b0[1.0]:.2f} below 1 d"),
                 ("False alarms", f"{v['fa']:.1f} per 1,000 stars before the held-out test (95% {v['falo']:.1f}–{v['fahi']:.1f})"),
                 ("Reuse", f'tables CC BY 4.0; <a href="{REPO}/blob/main/CITATION.cff">citation</a>, <a href="https://doi.org/{DOI}">doi:{DOI}</a>; the search code is not public')]),
             '<p>Terms and column names are defined in the <a href="glossary.html">glossary</a>. Errors found and fixed are listed in <a href="methods.html">Methods</a>.</p>',

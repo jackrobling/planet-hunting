@@ -1,15 +1,15 @@
 step,count
-Stars searched,6138
-Repeating dips with at least 3 transits,1570
-rejected: too weak,710
-rejected: eclipsing binary (two eclipses),496
-"rejected: odd shape, alternating depths or too few events",154
-rejected: spacecraft systematic,81
-rejected: neighbouring eclipsing binary,53
-rejected: known official TCE,40
-rejected: stellar variability,11
-rejected: possible neighbouring variable,7
-Tested against older data,18
+Stars searched,7335
+Repeating dips with at least 3 transits,2815
+rejected: too weak,1478
+rejected: spacecraft systematic,578
+rejected: stellar variability,408
+rejected: known official TCE,197
+rejected: neighbouring eclipsing binary,64
+"rejected: odd shape, alternating depths or too few events",45
+rejected: eclipsing binary (two eclipses),15
+rejected: possible neighbouring variable,9
+Tested against older data,21
 dip confirmed at the predicted times,5
-dip not confirmed,12
+dip not confirmed,15
 no usable older data,1
