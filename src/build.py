@@ -903,6 +903,8 @@ DATA_DESC = {
     "tic264003924_neighbours_not_excluded.csv": "TIC 264003924 neighbours still allowed",
     "survey_v2_stars.csv": "every star searched, with stellar parameters",
     "survey_v2_recovered.csv": "signals recovered in older data, with first reports",
+    "survey_v2_later_recovered.csv": "later searches: signals recovered in older data, with first reports",
+    "survey_v2_later_stars.csv": "later searches: every star searched for the first time",
     "survey_v2_verdicts.csv": "counts at each step from stars to signals",
     "survey_v2_sensitivity.csv": "fraction of artificial transits recovered, by radius and period",
     "survey_v2_settings.csv": "three earlier versions of the settings scored on one data set",
@@ -1017,6 +1019,83 @@ def binomial_interval(k, n):
     return (0.0 if k == 0 else beta.ppf(0.025, k, n - k + 1)), beta.ppf(0.975, k + 1, n - k)
 
 
+# Searches after version 2.5: run, list, method version
+LATER = [("v26-20261223-073800", "the 7,335 stars of the main survey, again", "2.6"), ("v26-20261223-083820", "stars never searched here", "2.6"),
+         ("v27-20261223-135605", "10,000 stars of these two lists, again", "2.7"),
+         ("v27-20261223-134345", "stars with known planets or candidates, whose dips were masked", "2.7"),
+         ("v27-20261223-151334", "stars that also have 2-min data, first half", "2.7"), ("v27-20261223-160227", "stars that also have 2-min data, second half", "2.7")]
+TESSA = "https://github.com/Rishi943/tessa"
+LEAD = 32032816
+NONE_FOUND = ("none found", "")
+LATER_LOC = {154809195: "ev3", 286763141: "ev3"}      # the run could not locate dips with few events per sector; repeated after the correction
+LATER_REPORTS = {
+    9066956: ("TessHunter, 2026-10-21", "https://zenodo.org/records/23541981"),
+    154809195: ("Montalto, community TOI, 2022", "https://exofop.ipac.caltech.edu/tess/target.php?id=154809195"),
+    286763141: ("Eumemic tables, 2026-10-08", EUM), 289623211: ("Eumemic tables, 2026-10-08", EUM),
+    118244692: ("Eumemic tables, 2026-10-08, at twice the period", EUM), 399726097: ("Eumemic tables, 2026-10-08", EUM),
+    416713645: ("Eumemic tables, 2026-10-08", EUM), LEAD: ("Tessa tables, 2026-11-03, rejected there", TESSA), 186700494: NONE_FOUND, 232623462: NONE_FOUND}
+
+
+def later_searches(S, out, known):
+    src, seen, rows, rec, stars = S["src"], set(), [], [], []
+    for run, label, version in LATER:
+        q = pd.read_csv(src / "review" / f"campaign-{run}" / "targets.csv", usecols=["tic"]).tic.astype(int)
+        h = pd.read_csv(src / "results" / "daily" / run / "holdout_v2.csv")
+        ok = h[h.verdict == "recovered"]
+        fresh = set(q) - seen - known
+        rows.append({"label": label, "version": version, "stars": q.nunique(), "fresh": len(fresh), "tested": len(h), "passed": len(ok)})
+        stars += [{"tic": t, "first_run": run} for t in sorted(fresh)]
+        seen |= set(q)
+        for r in ok.itertuples():
+            tic = int(r.tic)
+            if tic in V2_REPORTS or tic in {x["tic"] for x in rec}:
+                continue
+            if tic not in LATER_REPORTS:
+                raise SystemExit(f"TIC {tic}: no prior-report entry")          # never publish an unchecked signal
+            if not r.blind:
+                raise SystemExit(f"TIC {tic}: the table says that all tests were blind")
+            z = json.loads((src / "results" / "validation" / f"{tic}_centroid_shift_{LATER_LOC.get(tic, run)}.json").read_text())["z_target"]
+            rec.append({"tic": tic, "joint_P": r.joint_P, "joint_T0": r.joint_T0, "joint_dur_h": r.joint_dur_h, "joint_depth_ppm": r.joint_depth_ppm, "snr": r.snr,
+                        "window_snr": r.window_snr, "control_max": r.control_max, "z_target": z, "report": LATER_REPORTS[tic]})
+    rec = pd.DataFrame(rec)
+    rec["source"] = np.where(rec.z_target >= 3, "a neighbouring star", "this star")
+    off = sorted(rec[rec.z_target >= 3].tic)
+    new = sum(r["fresh"] for r in rows)
+    R = json.loads((src / "results" / "followup" / str(LEAD) / "result.json").read_text())
+    a, b = R["test1"], R["test2"]
+    if off != [186700494, 232623462] or not (a["pass"] and b["pass"]):
+        raise SystemExit("the text about the later searches disagrees with the results")
+    write_csv(rec.drop(columns=["report", "source"]).assign(first_report=[x for x, _ in rec.report], report_url=[u for _, u in rec.report]), out, "survey_v2_later_recovered.csv")
+    write_csv(pd.DataFrame(stars), out, "survey_v2_later_stars.csv")
+    rp = math.sqrt(a["joint_depth"]) * 0.2823 * 109.08
+    earlier = len(rec) - len(off) - 1
+    tri = json.loads((src / "results" / "followup" / "all_20261223" / "validation" / f"{LEAD}_triceratops_pinned.json").read_text())["summary"]
+    odds = tri["FPP_centroid"][0]
+    if not 0.015 <= odds < 0.5 or tri["NFPP_centroid"][0] >= 0.001:
+        raise SystemExit("the text about the false-positive odds disagrees with the result")
+    body = [h2("Later searches, 23 December 2026"),
+            f"<p>Versions 2.6 and 2.7 repeated the main survey and added {prose_int(new)} stars, which makes {prose_int(new + len(known))} in total. Version 2.6 is faster. "
+            "Version 2.7 has a new test against older data: the dip must stand out among 100 false periods, keep its timing and have the shape of a transit. The rest of this page describes version 2.5.</p>",
+            Table(pd.DataFrame(rows), [("label", "Stars", "", "text", 0), ("version", "Version", "", "text", 0), ("stars", "Searched", "", "int", 0), ("fresh", "For the first time", "", "int", 0),
+                                       ("tested", "Signals tested in older data", "", "int", 0), ("passed", "Passed", "", "int", 0)], desc="a star can be in more than one row", csv="survey_v2_later_stars.csv").html(),
+            f"<p>{word(len(rec)).capitalize()} signals passed that are not in the list above or on their own page. Others had already reported {word(earlier)} of them. The dips of TIC {off[0]} and TIC {off[1]} come from neighbouring stars. The last is TIC {LEAD}.</p>",
+            Table(rec.sort_values("tic"), [("tic", "TIC", "", "int", 0), ("report", "First report found", "", "link", 0), ("joint_P", "Period", "d", "num", 5), ("source", "Dip comes from", "", "text", 0),
+                                           ("joint_depth_ppm", "Depth", "ppm", "num", 0), ("snr", "SNR", "", "num", 1), ("window_snr", "SNR in older data", "", "num", 1),
+                                           ("control_max", "Best false period", "", "num", 1), ("z_target", "Offset", "σ", "num", 1)],
+                  desc="all tests were blind; version 2.7 passes a signal if at most 4 of 100 false periods do as well; version 2.6 tested TIC 9066956, against 30; offset: distance of the dip from the star, in units of its uncertainty",
+                  csv="survey_v2_later_recovered.csv").html(),
+            h3(f"TIC {LEAD}: a possible planet, not confirmed"),
+            f"<p>This red dwarf, 208 light-years away, dims by {a['joint_depth'] * 100:.2f}% every {a['joint_P']:.4f} days. A planet of about {rp:.1f} times Earth's size would do that. "
+            f'<a href="{TESSA}">Tessa</a>, an automated search, had listed the same dip on 3 November 2026 and rejected it because it was weaker than its limit. <a href="https://zenodo.org/records/23541981">TessHunter</a> had rejected a signal on this star and does not give its period. '
+            'As far as we know, nobody has proposed the star as a planet candidate. One large catalogue, <a href="https://arxiv.org/abs/2604.18579">T16</a>, could not be opened for this check.</p>',
+            f"<p>The dip passed the blind test in sectors 27–37. It was then tested in 2-min data of nine sectors from 2018 and 2019 that had not been used here, with the times written down first. "
+            f"At those times the star was fainter by {b['depth'] * 1e6:,.0f} ppm, {b['z']:.1f} times the noise. A search of the same data near this period gave SNR {a['hold_snr']:.1f}, against {a['control_max']:.1f} for the best of 100 false periods, so that part was passed by a small margin. "
+            "Tessa's result probably includes these nine sectors, so this second test was not fully blind.</p>",
+            "<p>Odd and even dips agree in depth, and there is no sign of a second eclipse half an orbit later. The two nearest stars that Gaia lists, 11″ and 12″ away, are 3.6σ and 3.9σ from the position of the dip. "
+            f"If the dip is real, the chance that something other than a planet causes it is about {100 * odds:.0f}%, calculated with TRICERATOPS. It would have to be below 1.5% to call the planet validated. The star has spots and flares, and a second dip near 13.1 days that is not explained.</p>"]
+    return "".join(body), new
+
+
 def page_v2(S, out):
     V = load_v2(S["src"])
     stars, vet, hold, inj = V["stars"], V["vet"], V["hold"], V["inj"]
@@ -1079,6 +1158,8 @@ def page_v2(S, out):
                            "timing: difference from the published transit times", csv="survey_v2_recovered.csv").html())
     body.append("<p>A second search with separate software that reaches the same period and transit times makes a signal more credible. "
                 'The author of the first report calls TIC 356199013 the weakest of <a href="https://zenodo.org/records/24848635">four new candidates</a>, because its transit is long for the star.</p>')
+    later, n_later = later_searches(S, out, set(stars.tic.astype(int)))
+    body.append(later)
     body.append(h2("What the search can and cannot find"))
     rows = []
     for rp, g in inj.groupby("rp"):
@@ -1135,7 +1216,7 @@ def page_v2(S, out):
     page("survey-v2.html", "Main survey", "".join(body), out)
     S["v2_264"] = V["prev"].loc[264003924].to_dict()
     S["qlp"] = V["qlp"]
-    S["v2"] = {"n": n, "k": k, "ncand": ncand, "fa": rate, "falo": 1000 * lo, "fahi": 1000 * hi, "grid": g2, "version": V2_NOW}
+    S["v2"] = {"later": n_later, "n": n, "k": k, "ncand": ncand, "fa": rate, "falo": 1000 * lo, "fahi": 1000 * hi, "grid": g2, "version": V2_NOW}
 
 
 GLOSSARY = [
@@ -1284,6 +1365,7 @@ def page_index(S, out):
             "It looks like a planet, and nobody has confirmed it. Eumemic’s automated search had detected the same signal in October 2026 and rejected it.</p>",
             f'<p>{word(v["ncand"] + 1).capitalize()} more candidates were found that other people had already reported. They are credited in the <a href="survey-v2.html">main survey</a> and on the page of <a href="tic-264003924.html">TIC 264003924</a>.</p>',
             f"<p>In tests with artificial signals, the search found about {round(two)} in 10 planets of twice Earth's size on orbits shorter than 3 days. It missed most planets of Earth's size.</p>",
+            f'<p>Later searches on 23 December 2026 added {prose_int(v["later"])} stars and found one more possible planet, <a href="survey-v2.html">TIC {LEAD}</a>, which another automated search had already listed and rejected.</p>',
             h2("Results"),
             Table(rows, [("work", "Search", "", "link", 0), ("what", "What was searched", "", "text", 0), ("result", "What came out", "", "text", 0)],
                   wrap={"what", "result"}).html(),
