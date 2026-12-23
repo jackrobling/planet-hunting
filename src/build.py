@@ -928,7 +928,8 @@ V2_LISTS = {1: "main list", 2: "main list", 3: "extension 1", 4: "extension 2"}
 V2_STUDY, V2_VERSION = "tuning-t20261222v23", "v2.3"      # sensitivity on the main list; v2.4 has the same thresholds
 V2_STUDY4, V2_NOW = "tuning-t20261222v24", "2.4"            # QLP sectors: gain and false alarms
 NEW = 154904433
-RELEASE = REPO + "/tree/v2026.12.22.2/releases/v2026.12.22.2"
+RELEASE = REPO + "/tree/v2026.12.22.3/releases/v2026.12.22.3"
+DOI = "10.5281/zenodo.25547465"      # Zenodo archive of that release
 V2_COMPARE = "tuning-t20261221v22"                          # v2.0, v2.1 and v2.2 on one data set
 V2_BANDS = [(0.25, 1, "0.25–1 d"), (1, 3, "1–3 d"), (3, 10, "3–10 d"), (10, 20.01, "10–20 d")]
 # first public report found, and the published ephemeris where the record gives one
@@ -1190,7 +1191,7 @@ def page_new(S, out):
             "<b>It is a candidate and has not been confirmed.</b> No earlier report was found on 22 December 2026.</p>",
             "<p>The dip was found in TESS data from 2022 to 2024. It was then predicted, and found, in two older sets of TESS data that had not been looked at, from 2021–2022 and 2019–2020.</p>",
             fig("fig1_folded", "Brightness of the star against time from mid-transit, all 12 sectors folded, with the fitted planet model", 860),
-            f'<p>Full data, light curve, predictions and a script that checks the signal: <a href="{RELEASE}">release v2026.12.22.2</a> on GitHub. The first version, <a href="{REPO}/releases/tag/v2026.12.22.1">v2026.12.22.1</a>, was published on 22 December 2026 at 22:00 UTC.</p>',
+            f'<p>Full data, light curve, predictions and a script that checks the signal: <a href="{RELEASE}">release v2026.12.22.3</a> on GitHub, archived at Zenodo as <a href="https://doi.org/{DOI}">doi:{DOI}</a>. The first version, <a href="{REPO}/releases/tag/v2026.12.22.1">v2026.12.22.1</a>, was published on 22 December 2026 at 22:00 UTC.</p>',
             h2("The planet, if it is one"),
             kv([("Radius", v("rp", 2) + " R⊕"), ("Period", v("P", 7) + " d"), ("Mid-transit", f"BJD_TDB {J['T0'][1] + 2457000:.4f} ± {J['T0'][2] - J['T0'][1]:.4f}"),
                 ("Depth, duration", f"{v('depth_ppm', 0)} ppm; {v('t14_h', 2)} h"), ("Distance from its star", v("a_au", 4) + " AU"),
@@ -1274,7 +1275,7 @@ def page_index(S, out):
                 ("Periods", "0.25–25 d, at least 3 transits, trial durations scaled to the star, 20 min minimum"),
                 ("Recovery, main list", f"2 R⊕: {g.b0[2.0]:.2f} below 1 d, {g.b1[2.0]:.2f} at 1–3 d; 1.4 R⊕: {g.b0[1.4]:.2f} below 1 d; 1 R⊕: {g.b0[1.0]:.2f} below 1 d"),
                 ("False alarms", f"{v['fa']:.1f} per 1,000 stars before the held-out test (95% {v['falo']:.1f}–{v['fahi']:.1f})"),
-                ("Reuse", f'tables CC BY 4.0; <a href="{REPO}/blob/main/CITATION.cff">citation</a>; the search code is not public')]),
+                ("Reuse", f'tables CC BY 4.0; <a href="{REPO}/blob/main/CITATION.cff">citation</a>, <a href="https://doi.org/{DOI}">doi:{DOI}</a>; the search code is not public')]),
             '<p>Terms and column names are defined in the <a href="glossary.html">glossary</a>. Errors found and fixed are listed in <a href="methods.html">Methods</a>.</p>',
             h2("Data files")]
     files = sorted((out / "data").glob("*.csv"), key=lambda f: (FILES_FIRST.index(f.name) if f.name in FILES_FIRST else 99, f.name))
