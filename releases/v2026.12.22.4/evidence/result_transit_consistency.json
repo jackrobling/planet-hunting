@@ -1,0 +1,44 @@
+{
+ "biweight": {
+  "signal": {
+   "CHI": 8.18790641655977,
+   "MES": 9.240504548042331,
+   "transits": 298,
+   "scatter": 0.6557827226897086,
+   "depth": 0.0008403435109954893
+  },
+  "artificial_depth_ppm": 887.8167326110273,
+  "artificial_CHI_median": 7.64752193158011,
+  "artificial_CHI_5_95": [
+   5.89846779518556,
+   9.451120930247496
+  ],
+  "artificial_fail_share": 0.53,
+  "artificial_scatter_median": 0.7746855703421014,
+  "share_scatter_at_least_signal": 0.9725,
+  "share_CHI_at_most_signal": 0.66,
+  "trials": 400,
+  "limit": 7.8
+ },
+ "median": {
+  "signal": {
+   "CHI": 8.266959518222663,
+   "MES": 10.178767089807899,
+   "transits": 298,
+   "scatter": 0.8825874154112364,
+   "depth": 0.000883927730779166
+  },
+  "artificial_depth_ppm": 937.727255794022,
+  "artificial_CHI_median": 7.735670522847798,
+  "artificial_CHI_5_95": [
+   5.436282590246228,
+   10.53516281376437
+  ],
+  "artificial_fail_share": 0.51,
+  "artificial_scatter_median": 1.0166202020736124,
+  "share_scatter_at_least_signal": 0.9225,
+  "share_CHI_at_most_signal": 0.6325,
+  "trials": 400,
+  "limit": 7.8
+ }
+}

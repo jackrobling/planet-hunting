@@ -1,0 +1,15 @@
+signal_id,catalog,checked_date,source_url,result,matched_id,matched_period_d,separation_arcsec,coverage_note
+TIC154904433.01,ExoFOP-TESS target page,2026-12-22,https://exofop.ipac.caltech.edu/tess/target.php?id=154904433,no_match,,,,"no TOI, CTOI, uploaded file, imaging, spectroscopy or time series"
+TIC154904433.01,TESS-SPOC FFI TCEs,2026-12-22,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"217,983 data validation reports of the lists downloaded on 2026-12-19"
+TIC154904433.01,"TESS Eclipsing Binary Catalogue, Prsa et al. 2022",2026-12-22,https://doi.org/10.3847/1538-4365/ac324a,no_match,,,,"full table, by TIC number"
+TIC154904433.01,Gaia DR3 variability and non-single stars,2026-12-22,https://gea.esac.esa.int/archive/,no_match,,,,star and neighbours within 120 arcsec
+TIC154904433.01,"Zenodo, by TIC, Gaia DR3 and 2MASS name",2026-12-22,https://zenodo.org/search?q=154904433,no_match,,,,metadata search
+TIC154904433.01,Goyal 2026 data files,2026-12-22,https://zenodo.org/records/24847212,no_match,,,,all files of the record searched
+TIC154904433.01,Reckling 2026 table of 88 signals,2026-12-22,https://zenodo.org/records/25245283,no_match,,,,all files searched
+TIC154904433.01,Hoyer 2026 data files,2026-12-22,https://zenodo.org/records/25055686,no_match,,,,all files searched
+TIC154904433.01,arXiv:2612.26493 candidate table,2026-12-22,https://arxiv.org/abs/2612.26493,no_match,,,,complete table of 30
+TIC154904433.01,"RAVEN tables, arXiv:2603.22597",2026-12-22,https://zenodo.org/records/19661443,partial,,,,three tables checked around the TIC number; the star (G 14.4) is fainter than the G < 14 limit of that search
+TIC154904433.01,"NEMESIS II, arXiv:2611.21758",2026-12-22,https://arxiv.org/abs/2611.21758,unavailable,,,,"525 signals in sectors 1-26 around M dwarfs within 100 pc; only 10 rows are public, and the star is not among them"
+TIC154904433.01,arXiv full-text query by TIC number,2026-12-22,https://arxiv.org,no_match,,,,"arXiv API, all fields"
+TIC154904433.01,"Eumemic public search tables, github.com/eumemic/exoplanets",2026-12-22,https://github.com/eumemic/exoplanets/tree/main/results_public,match,,,,"same signal, P 0.9036666 d, SNR 10.66, in all_signals_faint_t2.csv.gz and vetted_signals_faint_t2.csv.gz, committed 2026-10-08; rejected there on 1 of 17 tests (inconsistent transit SNRs); not in the follow-up or candidate lists. Missed on 2026-12-22 because the tables are compressed"
+TIC154904433.01,GitHub code search by TIC and Gaia number,2026-12-22,https://github.com/search,partial,,,,"no hit, but the search does not read compressed files"

@@ -1,0 +1,14 @@
+{
+ "registered_utc": "2026-12-22T22:22:14+00:00",
+ "tic": 154904433,
+ "question": "is the light lost at the predicted transit times shaped and placed like the target star or like Gaia DR3 1728746498671565184 (G 19.9, 17.5 arcsec)?",
+ "data": "TESS-SPOC target pixels, 12 sectors: 19, 20, 25, 26, 40, 47, 52, 59, 73, 74, 79, 86",
+ "P": 0.903666320742293,
+ "T0_btjd": 2785.668619276278,
+ "dur_h": 1.0265688665487283,
+ "method": "difference image per sector (7x7 pixels, 6 h median detrending per pixel) fitted with the star's own image at a given position, one common depth, pixel covariance from 400 dummy ephemerides",
+ "validation": "300 artificial dips on each star at random ephemerides: chi2(neighbour)-chi2(target) 5-95% +39 to +103 for dips on the target, -97 to -37 for dips on the neighbour",
+ "rule": "neighbour excluded if chi2(neighbour)-chi2(target) >= 9; target excluded if <= -9; otherwise undecided",
+ "also_reported": "best-fitting free position with its error, the other Gaia neighbours, and the older flux-weighted centroid method with sectors 19-26 added (neighbour excluded there at >= 3 sigma)",
+ "script_sha256": "205839c8e3c7a4dc8f586577ddadf7660bfadf488c86d637a4fe2f7349ea203b"
+}

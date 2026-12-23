@@ -1,0 +1,108 @@
+{
+ "snr": 10.091274672737217,
+ "depth_ppm": 687.483624392107,
+ "depth_err_ppm": 68.12653967782941,
+ "delta_chi2": 45.183092676135516,
+ "free_east": 3.3249999999999984,
+ "free_north": 3.4624999999999964,
+ "free_improvement": 7.8546996305379935,
+ "chi2_target": 797.4000222772762,
+ "pixels": 588,
+ "neighbours": [
+  {
+   "source_id": "1728746498671565184",
+   "g": 19.92,
+   "east": 17.2,
+   "north": 2.0,
+   "delta_chi2": 45.2
+  },
+  {
+   "source_id": "1728746533031576576",
+   "g": 19.44,
+   "east": -28.9,
+   "north": -7.3,
+   "delta_chi2": 97.3
+  },
+  {
+   "source_id": "1728746533031301248",
+   "g": 20.13,
+   "east": -29.9,
+   "north": 12.6,
+   "delta_chi2": 99.2
+  }
+ ],
+ "per_sector": [
+  {
+   "sector": 19,
+   "depth_ppm": 693,
+   "err_ppm": 193,
+   "delta_chi2": 1.3
+  },
+  {
+   "sector": 20,
+   "depth_ppm": 225,
+   "err_ppm": 208,
+   "delta_chi2": 1.0
+  },
+  {
+   "sector": 25,
+   "depth_ppm": 408,
+   "err_ppm": 265,
+   "delta_chi2": 1.4
+  },
+  {
+   "sector": 26,
+   "depth_ppm": 770,
+   "err_ppm": 269,
+   "delta_chi2": 5.1
+  },
+  {
+   "sector": 40,
+   "depth_ppm": 883,
+   "err_ppm": 214,
+   "delta_chi2": 6.9
+  },
+  {
+   "sector": 47,
+   "depth_ppm": 376,
+   "err_ppm": 218,
+   "delta_chi2": 2.6
+  },
+  {
+   "sector": 52,
+   "depth_ppm": 691,
+   "err_ppm": 247,
+   "delta_chi2": -2.3
+  },
+  {
+   "sector": 59,
+   "depth_ppm": 1112,
+   "err_ppm": 243,
+   "delta_chi2": 2.4
+  },
+  {
+   "sector": 73,
+   "depth_ppm": 645,
+   "err_ppm": 268,
+   "delta_chi2": 4.2
+  },
+  {
+   "sector": 74,
+   "depth_ppm": 972,
+   "err_ppm": 233,
+   "delta_chi2": 2.4
+  },
+  {
+   "sector": 79,
+   "depth_ppm": 989,
+   "err_ppm": 226,
+   "delta_chi2": 11.5
+  },
+  {
+   "sector": 86,
+   "depth_ppm": 445,
+   "err_ppm": 329,
+   "delta_chi2": 0.4
+  }
+ ]
+}

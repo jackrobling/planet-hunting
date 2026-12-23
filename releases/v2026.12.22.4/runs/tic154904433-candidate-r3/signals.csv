@@ -1,0 +1,2 @@
+signal_id,tic,period_d,epoch_btjd,duration_h,depth_ppm,snr,sde,sampled_events,disposition,reason
+TIC154904433.01,154904433,0.903666320742293,2785.668619276278,1.0265688665487283,913.0437214450898,11.244135216012104,,298,candidate,"Fit to 12 sectors. Discovery values in sectors 59, 73, 74, 79 and 86: SNR 7.33, SDE 9.23. The signal is in Eumemic's public tables of 2026-10-08, rejected there by one automatic test. No earlier report known that proposes it as a planet candidate. Not validated."
