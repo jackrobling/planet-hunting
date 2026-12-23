@@ -38,4 +38,4 @@ The catalogue preserves negative results, weak signals, known recoveries and sus
 
 ## Archival citation and reuse rights
 
-Original published research tables and documentation are licensed under [CC BY 4.0](LICENSE.md); source observations, third-party assets and software retain their own applicable terms. The [Zenodo archiving procedure](ZENODO.md) and [archive metadata](.zenodo.json) prepare reviewed releases for permanent version-specific DOI citation. Use the exact GitHub release tag until a DOI has been assigned and verified. No DOI is claimed for this repository yet.
+Original published research tables and documentation are licensed under [CC BY 4.0](LICENSE.md); source observations, third-party assets and software retain their own applicable terms. The [Zenodo archiving procedure](ZENODO.md) and [archive metadata](.zenodo.json) prepare reviewed releases for permanent version-specific DOI citation. Cite the exact release tag you used. The DOI [10.5281/zenodo.25547464](https://doi.org/10.5281/zenodo.25547464) covers all versions and leads to the latest one.
