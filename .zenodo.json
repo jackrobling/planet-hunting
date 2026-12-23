@@ -1,11 +1,11 @@
 {
-  "title": "Planet Hunting: Independent TESS Survey Results",
+  "title": "Planet Hunting: Independent TESS Survey Results. TIC 154904433.01, a planet candidate around a nearby M dwarf",
   "creators": [
     {
       "name": "Robling, Jack"
     }
   ],
-  "description": "<p>Independent transit-search research using NASA TESS observations: surveyed targets, detection and rejection records, follow-up tests on held-out observations, localization evidence, calibration and controls, methods, and reproducibility documentation as available for each reviewed release. Candidate leads are not confirmed discoveries. The releases retain negative results and documented coverage gaps. Original research tables and documentation are licensed under CC BY 4.0; underlying observations, third-party material and software retain their respective terms.</p>",
+  "description": "<p><b>TIC 154904433.01</b> is a transiting planet candidate of 1.49 ± 0.09 Earth radii with a period of 0.9036663 ± 0.0000019 days, around an M dwarf at 90 pc (Gaia DR3 1728746468608256896, 2MASS J13091868+8801462). The signal has a signal-to-noise ratio of 11.2 in 12 TESS sectors (2019 to 2024) and was recovered in two data sets not used in the search. The nearest Gaia star able to cause the dip is excluded as its source. <b>It is a candidate. It is not confirmed or statistically validated, and the work is not peer reviewed.</b> An unresolved companion star is not excluded.</p><p>Contents: light curve, transit fit, registered predictions and their results, position test, false-positive calculation, sources searched for earlier reports, predicted transits for 2027, and scripts that repeat the main checks. Start with <code>releases/v2026.12.22.3/README.md</code>. Earlier versions are kept in <code>releases/</code>.</p><p>This work used Claude (Anthropic) for programming and analysis. Original tables, figures and text are licensed under CC BY 4.0; the underlying TESS-SPOC observations and catalogue data keep their own terms.</p>",
   "upload_type": "dataset",
   "access_right": "open",
   "license": "cc-by-4.0",
@@ -17,12 +17,19 @@
     "transit photometry",
     "M dwarfs",
     "false positives",
-    "reproducible research"
+    "reproducible research",
+    "TIC 154904433",
+    "planet candidate",
+    "ultra-short-period planets"
   ],
   "related_identifiers": [
     {
       "identifier": "https://jackrobling.github.io/planet-hunting/",
       "relation": "isDocumentedBy"
+    },
+    {
+      "identifier": "10.17909/t9-wpz1-8s54",
+      "relation": "isDerivedFrom"
     }
   ]
 }

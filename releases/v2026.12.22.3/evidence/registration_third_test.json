@@ -1,0 +1,19 @@
+{
+ "registered_utc": "2026-12-22T21:02:25+00:00",
+ "tic": 154904433,
+ "purpose": "third data set: TESS primary mission, sectors 14-26, never downloaded here",
+ "files": [
+  "hlsp_tess-spoc_tess_phot_0000000154904433-s0019_tess_v1_lc.fits",
+  "hlsp_tess-spoc_tess_phot_0000000154904433-s0020_tess_v1_lc.fits",
+  "hlsp_tess-spoc_tess_phot_0000000154904433-s0025_tess_v1_lc.fits",
+  "hlsp_tess-spoc_tess_phot_0000000154904433-s0026_tess_v1_lc.fits"
+ ],
+ "P": 0.903664,
+ "T0_btjd": 3309.795135,
+ "dur_h": 0.911864,
+ "depth_ppm": 946.7,
+ "statistic": "box SNR at the predicted phase: weighted mean of points within 0.5*(dur+0.5 h exposure) of mid-transit against points 1 to 4 durations away, after 6 h running-median detrending per sector with the predicted transits masked; maximised over P within +-1.5e-5 d with the phase tied to T0",
+ "controls": "the same statistic, same maximisation, at 2000 random phases of T0 that stay more than 1.5 durations from the predicted transit",
+ "pass": "p <= 0.01 (one-sided) and fitted depth between 0.4 and 1.8 times 946.7 ppm after dividing by the box dilution of 30 min exposures",
+ "decision": "pass: worth reporting to Jack as an unreported candidate; fail: weak lead, not pursued"
+}

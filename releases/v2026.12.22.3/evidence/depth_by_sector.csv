@@ -1,0 +1,13 @@
+sector,data_set,exposure_s,points_in_transit,depth_ppm,depth_err_ppm
+19,registered third test,1800,74,758,248
+20,registered third test,1800,82,346,217
+25,registered third test,1800,77,446,251
+26,registered third test,1800,82,828,236
+40,blind held-out test,600,221,822,221
+47,blind held-out test,600,169,682,246
+52,blind held-out test,600,183,432,288
+59,discovery,200,507,1233,265
+73,discovery,200,339,659,292
+74,discovery,200,321,700,404
+79,discovery,200,589,1077,260
+86,discovery,200,326,920,384
