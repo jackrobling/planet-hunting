@@ -3,6 +3,8 @@ When my office is cold and the sky is clear for solar I use my PC as a space hea
 
 **Results: https://jackrobling.github.io/planet-hunting/**
 
+Archived at Zenodo: [doi:10.5281/zenodo.25547465](https://doi.org/10.5281/zenodo.25547465) (v2026.12.22.3)
+
 NASA's TESS satellite records the brightness of stars. When a planet crosses in front of its star, the star dims slightly, and the dip repeats on every orbit. I searched the TESS data of 6,138 red dwarfs within 326 light-years for such dips, on a home PC.
 
 **One new planet candidate was found: [TIC 154904433.01](releases/v2026.12.22.3/README.md)**, about 1.5 times the size of Earth, on a 21.7-hour orbit around a red dwarf 294 light-years away. It has not been confirmed. No earlier report was found on 22 December 2026. The search also recovered signals that other people had already reported; they are credited in the [main survey](https://jackrobling.github.io/planet-hunting/survey-v2.html).
