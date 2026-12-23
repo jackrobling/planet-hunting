@@ -335,8 +335,9 @@ def write_csv(df, out, name):
 # ------------------------------------------------------------------ pages
 
 ARXIV = "https://arxiv.org/abs/2612.26493"
+EUM = "https://github.com/eumemic/exoplanets/tree/main/results_public"   # public tables of 2026-10-08; compressed, so search inside the .csv.gz files
 PRIOR_264 = [
-    ("2026-10-08", "eumemic", "community signal lists, at twice the period; per arXiv:2612.26493 (note under its Table 4). Not found in the current repository files", ARXIV),
+    ("2026-10-08", "eumemic", "community signal lists, at twice the period; per arXiv:2612.26493 (note under its Table 4). In the compressed table all_signals_faint_t2.csv.gz of the public repository", EUM),
     ("2026-11-16", "Goyal", "Zenodo, first report at this period; held-out sectors z = 6.9 (PDF, Table 9)", "https://doi.org/10.5281/zenodo.24290801"),
     ("2026-12-04", "Goyal", "Zenodo, expanded paper", "https://doi.org/10.5281/zenodo.24848635"),
     ("2026-12-10", "Sharma", "Skydex, 18 sectors, multiple reductions", "https://skydex.org/tic-264003924-01"),
@@ -868,6 +869,8 @@ def page_methods(S, out):
         ("TIC 455130971", "listed under the M-dwarf search with depth 2,050 ppm", "moved to sector 61; 2,065 ppm"),
         ("Sector 61", "'1,302 detections vetted'", "1,302 classified; 193 vetted in detail"),
         ("eumemic report", "cited the GitHub repository", "cited via arXiv:2612.26493, Table 4 note"),
+        ("Earlier reports (2026-12-22)", "'no earlier report' for TIC 154904433; Eumemic’s tables of 2026-10-08 not credited for TIC 456905345 and 167088080, and called not found for TIC 264003924",
+         "all four signals are in those tables; they are compressed, and the searches did not read them"),
         ("TIC 264003924 neighbour IDs (2026-12-21)", "Gaia DR3 2302635458923524608 and 2302635463214072320",
          "Gaia DR3 2302635458923524480 and 2302635463214072192; the last digits had been rounded by a float conversion. "
          "Positions, magnitudes and statistics were correct"),
@@ -928,16 +931,16 @@ V2_LISTS = {1: "main list", 2: "main list", 3: "extension 1", 4: "extension 2"}
 V2_STUDY, V2_VERSION = "tuning-t20261222v23", "v2.3"      # sensitivity on the main list; v2.4 has the same thresholds
 V2_STUDY4, V2_NOW = "tuning-t20261222v24", "2.4"            # QLP sectors: gain and false alarms
 NEW = 154904433
-RELEASE = REPO + "/tree/v2026.12.22.3/releases/v2026.12.22.3"
-DOI = "10.5281/zenodo.25547465"      # Zenodo archive of that release
+RELEASE = REPO + "/tree/v2026.12.22.4/releases/v2026.12.22.4"
+DOI = "10.5281/zenodo.25547464"      # Zenodo: always the latest version
 V2_COMPARE = "tuning-t20261221v22"                          # v2.0, v2.1 and v2.2 on one data set
 V2_BANDS = [(0.25, 1, "0.25–1 d"), (1, 3, "1–3 d"), (3, 10, "3–10 d"), (10, 20.01, "10–20 d")]
 # first public report found, and the published ephemeris where the record gives one
 V2_REPORTS = {
-    154904433: ("none found by 2026-12-22", "tic-154904433.html", None, None),
-    456905345: ("Wachter, 2026-11-20", "https://zenodo.org/records/24391920", 3.591781, 2688.4529),
+    154904433: ("Eumemic tables, 2026-10-08, rejected there", EUM, 0.903666593368146, 1816.9360872604668),
+    456905345: ("Eumemic tables, 2026-10-08; as a candidate: Wachter, 2026-11-20", EUM, 3.5917431072917188, 1765.377056498055),      # Wachter: zenodo 24391920
     356199013: ("Goyal, 2026-11-16", "https://zenodo.org/records/24290801", 3.718456, 2855.6521),
-    167088080: ("Goyal, 2026-11-16", "https://zenodo.org/records/24290801", 0.979950, 2275.1622),
+    167088080: ("Eumemic tables, 2026-10-08; as a candidate: Goyal, 2026-11-16", EUM, 0.9799488801671568, 1325.5903088319803),      # Goyal: zenodo 24290801
     167723381: ("Goyal, 2026-11-16", "https://zenodo.org/records/24290801", None, None),
     264003924: ("see its page", "tic-264003924.html", None, None)}
 # localization reused from an earlier campaign where the run's own attempt failed (Gaia archive outage)
@@ -1043,11 +1046,11 @@ def page_v2(S, out):
     W = lambda x: word(x).capitalize()  # noqa: E731
     body = [f"<h1>Main survey: {prose_int(n)} nearby red dwarfs</h1>",
             f"<p>Version {V2_NOW}, December 2026. The search covered red dwarfs within 100 parsecs (326 light-years) and orbits from 6 hours to 25 days, "
-            f'using TESS images from sectors 56–98 (September 2022 to January 2026). <b>It found one new planet candidate, <a href="tic-154904433.html">TIC 154904433.01</a>.</b> It has not been confirmed.</p>',
+            f'using TESS images from sectors 56–98 (September 2022 to January 2026). <b>It found one planet candidate that, as far as we know, nobody had proposed before: <a href="tic-154904433.html">TIC 154904433.01</a>.</b> It has not been confirmed.</p>',
             f"<p>{W(len(hold))} signals passed the checks for false alarms. Each was then tested against older TESS data, sectors 27–55, that the search had not used: "
             f"the period and timing were written down first, and the older data had to show the dip at the predicted times. "
             f"{W(k)} passed{f', {word(nfail)} failed' if nfail else ''}{f', and {word(nopen)} had no usable older data' if nopen else ''}.</p>",
-            f"<p>Other people had already reported {word(k - 1)} of the {word(k)}. All {word(k)} are planet candidates and none is a confirmed planet. "
+            f"<p>Other people had already reported {word(k - 1)} of the {word(k)}. An automated search by Eumemic had also detected the other one, TIC {NEW}, and rejected it. All {word(k)} are planet candidates and none is a confirmed planet. "
             f"For {', '.join(f'TIC {t}' for t in blind[:-1])} and TIC {blind[-1]} the first test was blind: none of the older data had been downloaded when the prediction was written down, "
             "and no published report was known here.</p>",
             "<p>One of those that failed, TIC 372784556, narrowly missed one of the two checks. Reckling (<a href='https://zenodo.org/records/23661563'>2026-10-26</a>) and "
@@ -1181,17 +1184,21 @@ def page_new(S, out):
     b2 = json.loads((E / "result_blind_test.json").read_text())
     tri = json.loads((E / "triceratops_summary.json").read_text())["summary"]
     px = json.loads((E / "result_pixel_test.json").read_text())
+    lt = json.loads((W / "leo" / "result_transit_consistency.json").read_text())
+    if min(lt[k]["signal"]["CHI"] for k in lt) < lt["median"]["limit"]:
+        raise SystemExit("the test of steady depth disagrees with the text")
     if px["delta_chi2"] < 9:
         raise SystemExit("the pixel test disagrees with the text about the neighbour")
     ps = pd.read_csv(E / "depth_by_sector.csv")
     v = lambda k, d: f"{J[k][1]:.{d}f} ± {max(J[k][2] - J[k][1], J[k][1] - J[k][0]):.{d}f}"  # noqa: E731
     fig = lambda f, alt, w: f'<p style="max-width:none"><img src="img/tic154904433_{f}.png" alt="{esc(alt)}" style="width:100%;max-width:{w}px;height:auto"></p>'  # noqa: E731
-    body = ["<h1>TIC 154904433.01: a new planet candidate</h1>",
+    body = ["<h1>TIC 154904433.01: a planet candidate</h1>",
             f"<p>A repeating dip in the light of a red dwarf 294 light-years away fits a planet about {J['rp'][1]:.1f} times the size of Earth that orbits every {J['P'][1] * 24:.1f} hours. "
-            "<b>It is a candidate and has not been confirmed.</b> No earlier report was found on 22 December 2026.</p>",
+            "<b>It is a candidate and has not been confirmed.</b></p>",
+            f'<p><b>Correction, 22 December 2026:</b> this page first said that no earlier report was found. That was wrong. Eumemic’s automated search had detected the same signal earlier (<a href="{EUM}">public tables</a>, 8 October 2026) and rejected it on one of 17 tests. It is not on Eumemic’s candidate lists. We know of no earlier report that proposes it as a planet candidate.</p>',
             "<p>The dip was found in TESS data from 2022 to 2024. It was then predicted, and found, in two older sets of TESS data that had not been looked at, from 2021–2022 and 2019–2020.</p>",
             fig("fig1_folded", "Brightness of the star against time from mid-transit, all 12 sectors folded, with the fitted planet model", 860),
-            f'<p>Full data, light curve, predictions and a script that checks the signal: <a href="{RELEASE}">release v2026.12.22.3</a> on GitHub, archived at Zenodo as <a href="https://doi.org/{DOI}">doi:{DOI}</a>. The first version, <a href="{REPO}/releases/tag/v2026.12.22.1">v2026.12.22.1</a>, was published on 22 December 2026 at 22:00 UTC.</p>',
+            f'<p>Full data, light curve, predictions and a script that checks the signal: <a href="{RELEASE}">release v2026.12.22.4</a> on GitHub, archived at Zenodo as <a href="https://doi.org/{DOI}">doi:{DOI}</a>. The first version, <a href="{REPO}/releases/tag/v2026.12.22.1">v2026.12.22.1</a>, was published on 22 December 2026 at 22:00 UTC.</p>',
             h2("The planet, if it is one"),
             kv([("Radius", v("rp", 2) + " R⊕"), ("Period", v("P", 7) + " d"), ("Mid-transit", f"BJD_TDB {J['T0'][1] + 2457000:.4f} ± {J['T0'][2] - J['T0'][1]:.4f}"),
                 ("Depth, duration", f"{v('depth_ppm', 0)} ppm; {v('t14_h', 2)} h"), ("Distance from its star", v("a_au", 4) + " AU"),
@@ -1204,19 +1211,21 @@ def page_new(S, out):
                 ("Registered test, 2019–2020", f"SNR {t3['snr']:.2f} at the predicted times; none of 2,000 random timings reaches it (highest 3.52). Period, timing, statistic and pass mark were recorded before the download"),
                 ("Every sector", f"the dip is present in all {len(ps)} sectors at a consistent depth; odd and even transits agree; there is no second eclipse"),
                 ("Shape", "the length and depth of the dip fit a planet crossing this star"),
+                ("Steady depth", f"passes the test that it failed in Eumemic’s search: {lt['biweight']['signal']['CHI']:.1f} and {lt['median']['signal']['CHI']:.1f} with two ways of preparing the data, pass mark {lt['median']['limit']}"),
                 ("Right star", f"the light is lost where this star is, not at the faint star 17.5″ away: χ² difference {px['delta_chi2']:.0f}, with a pass mark of 9 recorded before the measurement"),
                 ("Impostors", f"calculated chance that something else causes the dip: {100 * tri['FPP'][0]:.1f}% (TRICERATOPS)")]),
             h2("Why it is not certain"),
             f"<ul><li>The dip is measured {(px['free_east'] ** 2 + px['free_north'] ** 2) ** 0.5:.1f}″ from the star, a quarter of a TESS pixel. 8% of artificial dips placed on the star land at least as far away, and 3% fit the images as poorly. A faint star too close to separate could cause this.</li>"
             "<li>There is no imaging or spectroscopy. A close companion star would make the planet larger than stated.</li>"
             f"<li>The signal was just above the threshold when it was found, and it is one of 18 that were tested. The registered test was made for this star alone.</li>"
-            '<li>An earlier report may exist. The list of 525 signals of the <a href="https://arxiv.org/abs/2611.21758">NEMESIS</a> survey, which covers stars like this one, was not public on 22 December 2026.</li></ul>',
+            f"<li>An earlier automated search rejected it. That test says little about dips this faint: {100 * lt['biweight']['artificial_fail_share']:.0f}% and {100 * lt['median']['artificial_fail_share']:.0f}% of artificial planets with a constant depth also fail it.</li>"
+            '<li>Another earlier report may exist. The full list of 525 signals of the <a href="https://arxiv.org/abs/2611.21758">NEMESIS</a> survey, which covers stars like this one, was not public on 22 December 2026.</li></ul>',
             fig("fig6_pixel_test", "Map of where the light is lost, with the target star and its neighbours", 560),
             h2("What would settle it"),
             "<ul><li>Sharp images of the star, to find or exclude a close companion.</li>"
             "<li>A transit seen from the ground: 0.09% deep, one hour long. The star is 2° from the north celestial pole and can be observed all year from the northern hemisphere.</li></ul>",
             f'<p><a href="{RELEASE}/evidence/transits_predicted_2027.csv">Predicted transits for 2027</a>, with a timing uncertainty of 5 to 6 minutes. '
-            f'The <a href="{RELEASE}/runs/tic154904433-candidate-r2/novelty.csv">list of sources</a> searched for earlier reports.</p>']
+            f'The <a href="{RELEASE}/runs/tic154904433-candidate-r3/novelty.csv">list of sources</a> searched for earlier reports.</p>']
     page("tic-154904433.html", "TIC 154904433.01", "".join(body), out)
 
 
@@ -1258,8 +1267,8 @@ def page_index(S, out):
     body = ["<h1>Searching for planets around nearby red dwarfs</h1>",
             "<p>NASA's TESS satellite records the brightness of stars. When a planet crosses in front of its star, the star dims slightly, and the dip repeats on every orbit. "
             f"I searched the TESS data of {prose_int(v['n'])} red dwarfs within 326 light-years (100 parsecs) for such dips, on a home PC.</p>",
-            f'<p><b>One new planet candidate was found: <a href="tic-154904433.html">TIC 154904433.01</a></b>, about 1.5 times the size of Earth, on a 21.7-hour orbit around a star 294 light-years away. '
-            "It looks like a planet, and nobody has confirmed it. No earlier report was found on 22 December 2026.</p>",
+            f'<p><b>One planet candidate was found that, as far as we know, nobody had proposed before: <a href="tic-154904433.html">TIC 154904433.01</a></b>, about 1.5 times the size of Earth, on a 21.7-hour orbit around a star 294 light-years away. '
+            "It looks like a planet, and nobody has confirmed it. Eumemic’s automated search had detected the same signal in October 2026 and rejected it.</p>",
             f'<p>{word(v["k"] - 1).capitalize()} more candidates were found that other people had already reported. They are credited in the <a href="survey-v2.html">main survey</a>.</p>',
             f"<p>In tests with artificial signals, the search found about {round(two)} in 10 planets of twice Earth's size on orbits shorter than 3 days. It missed most planets of Earth's size.</p>",
             h2("Results"),
