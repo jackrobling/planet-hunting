@@ -1,0 +1,27 @@
+{
+ "version": "v2026.12.27.1",
+ "runs": [
+  {
+   "run_id": "recovered-signals-20261227-r5",
+   "manifest_sha256": "843a67d09067c7e11104eb26a6dd0b2ea312b76827da83fb9b35d60410e4f07c"
+  }
+ ],
+ "supplements": [
+  {
+   "path": "evidence/false_positive_odds.csv",
+   "sha256": "d7ac34ca879a8e98ff360d5f0120cd8cce82ef0e08f882bd4508023ac2f43778"
+  },
+  {
+   "path": "evidence/follow_up_targets.csv",
+   "sha256": "e13358c8b158605fe093df4b0b78669692f5b2ecac2d3c8e13bfe2195d017143"
+  },
+  {
+   "path": "evidence/position_check_confirmed_planets.csv",
+   "sha256": "cf656033baa205de3d79f44d36358cb4e905b75bee2dd0bd669a39daef0331f1"
+  },
+  {
+   "path": "README.md",
+   "sha256": "999bed39beb2cf432e0f9255c1ed8b2ef270a300a319602116f55b51c2b92931"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "files": {
+    "controls.csv": {
+      "bytes": 14797,
+      "rows": 60,
+      "sha256": "b9cef8247c742b773c853215998dcf18d6be8a9466e45f18dc20d2d8bcd4334e"
+    },
+    "holdout.csv": {
+      "bytes": 27239,
+      "rows": 91,
+      "sha256": "ac8506033502718d3eb7216912e8565500a9db0854230508bfdde9358543a0ad"
+    },
+    "localization.csv": {
+      "bytes": 11236,
+      "rows": 25,
+      "sha256": "4e311d0cf56ec113c39c00c6da2759115ec261b2a4abd3b6f86312d251b6db2e"
+    },
+    "novelty.csv": {
+      "bytes": 169208,
+      "rows": 1304,
+      "sha256": "999d75ac3d6d74b9866dfc29b290fde51984fc14ed8a1b831168ec294739f636"
+    },
+    "observations.csv": {
+      "bytes": 120959,
+      "rows": 431,
+      "sha256": "c87b1e7d471ede63c68a104bcf31b54632bb376e6523daf122e88424a33acaa7"
+    },
+    "run.json": {
+      "bytes": 1940,
+      "sha256": "743ddec1a819e5b49e5223e12cef6e07a486101c06c44c259c57f59c0d6ad43e"
+    },
+    "signals.csv": {
+      "bytes": 16837,
+      "rows": 25,
+      "sha256": "690fa9657d716f8296575c938e94828a292c01fae2f4211797bc6f1fd2ce02f7"
+    },
+    "targets.csv": {
+      "bytes": 3233,
+      "rows": 25,
+      "sha256": "e83f2f683366fe71cae50d48792fdfd6aa95a1b9961c9e68ce43bc2316c39560"
+    }
+  },
+  "review_status": "unreviewed",
+  "run_id": "recovered-signals-20261227-r5",
+  "schema_version": 1
+}
