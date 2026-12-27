@@ -1,0 +1,40 @@
+{
+  "limitations": "Independent checks of transit signals, most of them listed first by others. No signal is validated here. Failed, undecided and repeated tests are included; repeats on the same data are not independent evidence. Column split gives the first use of a sector. Of 51 confirmed planets used to check the position errors, 2 were measured more than 3 sigma from their star; the cause is not known, and a 4 percent chance of a useless position is allowed for. A more detailed error model failed its registered test and is not used. Probabilities depend on the measured position and on the model priors. Prior listings: sources marked partial or unavailable were not read in full.",
+  "methods_version": "Search pipeline v2.7; blind check protocols 1 to 3 and a fixed-time test; position from pixel_difference_fit_v2 with an error floor of 6 arcsec; odds from TRICERATOPS, 3 or more runs of 1,000,000, stars weighted by their distance from the measured position",
+  "run_date": "2026-12-27",
+  "run_id": "recovered-signals-20261227-r5",
+  "run_status": "complete",
+  "schema_version": 1,
+  "selection": "The 25 M dwarfs with a signal that was found in one set of TESS sectors and passed at least one test in other sectors, 20 to 24 December 2026.",
+  "software_version": "pipeline 94d76fa8c1; follow-up 7c6c93e",
+  "tables": {
+    "controls": {
+      "note": "",
+      "status": "complete"
+    },
+    "holdout": {
+      "note": "",
+      "status": "complete"
+    },
+    "localization": {
+      "note": "",
+      "status": "complete"
+    },
+    "novelty": {
+      "note": "Some sources were read in part or not at all; see coverage_note.",
+      "status": "partial"
+    },
+    "observations": {
+      "note": "",
+      "status": "complete"
+    },
+    "signals": {
+      "note": "",
+      "status": "complete"
+    },
+    "targets": {
+      "note": "",
+      "status": "complete"
+    }
+  }
+}

@@ -1,0 +1,1305 @@
+signal_id,catalog,checked_date,source_url,result,matched_id,matched_period_d,separation_arcsec,coverage_note
+TIC-154904433,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 154904433,0.903666593,,Listed with same period.
+TIC-154904433,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-154904433,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,partial,,,,Star not found. Source read only in part.
+TIC-154904433,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-154904433,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-154904433,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-154904433,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-154904433,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-154904433,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-154904433,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-154904433,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-154904433,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-154904433,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-154904433,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-154904433,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-154904433,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-154904433,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-154904433,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-154904433,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-154904433,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-154904433,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-154904433,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-154904433,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-154904433,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-154904433,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-154904433,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-154904433,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-154904433,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-154904433,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-154904433,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-154904433,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-154904433,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-154904433,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-154904433,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-154904433,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-154904433,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-154904433,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-154904433,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-154904433,Report: Eumemic,2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 154904433,0.903667,,2026-10-08. In a list of signals.
+TIC-154904433,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-154904433,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-154904433,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 154904433,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-154904433,"Zenodo, wide search",2026-12-24,https://zenodo.org,partial,,,,"No report of this signal found. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-154904433,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-154904433,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-154904433,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-154904433,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-154904433,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-154904433,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-154904433,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-32032816,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,no_match,,,,Star not found.
+TIC-32032816,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-32032816,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,match,TIC 32032816,8.14037,,Listed with same period. Source read only in part.
+TIC-32032816,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-32032816,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-32032816,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-32032816,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-32032816,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-32032816,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-32032816,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-32032816,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-32032816,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-32032816,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-32032816,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-32032816,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-32032816,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-32032816,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-32032816,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-32032816,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-32032816,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-32032816,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,ambiguous,,,,Star number appears in the text; no period read. Source read only in part.
+TIC-32032816,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-32032816,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-32032816,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-32032816,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-32032816,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-32032816,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-32032816,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-32032816,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-32032816,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-32032816,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-32032816,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-32032816,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-32032816,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-32032816,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-32032816,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-32032816,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-32032816,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-32032816,"Report: Lastovka, Barclay, Wilson and Gilbert 2026",2026-12-24,https://arxiv.org/abs/2610.28518,match,TIC 32032816,8.0,,"2026-10-20. Planet candidate. Candidate table. Same first transit, depth 2,421 ppm; the period given there is 8.0000 d."
+TIC-32032816,Report: Tessa,2026-12-24,https://github.com/Rishi943/tessa,match,TIC 32032816,8.14037,,"2026-11-03. In a list of signals. Search list, not followed up."
+TIC-32032816,"Report: Gathright 2026, Transit Trials",2026-12-24,https://github.com/derek/transit-trials,match,TIC 32032816,8.140043,,"2026-11-28. Search peak only. Search peak, not followed up."
+TIC-32032816,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-32032816,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 32032816,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-32032816,"Zenodo, wide search",2026-12-24,https://zenodo.org,partial,,,,"No report of this signal found. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-32032816,"arXiv, wide search",2026-12-24,https://arxiv.org,match,TIC 32032816,,,See the reports listed for this star. 851 papers read with their tables.
+TIC-32032816,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-32032816,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-32032816,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-32032816,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-32032816,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-32032816,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-264003924,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 264003924,0.670073192,,Listed with twice the period.
+TIC-264003924,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,match,TIC 264003924,0.335038,,Listed with same period.
+TIC-264003924,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,partial,,,,Star not found. Source read only in part.
+TIC-264003924,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-264003924,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-264003924,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-264003924,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-264003924,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-264003924,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-264003924,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,ambiguous,,,,Star number appears in the text; no period read.
+TIC-264003924,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-264003924,Skydex,2026-12-24,,ambiguous,,,,Star number appears in the text; no period read.
+TIC-264003924,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-264003924,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-264003924,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-264003924,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-264003924,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-264003924,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-264003924,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-264003924,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-264003924,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-264003924,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-264003924,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-264003924,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-264003924,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,ambiguous,,,,Star number appears in the text; no period read.
+TIC-264003924,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-264003924,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-264003924,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-264003924,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-264003924,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-264003924,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-264003924,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-264003924,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-264003924,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-264003924,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-264003924,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-264003924,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-264003924,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-264003924,Report: Eumemic,2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 264003924,0.670073,,2026-10-08. In a list of signals. Listed at twice the period.
+TIC-264003924,Report: Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,match,TIC 264003924,0.335038,,2026-11-16. Planet candidate. New candidate.
+TIC-264003924,Report: Claybrook 2026,2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,match,TIC 264003924,0.335038,,2026-12-02. Planet candidate.
+TIC-264003924,"Report: Sharma 2026, Skydex",2026-12-24,https://github.com/macrogrants/skydex,match,TIC 264003924,0.33503811,,"2026-12-10. Planet candidate. Page tic-264003924-01, found 2 December; confirmed there by Adam on 11 December."
+TIC-264003924,Report: ExoFOP file TIC264003924_vetting.pdf,2026-12-24,https://exofop.ipac.caltech.edu/tess/target.php?id=264003924,match,TIC 264003924,,,2026-12-11. Planet candidate. Independent vetting summary.
+TIC-264003924,Report: Faschian 2026,2026-12-24,https://arxiv.org/abs/2612.26493,match,TIC 264003924,0.33503803,,2026-12-16. Planet candidate. One of thirty candidates.
+TIC-264003924,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-264003924,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-264003924,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 264003924,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-264003924,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 264003924,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-264003924,"arXiv, wide search",2026-12-24,https://arxiv.org,match,TIC 264003924,,,See the reports listed for this star. 851 papers read with their tables.
+TIC-264003924,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-264003924,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-264003924,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-264003924,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-264003924,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-154809195,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 154809195,4.836176929,,Listed with same period.
+TIC-154809195,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-154809195,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,ambiguous,,,,Contains a copy of another published list; not a separate report. Source read only in part.
+TIC-154809195,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-154809195,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-154809195,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-154809195,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-154809195,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-154809195,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-154809195,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,ambiguous,,,,Star number appears in the text; no period read.
+TIC-154809195,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-154809195,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-154809195,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-154809195,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,match,TIC 154809195,4.83655,,Listed with same period.
+TIC-154809195,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-154809195,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-154809195,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-154809195,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-154809195,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-154809195,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-154809195,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-154809195,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-154809195,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-154809195,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-154809195,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,ambiguous,,,,Star number appears in the text; no period read.
+TIC-154809195,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-154809195,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-154809195,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-154809195,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-154809195,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-154809195,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-154809195,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-154809195,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-154809195,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-154809195,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-154809195,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-154809195,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-154809195,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,ambiguous,,,,Contains a copy of another published list; not a separate report.
+TIC-154809195,"Report: Montalto 2022 (DIAmante), CTOI 154809195.01",2026-12-24,https://arxiv.org/abs/2210.14559,match,TIC 154809195,4.83655,,2022-10-20. Planet candidate. First report. ExoFOP CTOI.
+TIC-154809195,Report: Kunimoto et al. 2025 (LEO-Vetter),2026-12-24,https://arxiv.org/abs/2509.10619,match,TIC 154809195,4.836213,,"2025-09-12. Planet candidate. AJ 170, 280. False-positive probability 0.077."
+TIC-154809195,Report: Eumemic,2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 154809195,4.836177,,2026-10-08. In a list of signals.
+TIC-154809195,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-154809195,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-154809195,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 154809195,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-154809195,"Zenodo, wide search",2026-12-24,https://zenodo.org,partial,,,,"No report of this signal found. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-154809195,"arXiv, wide search",2026-12-24,https://arxiv.org,match,TIC 154809195,,,See the reports listed for this star. 851 papers read with their tables.
+TIC-154809195,VizieR,2026-12-24,https://vizier.cds.unistra.fr,match,TIC 154809195,,,"See the reports listed for this star. Catalogues of transits, planets, eclipses and variables."
+TIC-154809195,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-154809195,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-154809195,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-154809195,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-154809195,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-9066956,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,no_match,,,,Star not found.
+TIC-9066956,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-9066956,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,match,TIC 9066956,0.7134481,,Listed with same period. Source read only in part.
+TIC-9066956,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-9066956,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-9066956,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-9066956,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-9066956,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-9066956,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-9066956,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-9066956,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-9066956,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-9066956,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-9066956,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-9066956,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,ambiguous,,,,Star number appears in the text; no period read.
+TIC-9066956,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-9066956,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-9066956,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,ambiguous,,,,Star number appears in the text; no period read.
+TIC-9066956,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-9066956,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-9066956,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,match,TIC 9066956,0.71344765,,Listed with same period. Source read only in part.
+TIC-9066956,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-9066956,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-9066956,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-9066956,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-9066956,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-9066956,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-9066956,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-9066956,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-9066956,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-9066956,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,ambiguous,,,,Star number appears in the text; no period read.
+TIC-9066956,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-9066956,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-9066956,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-9066956,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-9066956,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-9066956,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-9066956,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-9066956,Report: Edwards 2026 (TessHunter),2026-12-24,https://zenodo.org/records/23541981,match,TIC 9066956,0.71344765,,"2026-10-06. Planet candidate. Dated 5 and 6 October in the repository, public since 20 October."
+TIC-9066956,Report: Benoit 2026 (PHANTOM),2026-12-24,https://zenodo.org/records/23584959,match,TIC 9066956,0.713448,,2026-10-23. Planet candidate.
+TIC-9066956,Report: Barve 2026 (Tessa),2026-12-24,https://zenodo.org/records/23957937,match,TIC 9066956,0.713448,,2026-11-04. Planet candidate. Named in the Tessa repository since 1 November.
+TIC-9066956,Report: Park 2026,2026-12-24,https://zenodo.org/records/24296306,match,TIC 9066956,0.713447,,2026-11-16. Planet candidate.
+TIC-9066956,Report: Velardo and Conzo 2026,2026-12-24,https://arxiv.org/abs/2612.10001,match,TIC 9066956,0.71344772,,"2026-12-06. Planet candidate. Claims statistical validation, FPP 0.0114. Listed as confirmed on exoplanet.eu."
+TIC-9066956,Report: Kriebel 2026,2026-12-24,https://zenodo.org/records/25468603,match,TIC 9066956,0.71345,,2026-12-20. Planet candidate.
+TIC-9066956,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-9066956,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-9066956,"GitHub, wide search",2026-12-24,https://github.com,partial,,,,"No report of this signal found. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-9066956,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 9066956,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-9066956,"arXiv, wide search",2026-12-24,https://arxiv.org,match,TIC 9066956,,,See the reports listed for this star. 851 papers read with their tables.
+TIC-9066956,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-9066956,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-9066956,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-9066956,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-9066956,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-9066956,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-167088080,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 167088080,0.97994888,,Listed with same period.
+TIC-167088080,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,match,TIC 167088080,0.979948,,Listed with same period.
+TIC-167088080,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,partial,,,,Star not found. Source read only in part.
+TIC-167088080,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-167088080,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-167088080,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-167088080,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-167088080,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-167088080,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-167088080,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,ambiguous,,,,Star number appears in the text; no period read.
+TIC-167088080,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-167088080,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-167088080,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-167088080,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-167088080,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-167088080,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-167088080,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-167088080,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-167088080,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-167088080,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-167088080,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-167088080,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-167088080,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,ambiguous,,,,Star number appears in the text; no period read.
+TIC-167088080,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-167088080,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,ambiguous,,,,Star number appears in the text; no period read.
+TIC-167088080,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-167088080,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-167088080,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-167088080,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-167088080,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-167088080,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-167088080,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-167088080,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-167088080,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-167088080,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-167088080,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-167088080,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-167088080,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-167088080,Report: Eumemic,2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 167088080,0.979949,,2026-10-08. In a list of signals.
+TIC-167088080,Report: ad-astra (specbug),2026-12-24,https://github.com/specbug/ad-astra,match,TIC 167088080,0.97995,,2026-10-14. In a list of signals. In the list of unknown signals.
+TIC-167088080,Report: Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,match,TIC 167088080,0.97995,,2026-11-16. Planet candidate. New candidate.
+TIC-167088080,"Report: Gathright 2026, Transit Trials",2026-12-24,https://github.com/derek/transit-trials,match,TIC 167088080,0.979953,,2026-11-28. In a list of signals. Verdict lead; pixel test weakly favours the target.
+TIC-167088080,Report: Claybrook 2026,2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,match,TIC 167088080,0.979948,,2026-12-02. Planet candidate.
+TIC-167088080,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-167088080,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-167088080,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 167088080,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-167088080,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 167088080,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-167088080,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-167088080,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-167088080,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-167088080,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-167088080,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-167088080,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-167088080,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-286763141,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 286763141,5.244543457,,Listed with same period.
+TIC-286763141,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,match,TIC 286763141,5.244543,,Listed with same period.
+TIC-286763141,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,ambiguous,,,,Star listed with another period only. Source read only in part.
+TIC-286763141,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-286763141,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,match,TIC 286763141,5.244545,,Listed with same period.
+TIC-286763141,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-286763141,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,ambiguous,,,,Star number appears in the text; no period read.
+TIC-286763141,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,ambiguous,,,,Star listed with another period only.
+TIC-286763141,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-286763141,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-286763141,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-286763141,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-286763141,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,ambiguous,,,,Star listed with another period only.
+TIC-286763141,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-286763141,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-286763141,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-286763141,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-286763141,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-286763141,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-286763141,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-286763141,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,ambiguous,,,,Star listed with another period only. Source read only in part.
+TIC-286763141,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-286763141,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-286763141,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-286763141,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-286763141,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-286763141,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,ambiguous,,,,Star number appears in the text; no period read. Source read only in part.
+TIC-286763141,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-286763141,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-286763141,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-286763141,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,ambiguous,,,,Star number appears in the text; no period read.
+TIC-286763141,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-286763141,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-286763141,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-286763141,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-286763141,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-286763141,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-286763141,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,ambiguous,,,,Star listed with another period only.
+TIC-286763141,"Report: Tschudi 2026, TOI-6284.02",2026-12-24,https://arxiv.org/abs/2607.23781,match,TIC 286763141,5.244499,,2026-07-26. Planet candidate. First report. 0.89 Earth radii.
+TIC-286763141,Report: Eumemic,2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 286763141,5.244548,,2026-10-08. In a list of signals. Independent recovery; credits Tschudi.
+TIC-286763141,Report: Morawski 2026,2026-12-24,https://zenodo.org/records/23351697,match,TIC 286763141,5.244544,,2026-10-14. In a list of signals. Search list.
+TIC-286763141,Report: garvitkaushik-123/exoplanet-search,2026-12-24,https://github.com/garvitkaushik-123/exoplanet-search,match,TIC 286763141,5.2445,,"2026-11-05. In a list of signals. Recovered, marked not new."
+TIC-286763141,"Report: HakimG, Planet Hunters Talk",2026-12-24,,match,TIC 286763141,5.2445,,2026-11-09. Planet candidate. Confirmed by moosehunter21 (KESTREL) on 10 November and by observatorioofiuco on 26 November.
+TIC-286763141,Report: Claybrook 2026,2026-12-24,https://zenodo.org/records/24680207,match,TIC 286763141,5.244545,,2026-12-01. Planet candidate.
+TIC-286763141,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-286763141,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-286763141,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 286763141,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-286763141,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 286763141,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-286763141,"arXiv, wide search",2026-12-24,https://arxiv.org,match,TIC 286763141,,,See the reports listed for this star. 851 papers read with their tables.
+TIC-286763141,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-286763141,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-286763141,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-286763141,Planet Hunters TESS Talk,2026-12-24,,match,TIC 286763141,,,See the reports listed for this star. Searched by star number.
+TIC-286763141,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-286763141,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-372784556,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 372784556,0.996264652,,Listed with twice the period.
+TIC-372784556,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,match,TIC 372784556,0.498132,,Listed with same period.
+TIC-372784556,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,partial,,,,Star not found. Source read only in part.
+TIC-372784556,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-372784556,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-372784556,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-372784556,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-372784556,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-372784556,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-372784556,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-372784556,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-372784556,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-372784556,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-372784556,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-372784556,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-372784556,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-372784556,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-372784556,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-372784556,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-372784556,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-372784556,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-372784556,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-372784556,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-372784556,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-372784556,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-372784556,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,match,TIC 372784556,0.498133,,Listed with same period.
+TIC-372784556,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-372784556,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-372784556,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-372784556,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-372784556,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-372784556,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-372784556,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,ambiguous,,,,Star number appears in the text; no period read. Source read only in part.
+TIC-372784556,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,ambiguous,,,,Star number appears in the text; no period read.
+TIC-372784556,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,ambiguous,,,,Star number appears in the text; no period read.
+TIC-372784556,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,ambiguous,,,,Star number appears in the text; no period read. Source read only in part.
+TIC-372784556,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,ambiguous,,,,Star number appears in the text; no period read.
+TIC-372784556,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-372784556,Report: Eumemic,2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 372784556,0.996265,,2026-10-08. In a list of signals. Listed at twice the period.
+TIC-372784556,Report: Reckling 2026,2026-12-24,https://zenodo.org/records/23599357,match,TIC 372784556,0.498133,,2026-10-23. In a list of signals. Dedicated record with a registered test.
+TIC-372784556,"Report: Reckling 2026, table of 88 signals",2026-12-24,https://zenodo.org/records/24281869,match,TIC 372784556,0.4981321,,2026-11-25. In a list of signals.
+TIC-372784556,Report: Claybrook 2026,2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,match,TIC 372784556,0.498132,,2026-12-02. Planet candidate.
+TIC-372784556,Report: Hoyer 2026,2026-12-24,https://zenodo.org/records/25055686,match,TIC 372784556,0.498133,,2026-12-10. Planet candidate.
+TIC-372784556,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-372784556,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-372784556,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 372784556,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-372784556,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 372784556,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-372784556,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-372784556,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-372784556,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-372784556,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-372784556,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-372784556,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-372784556,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-289623211,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 289623211,2.303128316,,Listed with same period.
+TIC-289623211,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,match,TIC 289623211,2.303124,,Listed with same period.
+TIC-289623211,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,match,TIC 289623211,2.30313,,Listed with same period. Source read only in part.
+TIC-289623211,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-289623211,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-289623211,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-289623211,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,ambiguous,,,,Star number appears in the text; no period read.
+TIC-289623211,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,ambiguous,,,,Star listed with another period only.
+TIC-289623211,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-289623211,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-289623211,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-289623211,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-289623211,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-289623211,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-289623211,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-289623211,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-289623211,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-289623211,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-289623211,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-289623211,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-289623211,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-289623211,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-289623211,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,ambiguous,,,,Star number appears in the text; no period read.
+TIC-289623211,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-289623211,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-289623211,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-289623211,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-289623211,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-289623211,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-289623211,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-289623211,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,ambiguous,,,,Star number appears in the text; no period read.
+TIC-289623211,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-289623211,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-289623211,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-289623211,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-289623211,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-289623211,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-289623211,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-289623211,Report: Eumemic,2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 289623211,2.303128,,2026-10-08. In a list of signals.
+TIC-289623211,Report: Tessa,2026-12-24,https://github.com/Rishi943/tessa,match,TIC 289623211,2.30313,,"2026-11-03. In a list of signals. Search list, not followed up."
+TIC-289623211,Report: Park 2026,2026-12-24,https://zenodo.org/records/24296306,match,TIC 289623211,2.303123,,2026-11-17. Planet candidate.
+TIC-289623211,"Report: Gathright 2026, Transit Trials",2026-12-24,https://github.com/derek/transit-trials,match,TIC 289623211,2.303123,,"2026-11-28. In a list of signals. Found 25 November, case TTC-0025, verdict lead."
+TIC-289623211,Report: Claybrook 2026,2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,match,TIC 289623211,2.303124,,2026-12-02. Planet candidate.
+TIC-289623211,Report: Lebryk 2026,2026-12-24,https://zenodo.org/records/25379350,match,TIC 289623211,2.303126,,2026-12-18. Planet candidate. Dedicated paper.
+TIC-289623211,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-289623211,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-289623211,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 289623211,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-289623211,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 289623211,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-289623211,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-289623211,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-289623211,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-289623211,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-289623211,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-289623211,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-289623211,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-416713645,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 416713645,1.612552314,,Listed with same period.
+TIC-416713645,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,match,TIC 416713645,1.612555,,Listed with same period.
+TIC-416713645,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,ambiguous,,,,Contains a copy of another published list; not a separate report. Source read only in part.
+TIC-416713645,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-416713645,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,match,TIC 416713645,1.612557,,Listed with same period.
+TIC-416713645,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,match,TIC 416713645,1.612478769,,Listed with same period.
+TIC-416713645,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-416713645,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-416713645,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-416713645,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-416713645,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-416713645,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-416713645,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-416713645,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-416713645,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-416713645,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-416713645,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-416713645,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-416713645,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-416713645,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-416713645,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-416713645,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-416713645,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-416713645,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-416713645,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-416713645,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,match,TIC 416713645,1.612554,,Listed with same period.
+TIC-416713645,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-416713645,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-416713645,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-416713645,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-416713645,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-416713645,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-416713645,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-416713645,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-416713645,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,ambiguous,,,,Star number appears in the text; no period read.
+TIC-416713645,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-416713645,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-416713645,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-416713645,Report: Lafarga et al. 2026 (RAVEN),2026-12-24,https://arxiv.org/abs/2603.22597,match,TIC 416713645,1.612479,,2026-03-23. Planet candidate. First report.
+TIC-416713645,Report: Eumemic,2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 416713645,1.612552,,2026-10-08. In a list of signals.
+TIC-416713645,"Report: Reckling 2026, table of 88 signals",2026-12-24,https://zenodo.org/records/24281869,match,TIC 416713645,1.6125525,,2026-11-25. In a list of signals.
+TIC-416713645,Report: Claybrook 2026,2026-12-24,https://zenodo.org/records/24680207,match,TIC 416713645,1.612557,,2026-12-01. Planet candidate.
+TIC-416713645,Report: Hoyer 2026,2026-12-24,https://zenodo.org/records/25055686,match,TIC 416713645,1.612554,,2026-12-10. Planet candidate.
+TIC-416713645,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-416713645,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-416713645,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 416713645,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-416713645,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 416713645,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-416713645,"arXiv, wide search",2026-12-24,https://arxiv.org,match,TIC 416713645,,,See the reports listed for this star. 851 papers read with their tables.
+TIC-416713645,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-416713645,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-416713645,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-416713645,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-416713645,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-416713645,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-356199013,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,no_match,,,,Star not found.
+TIC-356199013,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-356199013,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,partial,,,,Star not found. Source read only in part.
+TIC-356199013,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-356199013,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-356199013,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-356199013,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-356199013,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-356199013,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-356199013,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,ambiguous,,,,Star number appears in the text; no period read.
+TIC-356199013,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-356199013,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-356199013,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-356199013,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-356199013,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-356199013,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-356199013,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-356199013,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-356199013,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-356199013,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-356199013,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-356199013,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-356199013,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-356199013,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-356199013,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,ambiguous,,,,Star number appears in the text; no period read.
+TIC-356199013,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-356199013,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-356199013,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-356199013,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-356199013,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-356199013,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-356199013,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-356199013,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-356199013,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-356199013,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-356199013,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-356199013,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-356199013,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-356199013,Report: Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,match,TIC 356199013,3.718456,,"2026-11-16. Planet candidate. New candidate; transit too long for the star, FPP 0.579."
+TIC-356199013,"Report: Gathright 2026, Transit Trials",2026-12-24,https://github.com/derek/transit-trials,match,TIC 356199013,3.718373,,"2026-11-28. Search peak only. Highest search peak, not followed up."
+TIC-356199013,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-356199013,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-356199013,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 356199013,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-356199013,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 356199013,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-356199013,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-356199013,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-356199013,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-356199013,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-356199013,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-356199013,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-356199013,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-118244692,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 118244692,0.846648877,,Listed with twice the period.
+TIC-118244692,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,match,TIC 118244692,0.423324,,Listed with same period.
+TIC-118244692,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,ambiguous,,,,Star listed with another period only. Source read only in part.
+TIC-118244692,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-118244692,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-118244692,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-118244692,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-118244692,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-118244692,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-118244692,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-118244692,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-118244692,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-118244692,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-118244692,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-118244692,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-118244692,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-118244692,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-118244692,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-118244692,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-118244692,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-118244692,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-118244692,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-118244692,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-118244692,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-118244692,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-118244692,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-118244692,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-118244692,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-118244692,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-118244692,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-118244692,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-118244692,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,ambiguous,,,,Star number appears in the text; no period read.
+TIC-118244692,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-118244692,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-118244692,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,ambiguous,,,,Star number appears in the text; no period read.
+TIC-118244692,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-118244692,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-118244692,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-118244692,Report: Eumemic,2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 118244692,0.846649,,2026-10-08. In a list of signals. Listed at twice the period.
+TIC-118244692,"Report: Reckling 2026, table of 88 signals",2026-12-24,https://zenodo.org/records/24281869,match,TIC 118244692,0.4233259,,2026-11-25. In a list of signals.
+TIC-118244692,Report: Claybrook 2026,2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,match,TIC 118244692,0.423324,,2026-12-02. Planet candidate.
+TIC-118244692,Report: Faschian 2026,2026-12-24,https://arxiv.org/abs/2612.26493,match,TIC 118244692,0.42332382,,2026-12-16. Planet candidate.
+TIC-118244692,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-118244692,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-118244692,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 118244692,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-118244692,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 118244692,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-118244692,"arXiv, wide search",2026-12-24,https://arxiv.org,match,TIC 118244692,,,See the reports listed for this star. 851 papers read with their tables.
+TIC-118244692,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-118244692,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-118244692,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-118244692,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-118244692,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-399726097,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 399726097,0.966771531,,Listed with same period.
+TIC-399726097,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-399726097,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,ambiguous,,,,Star number appears in the text; no period read. Source read only in part.
+TIC-399726097,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-399726097,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,match,TIC 399726097,0.966771,,Listed with same period.
+TIC-399726097,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-399726097,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-399726097,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-399726097,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-399726097,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-399726097,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-399726097,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-399726097,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-399726097,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-399726097,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-399726097,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-399726097,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-399726097,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-399726097,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-399726097,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-399726097,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-399726097,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-399726097,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-399726097,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-399726097,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-399726097,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-399726097,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-399726097,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-399726097,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-399726097,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-399726097,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-399726097,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-399726097,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-399726097,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-399726097,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-399726097,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-399726097,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-399726097,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-399726097,Report: Eumemic,2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 399726097,0.966772,,2026-10-08. In a list of signals.
+TIC-399726097,Report: Brkic365/exoplanet-hunt,2026-12-24,https://github.com/Brkic365/exoplanet-hunt,match,TIC 399726097,0.967191,,2026-11-23. In a list of signals. Sector 98 list.
+TIC-399726097,Report: Claybrook 2026,2026-12-24,https://zenodo.org/records/24680207,match,TIC 399726097,0.966771,,2026-12-01. Planet candidate.
+TIC-399726097,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-399726097,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-399726097,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 399726097,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-399726097,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 399726097,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-399726097,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-399726097,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-399726097,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-399726097,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-399726097,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-399726097,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-399726097,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-456905345,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 456905345,3.591743107,,Listed with same period.
+TIC-456905345,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,match,TIC 456905345,3.591768,,Listed with same period.
+TIC-456905345,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,ambiguous,,,,Star number appears in the text; no period read. Source read only in part.
+TIC-456905345,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-456905345,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,match,TIC 456905345,3.591764,,Listed with same period.
+TIC-456905345,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-456905345,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-456905345,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-456905345,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-456905345,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-456905345,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-456905345,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-456905345,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-456905345,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-456905345,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-456905345,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-456905345,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-456905345,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-456905345,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-456905345,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-456905345,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-456905345,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-456905345,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-456905345,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-456905345,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-456905345,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-456905345,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-456905345,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-456905345,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-456905345,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-456905345,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-456905345,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-456905345,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-456905345,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-456905345,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-456905345,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-456905345,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-456905345,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-456905345,Report: Eumemic,2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 456905345,3.591743,,2026-10-08. In a list of signals.
+TIC-456905345,Report: Wachter 2026,2026-12-24,https://zenodo.org/records/24391920,match,TIC 456905345,3.591781,,2026-11-20. Planet candidate. On target; FPP 0.110.
+TIC-456905345,Report: Claybrook 2026,2026-12-24,https://zenodo.org/records/24680207,match,TIC 456905345,3.591764,,2026-12-01. Planet candidate.
+TIC-456905345,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-456905345,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-456905345,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 456905345,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-456905345,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 456905345,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-456905345,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-456905345,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-456905345,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-456905345,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-456905345,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-456905345,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-456905345,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-167723381,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,no_match,,,,Star not found.
+TIC-167723381,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-167723381,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,ambiguous,,,,Star number appears in the text; no period read. Source read only in part.
+TIC-167723381,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-167723381,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-167723381,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-167723381,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-167723381,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-167723381,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-167723381,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,ambiguous,,,,Star number appears in the text; no period read.
+TIC-167723381,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-167723381,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-167723381,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-167723381,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-167723381,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-167723381,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-167723381,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-167723381,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-167723381,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-167723381,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-167723381,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-167723381,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-167723381,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,ambiguous,,,,Star number appears in the text; no period read.
+TIC-167723381,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-167723381,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,ambiguous,,,,Star number appears in the text; no period read.
+TIC-167723381,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-167723381,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-167723381,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-167723381,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-167723381,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-167723381,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-167723381,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-167723381,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-167723381,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-167723381,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-167723381,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-167723381,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-167723381,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-167723381,"Report: Pinho 2026, planet-hunt",2026-12-24,https://github.com/rpinho/planet-hunt,match,TIC 167723381,2.09,,"2026-10-12. Planet candidate. 1.7 Earth radii if on target, with caveats."
+TIC-167723381,"Report: Gathright 2026, Transit Trials",2026-12-24,https://github.com/derek/transit-trials,match,TIC 167723381,2.089224,,2026-11-28. Reported as coming from another star. Placed on a neighbouring star.
+TIC-167723381,"Report: Goyal 2026, version 3",2026-12-24,https://zenodo.org/records/24848635,match,TIC 167723381,2.089223,,2026-12-04. Reported as coming from another star. Source 24.1 arcsec from the target.
+TIC-167723381,Report: furaga 2026,2026-12-24,https://zenodo.org/records/25109947,match,TIC 167723381,2.089223,,2026-12-12. Reported as coming from another star. Placed on TIC 167723385.
+TIC-167723381,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-167723381,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-167723381,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 167723381,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-167723381,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 167723381,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-167723381,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-167723381,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-167723381,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-167723381,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-167723381,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-167723381,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-167723381,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-186700494,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,no_match,,,,Star not found.
+TIC-186700494,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-186700494,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,ambiguous,,,,Star listed with another period only. Source read only in part.
+TIC-186700494,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-186700494,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-186700494,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-186700494,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-186700494,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-186700494,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-186700494,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-186700494,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-186700494,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-186700494,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-186700494,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-186700494,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-186700494,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-186700494,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-186700494,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-186700494,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-186700494,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-186700494,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-186700494,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-186700494,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-186700494,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-186700494,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-186700494,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-186700494,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-186700494,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-186700494,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-186700494,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-186700494,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-186700494,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-186700494,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-186700494,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-186700494,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-186700494,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-186700494,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-186700494,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-186700494,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-186700494,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-186700494,"GitHub, wide search",2026-12-24,https://github.com,partial,,,,"No report of this signal found. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-186700494,"Zenodo, wide search",2026-12-24,https://zenodo.org,partial,,,,"No report of this signal found. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-186700494,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-186700494,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-186700494,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-186700494,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-186700494,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-186700494,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-186700494,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-229479346,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,no_match,,,,Star not found.
+TIC-229479346,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-229479346,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,partial,,,,Star not found. Source read only in part.
+TIC-229479346,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-229479346,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-229479346,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-229479346,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-229479346,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-229479346,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-229479346,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-229479346,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-229479346,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-229479346,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-229479346,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-229479346,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-229479346,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-229479346,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-229479346,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-229479346,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-229479346,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-229479346,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-229479346,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-229479346,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,ambiguous,,,,Star number appears in the text; no period read.
+TIC-229479346,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-229479346,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-229479346,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-229479346,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-229479346,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-229479346,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-229479346,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-229479346,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-229479346,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-229479346,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-229479346,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-229479346,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-229479346,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-229479346,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-229479346,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-229479346,"Report: Yavuz 2026 (Planodia), sector 54",2026-12-24,https://zenodo.org/records/23680741,match,TIC 229479346,4.91972,,"2026-10-27. In a list of signals. Sector list, marked new."
+TIC-229479346,Report: Antimatter543/oddball-worlds,2026-12-24,https://github.com/Antimatter543/oddball-worlds,match,TIC 229479346,4.92272,,"2026-11-16. In a list of signals. Label: unclear, not checked in the pixels."
+TIC-229479346,"Report: Gathright 2026, Transit Trials",2026-12-24,https://github.com/derek/transit-trials,match,TIC 229479346,4.922714,,2026-11-28. Reported as coming from another star. Placed on a G 17.9 star 32.7 arcsec away.
+TIC-229479346,Report: mat092011/planet-hunter,2026-12-24,https://github.com/mat092011/planet-hunter,match,TIC 229479346,14.767747,,"2026-12-13. Reported as coming from another star. Listed at three times the period, with an offset of 32 arcsec."
+TIC-229479346,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-229479346,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-229479346,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 229479346,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-229479346,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 229479346,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-229479346,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-229479346,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-229479346,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-229479346,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-229479346,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-229479346,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-229479346,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-232623462,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,no_match,,,,Star not found.
+TIC-232623462,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-232623462,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,partial,,,,Star not found. Source read only in part.
+TIC-232623462,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-232623462,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-232623462,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-232623462,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-232623462,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-232623462,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-232623462,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-232623462,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-232623462,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-232623462,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-232623462,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-232623462,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-232623462,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-232623462,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-232623462,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-232623462,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-232623462,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-232623462,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-232623462,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-232623462,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-232623462,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-232623462,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-232623462,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-232623462,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-232623462,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-232623462,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-232623462,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-232623462,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-232623462,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-232623462,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-232623462,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-232623462,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-232623462,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-232623462,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-232623462,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-232623462,"Report: Gathright 2026, Transit Trials",2026-12-24,https://github.com/derek/transit-trials,match,TIC 232623462,1.845675,,"2026-11-28. Search peak only. Third search peak, not followed up."
+TIC-232623462,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-232623462,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-232623462,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 232623462,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-232623462,"Zenodo, wide search",2026-12-24,https://zenodo.org,partial,,,,"No report of this signal found. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-232623462,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-232623462,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-232623462,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-232623462,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-232623462,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-232623462,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-232623462,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-31703582,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,no_match,,,,Star not found.
+TIC-31703582,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-31703582,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,partial,,,,Star not found. Source read only in part.
+TIC-31703582,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-31703582,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-31703582,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-31703582,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-31703582,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-31703582,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-31703582,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,ambiguous,,,,Star number appears in the text; no period read.
+TIC-31703582,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-31703582,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-31703582,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-31703582,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-31703582,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-31703582,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-31703582,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-31703582,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-31703582,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-31703582,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-31703582,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-31703582,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-31703582,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-31703582,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-31703582,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,ambiguous,,,,Star number appears in the text; no period read.
+TIC-31703582,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-31703582,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-31703582,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-31703582,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-31703582,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-31703582,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-31703582,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-31703582,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-31703582,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-31703582,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-31703582,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-31703582,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-31703582,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-31703582,Report: Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,match,TIC 31703582,2.023903,,2026-11-16. Planet candidate. New candidate.
+TIC-31703582,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-31703582,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-31703582,"GitHub, wide search",2026-12-24,https://github.com,partial,,,,"No report of this signal found. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-31703582,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 31703582,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-31703582,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-31703582,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-31703582,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-31703582,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-31703582,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-31703582,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-31703582,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-79490453,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,no_match,,,,Star not found.
+TIC-79490453,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,match,TIC 79490453,8.374367,,Listed with same period.
+TIC-79490453,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,match,TIC 79490453,8.3743864,,Listed with same period. Source read only in part.
+TIC-79490453,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-79490453,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,match,TIC 79490453,8.374373,,Listed with same period.
+TIC-79490453,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-79490453,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-79490453,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-79490453,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-79490453,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-79490453,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-79490453,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-79490453,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-79490453,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-79490453,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-79490453,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,ambiguous,,,,Star number appears in the text; no period read.
+TIC-79490453,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-79490453,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-79490453,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-79490453,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-79490453,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-79490453,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-79490453,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-79490453,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-79490453,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-79490453,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-79490453,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-79490453,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-79490453,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-79490453,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-79490453,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-79490453,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-79490453,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-79490453,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-79490453,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-79490453,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-79490453,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-79490453,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-79490453,Report: Barve 2026 (Tessa),2026-12-24,https://zenodo.org/records/23958000,match,TIC 79490453,8.374386,,2026-11-04. Planet candidate. First report.
+TIC-79490453,Report: Claybrook 2026,2026-12-24,https://zenodo.org/records/24680207,match,TIC 79490453,8.374373,,2026-12-01. Planet candidate.
+TIC-79490453,Report: Faschian 2026,2026-12-24,https://arxiv.org/abs/2612.26493,match,TIC 79490453,8.3743569,,2026-12-16. Planet candidate.
+TIC-79490453,Report: Kriebel 2026,2026-12-24,https://zenodo.org/records/25468603,match,TIC 79490453,8.37435,,2026-12-20. Planet candidate.
+TIC-79490453,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-79490453,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-79490453,"GitHub, wide search",2026-12-24,https://github.com,partial,,,,"No report of this signal found. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-79490453,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 79490453,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-79490453,"arXiv, wide search",2026-12-24,https://arxiv.org,match,TIC 79490453,,,See the reports listed for this star. 851 papers read with their tables.
+TIC-79490453,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-79490453,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-79490453,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-79490453,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-79490453,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-142615362,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,no_match,,,,Star not found.
+TIC-142615362,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-142615362,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,partial,,,,Star not found. Source read only in part.
+TIC-142615362,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-142615362,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-142615362,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-142615362,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-142615362,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-142615362,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-142615362,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-142615362,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-142615362,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-142615362,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-142615362,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-142615362,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-142615362,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-142615362,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-142615362,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-142615362,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-142615362,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-142615362,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-142615362,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-142615362,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-142615362,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-142615362,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-142615362,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-142615362,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-142615362,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-142615362,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-142615362,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-142615362,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-142615362,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-142615362,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-142615362,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-142615362,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-142615362,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-142615362,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-142615362,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-142615362,"Report: Gathright 2026, Transit Trials",2026-12-24,https://github.com/derek/transit-trials,match,TIC 142615362,0.653877,,"2026-11-26. Search peak only. Strongest peak of this star in the output of a test with artificial signals (tests/scorecard_baseline_run.json); rejected there by a rule, not followed up."
+TIC-142615362,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-142615362,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-142615362,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 142615362,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-142615362,"Zenodo, wide search",2026-12-24,https://zenodo.org,partial,,,,"No report of this signal found. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-142615362,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-142615362,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-142615362,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-142615362,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-142615362,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-142615362,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-142615362,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-198079261,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,no_match,,,,Star not found.
+TIC-198079261,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-198079261,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,partial,,,,Star not found. Source read only in part.
+TIC-198079261,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-198079261,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-198079261,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-198079261,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-198079261,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-198079261,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-198079261,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,ambiguous,,,,Star number appears in the text; no period read.
+TIC-198079261,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-198079261,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-198079261,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-198079261,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-198079261,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-198079261,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-198079261,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-198079261,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-198079261,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-198079261,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-198079261,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-198079261,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-198079261,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-198079261,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-198079261,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,ambiguous,,,,Star number appears in the text; no period read.
+TIC-198079261,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-198079261,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-198079261,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-198079261,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-198079261,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-198079261,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,ambiguous,,,,Star number appears in the text; no period read.
+TIC-198079261,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-198079261,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,match,TIC 198079261,2.817626381,,Listed with same period. Source read only in part.
+TIC-198079261,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-198079261,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-198079261,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-198079261,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-198079261,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-198079261,"Report: Lastovka, Barclay, Wilson and Gilbert 2026",2026-12-24,https://arxiv.org/abs/2610.28518,match,TIC 198079261,2.81762,,2026-10-20. Planet candidate. First report. Smallest candidate of that survey.
+TIC-198079261,Report: Park 2026,2026-12-24,https://zenodo.org/records/24296306,match,TIC 198079261,2.817636,,2026-10-23. Planet candidate.
+TIC-198079261,"Report: Reckling 2026, supplement",2026-12-24,https://zenodo.org/records/23854096,match,TIC 198079261,2.817626,,2026-11-01. In a list of signals.
+TIC-198079261,"Report: Gathright 2026, Transit Trials",2026-12-24,https://github.com/derek/transit-trials,match,TIC 198079261,2.817619,,2026-11-28. In a list of signals. Lead.
+TIC-198079261,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-198079261,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 198079261,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-198079261,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 198079261,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-198079261,"arXiv, wide search",2026-12-24,https://arxiv.org,match,TIC 198079261,,,See the reports listed for this star. 851 papers read with their tables.
+TIC-198079261,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-198079261,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-198079261,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-198079261,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-198079261,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-198079261,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-306635997,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,no_match,,,,Star not found.
+TIC-306635997,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-306635997,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,partial,,,,Star not found. Source read only in part.
+TIC-306635997,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-306635997,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-306635997,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-306635997,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-306635997,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-306635997,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-306635997,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,ambiguous,,,,Star number appears in the text; no period read.
+TIC-306635997,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-306635997,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-306635997,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-306635997,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-306635997,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-306635997,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-306635997,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-306635997,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-306635997,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-306635997,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-306635997,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-306635997,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-306635997,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-306635997,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-306635997,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,ambiguous,,,,Star number appears in the text; no period read.
+TIC-306635997,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-306635997,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-306635997,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-306635997,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-306635997,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-306635997,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,ambiguous,,,,Star number appears in the text; no period read.
+TIC-306635997,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-306635997,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-306635997,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-306635997,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-306635997,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-306635997,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-306635997,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-306635997,"Report: HERESY Lab case H-004, as cited by Goyal 2026",2026-12-24,https://zenodo.org/records/24848635,match,TIC 306635997,1.8231682,,2026-10-23. Planet candidate. First report.
+TIC-306635997,Report: Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,match,TIC 306635997,1.823163,,2026-11-16. Planet candidate. Independent recovery.
+TIC-306635997,Report: Park 2026,2026-12-24,https://zenodo.org/records/24296306,match,TIC 306635997,1.823164,,2026-11-17. Planet candidate.
+TIC-306635997,"Report: Gathright 2026, Transit Trials",2026-12-24,https://github.com/derek/transit-trials,match,TIC 306635997,1.823023,,"2026-11-28. Search peak only. Highest search peak, not followed up."
+TIC-306635997,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-306635997,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-306635997,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 306635997,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-306635997,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 306635997,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-306635997,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-306635997,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-306635997,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-306635997,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-306635997,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-306635997,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-306635997,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-346444896,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,no_match,,,,Star not found.
+TIC-346444896,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-346444896,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,partial,,,,Star not found. Source read only in part.
+TIC-346444896,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-346444896,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,no_match,,,,Star not found.
+TIC-346444896,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-346444896,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-346444896,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-346444896,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,no_match,,,,Star not found.
+TIC-346444896,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-346444896,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-346444896,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-346444896,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-346444896,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-346444896,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-346444896,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-346444896,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-346444896,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-346444896,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-346444896,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-346444896,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-346444896,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-346444896,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-346444896,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-346444896,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-346444896,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-346444896,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-346444896,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-346444896,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-346444896,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-346444896,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-346444896,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-346444896,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-346444896,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-346444896,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-346444896,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-346444896,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-346444896,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-346444896,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-346444896,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-346444896,"GitHub, wide search",2026-12-24,https://github.com,partial,,,,"No report of this signal found. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-346444896,"Zenodo, wide search",2026-12-24,https://zenodo.org,partial,,,,"No report of this signal found. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-346444896,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-346444896,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-346444896,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-346444896,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-346444896,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-346444896,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-346444896,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
+TIC-101653309,"Eumemic, github eumemic/exoplanets",2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 101653309,0.703442336,,Listed with same period.
+TIC-101653309,"Claybrook, github AClaybrook/tess-planet-candidates",2026-12-24,https://github.com/AClaybrook/tess-planet-candidates,no_match,,,,Star not found.
+TIC-101653309,"Tessa, github Rishi943/tessa",2026-12-24,https://github.com/Rishi943/tessa,partial,,,,Star not found. Source read only in part.
+TIC-101653309,"FBLS, github isakruas/fbls",2026-12-24,https://zenodo.org/records/24093964,no_match,,,,Star not found.
+TIC-101653309,Claybrook 2026-12-01,2026-12-24,https://zenodo.org/records/24733521,ambiguous,,,,Star listed with another period only.
+TIC-101653309,RAVEN 2026,2026-12-24,https://zenodo.org/records/19661443,no_match,,,,Star not found.
+TIC-101653309,ExoMiner++ S1-67,2026-12-24,https://zenodo.org/records/15466293,no_match,,,,Star not found.
+TIC-101653309,ExoMiner++ 2.0,2026-12-24,https://zenodo.org/records/17707413,no_match,,,,Star not found.
+TIC-101653309,Pinho 2026,2026-12-24,https://zenodo.org/records/23895440,ambiguous,,,,Star number appears in the text; no period read.
+TIC-101653309,Goyal 2026,2026-12-24,https://zenodo.org/records/24290801,no_match,,,,Star not found.
+TIC-101653309,"T16 2026, arXiv:2604.18579",2026-12-24,https://arxiv.org/abs/2604.18579,unavailable,,,,"Archive out of service. The list covers TESS Cycle 1, the southern sectors."
+TIC-101653309,Skydex,2026-12-24,,no_match,,,,Star not found.
+TIC-101653309,ExoFOP TOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-101653309,ExoFOP CTOI,2026-12-24,https://exofop.ipac.caltech.edu/tess/,no_match,,,,Star not found.
+TIC-101653309,Zenodo 23957937,2026-12-24,https://zenodo.org/records/23957937,no_match,,,,Star not found.
+TIC-101653309,Zenodo 23958000,2026-12-24,https://zenodo.org/records/23958000,no_match,,,,Star not found.
+TIC-101653309,Zenodo 23957956,2026-12-24,https://zenodo.org/records/23957956,no_match,,,,Star not found.
+TIC-101653309,Zenodo 23584959,2026-12-24,https://zenodo.org/records/23584959,no_match,,,,Star not found.
+TIC-101653309,Zenodo 24444055,2026-12-24,https://zenodo.org/records/24444055,no_match,,,,Star not found.
+TIC-101653309,Zenodo 24058692,2026-12-24,https://zenodo.org/records/24058692,no_match,,,,Star not found.
+TIC-101653309,Zenodo 23541981,2026-12-24,https://zenodo.org/records/23541981,partial,,,,Star not found. Source read only in part.
+TIC-101653309,Zenodo 24094455,2026-12-24,https://zenodo.org/records/24094455,no_match,,,,Star not found.
+TIC-101653309,Zenodo 24621292,2026-12-24,https://zenodo.org/records/24621292,no_match,,,,Star not found.
+TIC-101653309,Zenodo 24076497,2026-12-24,https://zenodo.org/records/24076497,no_match,,,,Star not found.
+TIC-101653309,Zenodo 24848635,2026-12-24,https://zenodo.org/records/24848635,no_match,,,,Star not found.
+TIC-101653309,Zenodo 25055686,2026-12-24,https://zenodo.org/records/25055686,no_match,,,,Star not found.
+TIC-101653309,Zenodo 25058713,2026-12-24,https://zenodo.org/records/25058713,partial,,,,Star not found. Source read only in part.
+TIC-101653309,Zenodo 23535544,2026-12-24,https://zenodo.org/records/23535544,no_match,,,,Star not found.
+TIC-101653309,Zenodo 23858324,2026-12-24,https://zenodo.org/records/23858324,no_match,,,,Star not found.
+TIC-101653309,Zenodo 24761665,2026-12-24,https://zenodo.org/records/24761665,no_match,,,,Star not found.
+TIC-101653309,Zenodo 24296306,2026-12-24,https://zenodo.org/records/24296306,no_match,,,,Star not found.
+TIC-101653309,Zenodo 25014343,2026-12-24,https://zenodo.org/records/25014343,no_match,,,,Star not found.
+TIC-101653309,Zenodo 23854096,2026-12-24,https://zenodo.org/records/23854096,partial,,,,Star not found. Source read only in part.
+TIC-101653309,Zenodo 23664505,2026-12-24,https://zenodo.org/records/23664505,no_match,,,,Star not found.
+TIC-101653309,Zenodo 24281869,2026-12-24,https://zenodo.org/records/24281869,no_match,,,,Star not found.
+TIC-101653309,Zenodo 24201238,2026-12-24,https://zenodo.org/records/24201238,partial,,,,Star not found. Source read only in part.
+TIC-101653309,Zenodo 23854128,2026-12-24,https://zenodo.org/records/23854128,no_match,,,,Star not found.
+TIC-101653309,Zenodo 22133172,2026-12-24,https://zenodo.org/records/22133172,no_match,,,,Star not found.
+TIC-101653309,Report: Eumemic,2026-12-24,https://github.com/eumemic/exoplanets,match,TIC 101653309,0.703442,,2026-10-08. In a list of signals.
+TIC-101653309,Report: Pinho 2026,2026-12-24,https://zenodo.org/records/23483532,match,TIC 101653309,0.7034,,2026-10-19. Planet candidate. 1.30 Earth radii.
+TIC-101653309,Report: raidwaleed/astro-hunter,2026-12-24,https://github.com/raidwaleed/astro-hunter,match,TIC 101653309,0.70344,,"2026-12-22. In a list of signals. Recovered, marked as already claimed."
+TIC-101653309,"NEMESIS II, arXiv:2611.21758",2026-12-24,https://arxiv.org/abs/2611.21758,partial,,,,Star not in the text of the paper. The full table of 262 candidates was not available.
+TIC-101653309,"Lastovka et al. 2026, tables",2026-12-24,https://zenodo.org/records/23504163,no_match,,,,Star not in the tables of candidates and detections.
+TIC-101653309,"GitHub, wide search",2026-12-24,https://github.com,match,TIC 101653309,,,"See the reports listed for this star. 2,547 repositories read; 2,505 less relevant ones and 11 very large ones not read."
+TIC-101653309,"Zenodo, wide search",2026-12-24,https://zenodo.org,match,TIC 101653309,,,"See the reports listed for this star. All 1,432 records on TESS, transits or planets since 2021 read; 47 of them only in part."
+TIC-101653309,"arXiv, wide search",2026-12-24,https://arxiv.org,no_match,,,,No report of this signal found. 851 papers read with their tables.
+TIC-101653309,VizieR,2026-12-24,https://vizier.cds.unistra.fr,no_match,,,,"No report of this signal found. Catalogues of transits, planets, eclipses and variables."
+TIC-101653309,NASA two-minute detection lists,2026-12-24,https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html,no_match,,,,"No report of this signal found. 134 lists, sectors 1 to 109."
+TIC-101653309,NASA full-frame detection reports,2026-12-24,https://archive.stsci.edu/hlsp/tess-spoc,no_match,,,,"No report of this signal found. Reports on 114,536 stars."
+TIC-101653309,Planet Hunters TESS Talk,2026-12-24,,no_match,,,,No report of this signal found. Searched by star number.
+TIC-101653309,SIMBAD,2026-12-24,https://simbad.cds.unistra.fr,unavailable,,,,No report of this signal found. Service not answering on 24 December.
+TIC-101653309,"Faschian 2026, arXiv:2612.26493",2026-12-24,https://arxiv.org/abs/2612.26493,no_match,,,,Star not in the candidate table.
