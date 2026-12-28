@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the exact release or archived dataset version you used, and credit the underlying observations and catalogues."
 title: "Planet Hunting: Independent TESS Survey Results"
 type: dataset
-version: v2026.12.27.1
+version: v2026.12.27.2
 date-released: "2026-12-27"
 doi: 10.5281/zenodo.25547464
 authors:
