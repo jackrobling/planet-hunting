@@ -17,7 +17,7 @@ import pandas as pd
 
 TODAY = dt.date.today().isoformat()
 REPO = "https://github.com/jackrobling/planet-hunting"
-PAGES = [("index.html", "Overview"), ("tic-154904433.html", "New candidate"), ("survey-v2.html", "Main survey"), ("tic-264003924.html", "TIC 264003924"),
+PAGES = [("index.html", "Overview"), ("tic-154904433.html", "New candidate"), ("survey-v2.html", "Main survey"), ("checked-signals.html", "25 signals checked"), ("tic-264003924.html", "TIC 264003924"),
          ("rubin.html", "Rubin and TESS"), ("m-dwarf-search.html", "Earlier: M dwarfs"), ("usp-pilot.html", "Earlier: short orbits"),
          ("sector-61.html", "Earlier: Sector 61"), ("methods.html", "Methods"), ("glossary.html", "Glossary")]
 DESCRIPTION = ("A home search of public NASA TESS data for planets around nearby red dwarfs: star lists, signals, "
@@ -878,6 +878,8 @@ def page_methods(S, out):
         ("TIC 264003924 neighbour IDs (2026-12-21)", "Gaia DR3 2302635458923524608 and 2302635463214072320",
          "Gaia DR3 2302635458923524480 and 2302635463214072192; the last digits had been rounded by a float conversion. "
          "Positions, magnitudes and statistics were correct"),
+        ("Position errors (2026-12-27)", "the dips of TIC 186700494 and TIC 232623462 come from neighbouring stars",
+         "open: the errors of that measurement were too small, as a check on confirmed planets showed"),
     ], columns=["item", "was", "now"])
     body.append(Table(corr2, [("item", "Item", "", "text", 0), ("was", "Was", "", "text", 0), ("now", "Now", "", "text", 0)],
                       desc="statements corrected", csv=tbl_csv(corr2, out, "site_corrections.csv"), wrap={"was", "now"}).html())
@@ -894,6 +896,7 @@ def page_methods(S, out):
 
 
 DATA_DESC = {
+    "checked_signals.csv": "25 recovered signals with status, odds and first report",
     "mdwarf_targets_1089.csv": "M-dwarf search targets with stellar parameters",
     "mdwarf_detections_vetted.csv": "M-dwarf search detections with verdicts and reasons",
     "mdwarf_inverted_control.csv": "real vs inverted detection counts",
@@ -1026,6 +1029,7 @@ LATER = [("v26-20261223-073800", "the 7,335 stars of the main survey, again", "2
          ("v27-20261223-151334", "stars that also have 2-min data, first half", "2.7"), ("v27-20261223-160227", "stars that also have 2-min data, second half", "2.7")]
 TESSA = "https://github.com/Rishi943/tessa"
 LEAD = 32032816
+CHECKED = "v2026.12.27.3"              # release with the statuses of the 25 recovered signals; copy in <src>/releases
 NONE_FOUND = ("none found", "")
 LATER_LOC = {154809195: "ev3", 286763141: "ev3"}      # the run could not locate dips with few events per sector; repeated after the correction
 LATER_REPORTS = {
@@ -1058,7 +1062,7 @@ def later_searches(S, out, known):
             rec.append({"tic": tic, "joint_P": r.joint_P, "joint_T0": r.joint_T0, "joint_dur_h": r.joint_dur_h, "joint_depth_ppm": r.joint_depth_ppm, "snr": r.snr,
                         "window_snr": r.window_snr, "control_max": r.control_max, "z_target": z, "report": LATER_REPORTS[tic]})
     rec = pd.DataFrame(rec)
-    rec["source"] = np.where(rec.z_target >= 3, "a neighbouring star", "this star")
+    rec["source"] = np.where(rec.z_target >= 3, "open", "this star")
     off = sorted(rec[rec.z_target >= 3].tic)
     new = sum(r["fresh"] for r in rows)
     R = json.loads((src / "results" / "followup" / str(LEAD) / "result.json").read_text())
@@ -1078,11 +1082,11 @@ def later_searches(S, out, known):
             "Version 2.7 has a new test against older data: the dip must stand out among 100 false periods, keep its timing and have the shape of a transit. The rest of this page describes version 2.5.</p>",
             Table(pd.DataFrame(rows), [("label", "Stars", "", "text", 0), ("version", "Version", "", "text", 0), ("stars", "Searched", "", "int", 0), ("fresh", "For the first time", "", "int", 0),
                                        ("tested", "Signals tested in older data", "", "int", 0), ("passed", "Passed", "", "int", 0)], desc="a star can be in more than one row", csv="survey_v2_later_stars.csv").html(),
-            f"<p>{word(len(rec)).capitalize()} signals passed that are not in the list above or on their own page. Others had already reported {word(earlier)} of them. The dips of TIC {off[0]} and TIC {off[1]} come from neighbouring stars. The last is TIC {LEAD}.</p>",
+            f"<p>{word(len(rec)).capitalize()} signals passed that are not in the list above or on their own page. Others had already reported {word(earlier)} of them. The last is TIC {LEAD}. The first position measurement put the dips of TIC {off[0]} and TIC {off[1]} on neighbouring stars; its errors were too small, and both are <a href=\"checked-signals.html\">open</a> now.</p>",
             Table(rec.sort_values("tic"), [("tic", "TIC", "", "int", 0), ("report", "First report found", "", "link", 0), ("joint_P", "Period", "d", "num", 5), ("source", "Dip comes from", "", "text", 0),
                                            ("joint_depth_ppm", "Depth", "ppm", "num", 0), ("snr", "SNR", "", "num", 1), ("window_snr", "SNR in older data", "", "num", 1),
                                            ("control_max", "Best false period", "", "num", 1), ("z_target", "Offset", "σ", "num", 1)],
-                  desc="all tests were blind; version 2.7 passes a signal if at most 4 of 100 false periods do as well; version 2.6 tested TIC 9066956, against 30; offset: distance of the dip from the star, in units of its uncertainty",
+                  desc="all tests were blind; version 2.7 passes a signal if at most 4 of 100 false periods do as well; version 2.6 tested TIC 9066956, against 30; offset: first measurement, in units of its uncertainty, replaced on the page of the 25 signals",
                   csv="survey_v2_later_recovered.csv").html(),
             h3(f"TIC {LEAD}: a possible planet, not confirmed"),
             f"<p>This red dwarf, 208 light-years away, dims by {a['joint_depth'] * 100:.2f}% every {a['joint_P']:.4f} days. A planet of about {rp:.1f} times Earth's size would do that. "
@@ -1329,9 +1333,71 @@ def page_glossary(S, out):
     page("glossary.html", "Glossary", "".join(body), out)
 
 
-FILE_GROUPS = [("Main survey", "survey_v2_"), ("TIC 264003924", "tic264003924_"), ("Earlier: M dwarfs", "mdwarf_"), ("Earlier: short orbits", "usp_pilot_"),
+FILE_GROUPS = [("Main survey", "survey_v2_"), ("25 signals checked", "checked_"), ("TIC 264003924", "tic264003924_"), ("Earlier: M dwarfs", "mdwarf_"), ("Earlier: short orbits", "usp_pilot_"),
                ("Earlier: Sector 61", "sector61_"), ("Rubin and TESS", "rubin_"), ("Methods", "methods_"), ("Methods", "site_")]
-FILES_FIRST = ["survey_v2_stars.csv", "survey_v2_recovered.csv", "survey_v2_sensitivity.csv", "mdwarf_detections_vetted.csv", "sector61_detections.csv"]
+FILES_FIRST = ["survey_v2_stars.csv", "survey_v2_recovered.csv", "checked_signals.csv", "survey_v2_sensitivity.csv", "mdwarf_detections_vetted.csv", "sector61_detections.csv"]
+
+
+def release_rows(text):
+    """TIC -> cells of the status tables in the release text."""
+    head, out = None, {}
+    for line in text.splitlines():
+        c = [x.strip() for x in line.strip().strip("|").split("|")] if line.startswith("|") else None
+        if c is None:
+            head = None
+        elif c[0] == "TIC":
+            head = c
+        elif head and head[-1].startswith("Earlier reports") and c[0].isdigit():
+            out[int(c[0])] = dict(zip(head, c))
+    return out
+
+
+def page_checked(S, out):
+    """Statuses of the 25 recovered signals, from the files of the release."""
+    d = S["src"] / "releases" / CHECKED
+    pk = next((d / "runs").iterdir())
+    sig, loc = pd.read_csv(pk / "signals.csv"), pd.read_csv(pk / "localization.csv").set_index("signal_id")
+    odds = pd.read_csv(d / "evidence" / "false_positive_odds.csv").set_index("tic")
+    text = release_rows((d / "README.md").read_text(encoding="utf-8"))
+    first = re.compile(r"^(.*?) \((\d{4}-\d{2}-\d{2})(, [^)]*)?\)(?:;|$)")
+    rows = []
+    for r in sig.itertuples():
+        status = next((x for x in ("Likely planet", "Open", "Off target") if r.reason.startswith(x)), None)
+        rad = re.search(r"Radius ([0-9.]+) Earth radii", r.reason)
+        rep = re.search(r"Earlier reports: (.*)", r.reason)
+        rep = text[r.tic]["Earlier reports, first one first"] if r.tic in text else rep.group(1) if rep else ""
+        m = first.match(rep)
+        if status is None or not (m or rep == "none found"):
+            raise SystemExit(f"TIC {r.tic}: status or first report not readable")
+        o = odds.loc[r.tic] if r.tic in odds.index else {}
+        rows.append({"status": status, "tic": r.tic, "period_d": r.period_d, "radius_earth": float(rad.group(1)) if rad else np.nan, "depth_ppm": r.depth_ppm,
+                     "offset_sigma": loc.offset_sigma[r.signal_id], "fpp": o.get("fpp", np.nan), "nfpp": o.get("nfpp", np.nan),
+                     "nfpp_with_4_percent_position_failure": o.get("nfpp_with_4_percent_position_failure", np.nan),
+                     "first_report": f"{m.group(1)}, {m.group(2)}{m.group(3) or ''}" if m else "none found"})
+    t = pd.DataFrame(rows)
+    t = t.iloc[np.argsort(t.status.map({"Likely planet": 0, "Open": 1, "Off target": 2}), kind="stable")]
+    n = t.status.value_counts().to_dict()
+    S["checked"] = {**n, "none": int((t.first_report == "none found").sum())}
+    if len(t) != 25 or S["checked"]["none"] != 2:
+        raise SystemExit("the text about the 25 signals disagrees with the release")
+    rel = f"{REPO}/tree/{CHECKED}/releases/{CHECKED}"
+    small = lambda x: ("—" if isnan(x) else "&lt;0.0001" if x < 1e-4 else f"{x:.4f}", x)  # noqa: E731
+    shown = t.assign(n1=t.nfpp.map(small), n2=t.nfpp_with_4_percent_position_failure.map(small))
+    body = ["<h1>25 signals checked</h1>",
+            f"<p>25 signals passed at least one test in TESS data that had not been used to find them. <b>{word(n['Likely planet']).capitalize()} are likely planets, {word(n['Open'])} are open, and {word(n['Off target'])} come from a neighbouring star. None is confirmed.</b> "
+            f"Other people reported {word(25 - S['checked']['none'])} of them first.</p>",
+            "<p>TESS pixels are 21″ wide, so a dip can come from a fainter star nearby. The position of each dip was measured on the pixels, and the same measurement was checked on 60 confirmed planets. "
+            "An open signal needs a telescope that separates the star from its neighbours.</p>",
+            f'<p>Transit times and the neighbours to check are in the <a href="{rel}/evidence/follow_up_targets.csv">table for observers</a>. '
+            f'Methods, all earlier reports and all tests are in <a href="{rel}">release {CHECKED}</a>.</p>',
+            h2("The signals"),
+            Table(shown, [("status", "Status", "", "text", 0), ("tic", "TIC", "", "int", 0), ("period_d", "Period", "d", "num", 5), ("radius_earth", "Radius", "R⊕", "num", 1), ("depth_ppm", "Depth", "ppm", "num", 0),
+                      ("offset_sigma", "Offset", "σ", "num", 1), ("fpp", "FPP", "", "num", 3), ("n1", "NFPP", "", "pair", 0),
+                      ("n2", "NFPP, 4% allowance", "", "pair", 0), ("first_report", "First report found", "", "text", 0)],
+                  desc="FPP: probability that the dip is not a planet of this star; NFPP: that it comes from a nearby star; 4% allowance: the measured position is useless in 4% of cases; "
+                       "likely planet: FPP below 0.5, both NFPP below 0.001 and no undecided test; radius if the dip is a planet crossing this star", csv="checked_signals.csv", wrap={"first_report"}).html()]
+    write_csv(t, out, "checked_signals.csv")
+    page("checked-signals.html", "25 signals checked", "".join(body), out)
 
 
 def page_index(S, out):
@@ -1348,6 +1414,8 @@ def page_index(S, out):
          "result": "A new candidate: a possible planet 1.5 times the size of Earth on a 21.7-hour orbit; unconfirmed"},
         {"work": ("Main survey", "survey-v2.html"), "what": f"{prose_int(v['n'])} red dwarfs, orbits of 6 hours to 25 days",
          "result": f"Version 2.4: one new candidate, TIC 154904433.01. Version {v['version']}: {word(v['k'])} signals recovered in older data, all reported earlier by others"},
+        {"work": ("25 signals checked", "checked-signals.html"), "what": "Every signal that passed a test in other data",
+         "result": f"{S['checked']['Likely planet']} likely planets, {S['checked']['Open']} open, {S['checked']['Off target']} from a neighbouring star; none confirmed, {word(25 - S['checked']['none'])} reported first by others"},
         {"work": ("TIC 264003924", "tic-264003924.html"), "what": "One star in detail",
          "result": "A possible planet slightly larger than Earth on an 8-hour orbit, first reported by others; unconfirmed"},
         {"work": ("Rubin and TESS", "rubin.html"), "what": f"{prose_int(len(S['rubin_cands']))} TESS signals ({prose_int(len(S['rubin_cands']) - neb)} on planet-candidate lists, {prose_int(neb)} eclipsing binaries); {S['rubin_tests'].cand.nunique()} testable",
@@ -1427,6 +1495,7 @@ def main():
     page_s61(S, out)
     page_methods(S, out)
     page_new(S, out)
+    page_checked(S, out)
     page_glossary(S, out)
     page_index(S, out)          # last: lists the data files
     privacy_check(out)
