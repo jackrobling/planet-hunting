@@ -878,6 +878,8 @@ def page_methods(S, out):
         ("TIC 264003924 neighbour IDs (2026-12-21)", "Gaia DR3 2302635458923524608 and 2302635463214072320",
          "Gaia DR3 2302635458923524480 and 2302635463214072192; the last digits had been rounded by a float conversion. "
          "Positions, magnitudes and statistics were correct"),
+        ("Earlier reports (2026-12-28)", "TIC 32032816: nobody had proposed it as a candidate; TIC 286763141 and 416713645: Eumemic first; TIC 229479346: Gathright first; TIC 232623462: none found",
+         "first reports: Lastovka et al. 2026-10-20; Tschudi 2026-07-26 and Lafarga et al. 2026-03-23; Yavuz 2026-10-27; Gathright 2026-11-28 (search peak)"),
         ("Position errors (2026-12-27)", "the dips of TIC 186700494 and TIC 232623462 come from neighbouring stars",
          "open: the errors of that measurement were too small, as a check on confirmed planets showed"),
     ], columns=["item", "was", "now"])
@@ -951,8 +953,8 @@ V2_REPORTS = {
     456905345: ("Eumemic tables, 2026-10-08; as a candidate: Wachter, 2026-11-20", EUM, 3.5917431072917188, 1765.377056498055),      # Wachter: zenodo 24391920
     356199013: ("Goyal, 2026-11-16", "https://zenodo.org/records/24290801", 3.718456, 2855.6521),
     167088080: ("Eumemic tables, 2026-10-08; as a candidate: Goyal, 2026-11-16", EUM, 0.9799488801671568, 1325.5903088319803),      # Goyal: zenodo 24290801
-    372784556: ("Eumemic tables, 2026-10-08, at twice the period; as a candidate: Reckling, 2026-10-26", EUM, None, None),      # Reckling: zenodo 23661563
-    229479346: ("Gathright, 2026-11-28, on a neighbouring star", "https://zenodo.org/records/24621292", None, None),
+    372784556: ("Eumemic tables, 2026-10-08, at twice the period; then Reckling, 2026-10-23", EUM, None, None),      # Reckling: zenodo 23661563
+    229479346: ("Yavuz (Planodia), 2026-10-27; on a neighbouring star: Gathright, 2026-11-28", "https://zenodo.org/records/23680741", None, None),
     167723381: ("Goyal, 2026-11-16", "https://zenodo.org/records/24290801", None, None),
     264003924: ("see its page", "tic-264003924.html", None, None)}
 # localization reused from an earlier campaign where the run's own attempt failed (Gaia archive outage)
@@ -1032,12 +1034,14 @@ LEAD = 32032816
 CHECKED = "v2026.12.27.3"              # release with the statuses of the 25 recovered signals; copy in <src>/releases
 NONE_FOUND = ("none found", "")
 LATER_LOC = {154809195: "ev3", 286763141: "ev3"}      # the run could not locate dips with few events per sector; repeated after the correction
+LASTOVKA, RAVEN = "https://arxiv.org/abs/2610.28518", "https://arxiv.org/abs/2603.22597"
 LATER_REPORTS = {
-    9066956: ("TessHunter, 2026-10-21", "https://zenodo.org/records/23541981"),
+    9066956: ("Edwards (TessHunter), 2026-10-06", "https://zenodo.org/records/23541981"),
     154809195: ("Montalto, community TOI, 2022", "https://exofop.ipac.caltech.edu/tess/target.php?id=154809195"),
-    286763141: ("Eumemic tables, 2026-10-08", EUM), 289623211: ("Eumemic tables, 2026-10-08", EUM),
+    286763141: ("Tschudi, TOI-6284.02, 2026-07-26", "https://arxiv.org/abs/2607.23781"), 289623211: ("Eumemic tables, 2026-10-08", EUM),
     118244692: ("Eumemic tables, 2026-10-08, at twice the period", EUM), 399726097: ("Eumemic tables, 2026-10-08", EUM),
-    416713645: ("Eumemic tables, 2026-10-08", EUM), LEAD: ("Tessa tables, 2026-11-03, rejected there", TESSA), 186700494: NONE_FOUND, 232623462: NONE_FOUND}
+    416713645: ("Lafarga et al. (RAVEN), 2026-03-23", RAVEN), LEAD: ("Lastovka, Barclay, Wilson and Gilbert, 2026-10-20", LASTOVKA),
+    186700494: NONE_FOUND, 232623462: ("Gathright, Transit Trials, 2026-11-28, search peak only", "https://github.com/derek/transit-trials")}
 
 
 def later_searches(S, out, known):
@@ -1072,7 +1076,10 @@ def later_searches(S, out, known):
     write_csv(rec.drop(columns=["report", "source"]).assign(first_report=[x for x, _ in rec.report], report_url=[u for _, u in rec.report]), out, "survey_v2_later_recovered.csv")
     write_csv(pd.DataFrame(stars), out, "survey_v2_later_stars.csv")
     rp = math.sqrt(a["joint_depth"]) * 0.2823 * 109.08
-    earlier = len(rec) - len(off) - 1
+    unreported = [t for t in rec.tic if LATER_REPORTS[t] == NONE_FOUND]
+    if len(unreported) != 1:
+        raise SystemExit("the text about earlier reports disagrees with the list")
+    earlier = len(rec) - 1
     tri = json.loads((src / "results" / "followup" / "all_20261223" / "validation" / f"{LEAD}_triceratops_pinned.json").read_text())["summary"]
     odds = tri["FPP_centroid"][0]
     if not 0.015 <= odds < 0.5 or tri["NFPP_centroid"][0] >= 0.001:
@@ -1082,7 +1089,7 @@ def later_searches(S, out, known):
             "Version 2.7 has a new test against older data: the dip must stand out among 100 false periods, keep its timing and have the shape of a transit. The rest of this page describes version 2.5.</p>",
             Table(pd.DataFrame(rows), [("label", "Stars", "", "text", 0), ("version", "Version", "", "text", 0), ("stars", "Searched", "", "int", 0), ("fresh", "For the first time", "", "int", 0),
                                        ("tested", "Signals tested in older data", "", "int", 0), ("passed", "Passed", "", "int", 0)], desc="a star can be in more than one row", csv="survey_v2_later_stars.csv").html(),
-            f"<p>{word(len(rec)).capitalize()} signals passed that are not in the list above or on their own page. Others had already reported {word(earlier)} of them. The last is TIC {LEAD}. The first position measurement put the dips of TIC {off[0]} and TIC {off[1]} on neighbouring stars; its errors were too small, and both are <a href=\"checked-signals.html\">open</a> now.</p>",
+            f"<p>{word(len(rec)).capitalize()} signals passed that are not in the list above or on their own page. Others had already reported {word(earlier)} of them; for TIC {unreported[0]} no earlier report was found. The first position measurement put the dips of TIC {off[0]} and TIC {off[1]} on neighbouring stars; its errors were too small, and both are <a href=\"checked-signals.html\">open</a> now.</p>",
             Table(rec.sort_values("tic"), [("tic", "TIC", "", "int", 0), ("report", "First report found", "", "link", 0), ("joint_P", "Period", "d", "num", 5), ("source", "Dip comes from", "", "text", 0),
                                            ("joint_depth_ppm", "Depth", "ppm", "num", 0), ("snr", "SNR", "", "num", 1), ("window_snr", "SNR in older data", "", "num", 1),
                                            ("control_max", "Best false period", "", "num", 1), ("z_target", "Offset", "σ", "num", 1)],
@@ -1090,12 +1097,13 @@ def later_searches(S, out, known):
                   csv="survey_v2_later_recovered.csv").html(),
             h3(f"TIC {LEAD}: a possible planet, not confirmed"),
             f"<p>This red dwarf, 208 light-years away, dims by {a['joint_depth'] * 100:.2f}% every {a['joint_P']:.4f} days. A planet of about {rp:.1f} times Earth's size would do that. "
-            f'<a href="{TESSA}">Tessa</a>, an automated search, had listed the same dip on 3 November 2026 and rejected it because it was weaker than its limit. <a href="https://zenodo.org/records/23541981">TessHunter</a> had rejected a signal on this star and does not give its period. '
-            'As far as we know, nobody has proposed the star as a planet candidate. One large catalogue, <a href="https://arxiv.org/abs/2604.18579">T16</a>, could not be opened for this check.</p>',
+            f'<a href="{LASTOVKA}">Lastovka, Barclay, Wilson and Gilbert</a> had already proposed it as a planet candidate on 20 October 2026, with a period of 8.0 days and the same first transit. '
+            f'<a href="{TESSA}">Tessa</a>, an automated search, listed the same dip on 3 November 2026 and rejected it because it was weaker than its limit. <a href="https://zenodo.org/records/23541981">TessHunter</a> had rejected a signal on this star and does not give its period. '
+            'One large catalogue, <a href="https://arxiv.org/abs/2604.18579">T16</a>, could not be opened for this check.</p>',
             f"<p>The dip passed the blind test in sectors 27–37. It was then tested in 2-min data of nine sectors from 2018 and 2019 that had not been used here, with the times written down first. "
             f"At those times the star was fainter by {b['depth'] * 1e6:,.0f} ppm, {b['z']:.1f} times the noise. A search of the same data near this period gave SNR {a['hold_snr']:.1f}, against {a['control_max']:.1f} for the best of 100 false periods, so that part was passed by a small margin. "
             "Tessa's result probably includes these nine sectors, so this second test was not fully blind.</p>",
-            "<p>Odd and even dips agree in depth, and there is no sign of a second eclipse half an orbit later. The two nearest stars that Gaia lists, 11″ and 12″ away, are 3.6σ and 3.9σ from the position of the dip. "
+            "<p>Odd and even dips agree in depth, and there is no sign of a second eclipse half an orbit later. Two faint stars 11″ and 12″ away are close enough to the measured position to cause the dip, and <a href=\"checked-signals.html\">need to be checked</a> with a larger telescope. "
             f"If the dip is real, the chance that something other than a planet causes it is about {100 * odds:.0f}%, calculated with TRICERATOPS. It would have to be below 1.5% to call the planet validated. The star has spots and flares, and a second dip near 13.1 days that is not explained.</p>"]
     return "".join(body), new
 
@@ -1150,7 +1158,7 @@ def page_v2(S, out):
             f"For {', '.join(f'TIC {t}' for t in blind[:-1])} and TIC {blind[-1]} the first test was blind: none of the older data had been downloaded when the prediction was written down.</p>",
             "<p>TIC 372784556 had narrowly failed in earlier versions. It passed after the older data were cleaned in the same way as the newer data. "
             "Those older data had been looked at before, so this is not an independent test. "
-            "Reckling (<a href='https://zenodo.org/records/23661563'>2026-10-26</a>) and Hoyer (<a href='https://zenodo.org/records/25055686'>2026-12-10</a>) had reported it with the same period, 0.4981 days.</p>",
+            "Reckling (<a href='https://zenodo.org/records/23599357'>2026-10-23</a>) and Hoyer (<a href='https://zenodo.org/records/25055686'>2026-12-10</a>) had reported it with the same period, 0.4981 days.</p>",
             f'<p><a href="tic-264003924.html">TIC 264003924</a> was not tested in this version because of an error. A rule removes dips whose period is shared by five or more stars, which points to the spacecraft. It counted dips instead of stars, and one other star had three at this period. '
             "The rule has been corrected since. Version 2.4 had confirmed this dip in the older data.</p>",
             h2(f"The {word(k)} signals")]
@@ -1310,7 +1318,7 @@ def page_new(S, out):
                 ("Every sector", f"the dip is present in all {len(ps)} sectors at a consistent depth; odd and even transits agree; there is no second eclipse"),
                 ("Shape", "the length and depth of the dip fit a planet crossing this star"),
                 ("Steady depth", f"passes the test that it failed in Eumemic’s search: {lt['biweight']['signal']['CHI']:.1f} and {lt['median']['signal']['CHI']:.1f} with two ways of preparing the data, pass mark {lt['median']['limit']}"),
-                ("Right star", f"the light is lost where this star is, not at the faint star 17.5″ away: χ² difference {px['delta_chi2']:.0f}, with a pass mark of 9 recorded before the measurement"),
+                ("Right star", f"the light is lost where this star is, not at the faint star 17.5″ away: χ² difference {px['delta_chi2']:.0f}, with a pass mark of 9 recorded before the measurement. A later measurement with more cautious errors (checked-signals page) cannot exclude that star"),
                 ("Impostors", f"calculated chance that something else causes the dip: {100 * tri['FPP'][0]:.1f}% (TRICERATOPS)")]),
             h2("Why it is not certain"),
             f"<ul><li>The dip is measured {(px['free_east'] ** 2 + px['free_north'] ** 2) ** 0.5:.1f}″ from the star, a quarter of a TESS pixel. 8% of artificial dips placed on the star land at least as far away, and 3% fit the images as poorly. A faint star too close to separate could cause this.</li>"
@@ -1388,14 +1396,14 @@ def page_checked(S, out):
             f"Other people reported {word(25 - S['checked']['none'])} of them first.</p>",
             "<p>TESS pixels are 21″ wide, so a dip can come from a fainter star nearby. The position of each dip was measured on the pixels, and the same measurement was checked on 60 confirmed planets. "
             "An open signal needs a telescope that separates the star from its neighbours.</p>",
-            f'<p>Transit times and the neighbours to check are in the <a href="{rel}/evidence/follow_up_targets.csv">table for observers</a>. '
+            f'<p>Transit times and the neighbours to check are in the <a href="{rel.replace("/tree/", "/blob/")}/evidence/follow_up_targets.csv">table for observers</a>. '
             f'Methods, all earlier reports and all tests are in <a href="{rel}">release {CHECKED}</a>.</p>',
             h2("The signals"),
             Table(shown, [("status", "Status", "", "text", 0), ("tic", "TIC", "", "int", 0), ("period_d", "Period", "d", "num", 5), ("radius_earth", "Radius", "R⊕", "num", 1), ("depth_ppm", "Depth", "ppm", "num", 0),
                       ("offset_sigma", "Offset", "σ", "num", 1), ("fpp", "FPP", "", "num", 3), ("n1", "NFPP", "", "pair", 0),
                       ("n2", "NFPP, 4% allowance", "", "pair", 0), ("first_report", "First report found", "", "text", 0)],
                   desc="FPP: probability that the dip is not a planet of this star; NFPP: that it comes from a nearby star; 4% allowance: the measured position is useless in 4% of cases; "
-                       "likely planet: FPP below 0.5, both NFPP below 0.001 and no undecided test; radius if the dip is a planet crossing this star", csv="checked_signals.csv", wrap={"first_report"}).html()]
+                       "likely planet: FPP below 0.5, both NFPP below 0.001, detection χ² in the pixels of at least 40 and no undecided test; radius if the dip is a planet crossing this star", csv="checked_signals.csv", wrap={"first_report"}).html()]
     write_csv(t, out, "checked_signals.csv")
     page("checked-signals.html", "25 signals checked", "".join(body), out)
 
@@ -1433,7 +1441,7 @@ def page_index(S, out):
             "It looks like a planet, and nobody has confirmed it. Eumemic’s automated search had detected the same signal in October 2026 and rejected it.</p>",
             f'<p>{word(v["ncand"] + 1).capitalize()} more candidates were found that other people had already reported. They are credited in the <a href="survey-v2.html">main survey</a> and on the page of <a href="tic-264003924.html">TIC 264003924</a>.</p>',
             f"<p>In tests with artificial signals, the search found about {round(two)} in 10 planets of twice Earth's size on orbits shorter than 3 days. It missed most planets of Earth's size.</p>",
-            f'<p>Later searches on 23 December 2026 added {prose_int(v["later"])} stars and found one more possible planet, <a href="survey-v2.html">TIC {LEAD}</a>, which another automated search had already listed and rejected.</p>',
+            f'<p>Later searches on 23 December 2026 added {prose_int(v["later"])} stars and recovered one more possible planet, <a href="survey-v2.html">TIC {LEAD}</a>, which others had already proposed as a candidate.</p>',
             h2("Results"),
             Table(rows, [("work", "Search", "", "link", 0), ("what", "What was searched", "", "text", 0), ("result", "What came out", "", "text", 0)],
                   wrap={"what", "result"}).html(),
