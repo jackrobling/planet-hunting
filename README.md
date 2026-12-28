@@ -9,7 +9,7 @@ NASA's TESS satellite records the brightness of stars. When a planet crosses in 
 
 **One planet candidate was found that, as far as we know, nobody had proposed before: [TIC 154904433.01](releases/v2026.12.22.4/README.md)**, about 1.5 times the size of Earth, on a 21.7-hour orbit around a red dwarf 294 light-years away. It has not been confirmed. Eumemic's automated search had detected the same signal earlier (8 October 2026) and rejected it on one of 17 tests; the first versions of this page missed that. The search also recovered signals that other people had already reported; they are credited in the [main survey](https://jackrobling.github.io/planet-hunting/survey-v2.html).
 
-**New, 27 December 2026: [independent checks of 25 transit signals](releases/v2026.12.27.2/README.md).** 11 are likely planets, 12 are open and need follow-up, and 2 come from a neighbouring star. None is confirmed. Others reported 23 of them first and are credited. The release has a table for observers with transit times and the neighbours to check.
+**New, 27 December 2026: [independent checks of 25 transit signals](releases/v2026.12.27.3/README.md).** 12 are likely planets, 11 are open and need follow-up, and 2 come from a neighbouring star. None is confirmed. Others reported 23 of them first and are credited. The release has a table for observers with transit times and the neighbours to check.
 
 | Page | Contents |
 |---|---|

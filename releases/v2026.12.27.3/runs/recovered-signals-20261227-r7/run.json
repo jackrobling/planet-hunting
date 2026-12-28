@@ -1,0 +1,40 @@
+{
+  "limitations": "Independent checks of transit signals, most of them listed first by others. No signal is validated here. Failed, undecided and repeated tests are included; repeats on the same data are not independent evidence. Column split gives the first use of a sector. Position errors were checked on 60 confirmed planets: 51 met detection chi2 >= 40 and were counted (2 measured more than 3 sigma from their star for an unknown reason, giving an observed point rate of 2/51 = 3.9 percent, rounded to 4 percent; one-sided 95 percent upper bound 12.6 percent), while 9 fainter detections below chi2 = 40 were excluded (1 of 9, TOI-5529.01 at chi2 = 22.7, fell 4.8 sigma from its star). All 25 signals lie above that cut; the lowest is TIC 286763141 with 48.0. Release v2026.12.27.2 gave 29.1 for it, a value of an earlier, withdrawn version of the position fit, and had moved it to open for that reason. A more detailed error model failed its registered test and is not used. Probabilities depend on the measured position and on the model priors. Prior listings: sources marked partial or unavailable were not read in full.",
+  "methods_version": "Search pipeline v2.7; blind check protocols 1 to 3 and a fixed-time test; position from pixel_difference_fit_v2 with an error floor of 6 arcsec; odds from TRICERATOPS, 3 or more runs of 1,000,000, stars weighted by their distance from the measured position",
+  "run_date": "2026-12-27",
+  "run_id": "recovered-signals-20261227-r7",
+  "run_status": "complete",
+  "schema_version": 1,
+  "selection": "The 25 M dwarfs with a signal that was found in one set of TESS sectors and passed at least one test in other sectors, 20 to 24 December 2026.",
+  "software_version": "pipeline 94d76fa8c1; follow-up 7c6c93e; dip_position.py 920da7b34201",
+  "tables": {
+    "controls": {
+      "note": "",
+      "status": "complete"
+    },
+    "holdout": {
+      "note": "",
+      "status": "complete"
+    },
+    "localization": {
+      "note": "",
+      "status": "complete"
+    },
+    "novelty": {
+      "note": "Some sources were read in part or not at all; see coverage_note.",
+      "status": "partial"
+    },
+    "observations": {
+      "note": "",
+      "status": "complete"
+    },
+    "signals": {
+      "note": "",
+      "status": "complete"
+    },
+    "targets": {
+      "note": "",
+      "status": "complete"
+    }
+  }
+}
