@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TESS signals of interest · Planet hunting</title>
+<meta name="description" content="A searchable list of @COUNT@ stars with periodic dips in TESS observations. See the period, current finding and evidence for each TIC.">
+<link rel="stylesheet" href="tic-index.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 36 36" width="32" height="32" fill="none" aria-hidden="true"><circle cx="18" cy="18" r="9" fill="currentColor"/><ellipse cx="18" cy="18" rx="18" ry="6" transform="rotate(-32 18 18)" stroke="#101923" stroke-width="4"/><ellipse cx="18" cy="18" rx="18" ry="6" transform="rotate(-32 18 18)" stroke="currentColor" stroke-width="1.3"/><circle cx="29" cy="4" r="2" fill="#a8ebcc"/></svg>planet-hunting</a>
+<nav aria-label="Research"><a href="overview.html">Overview</a><a href="survey-v41.html">Survey 4.1</a><a href="methods.html">Methods</a><a href="https://github.com/jackrobling/planet-hunting">GitHub ↗</a></nav>
+</div></header>
+<main class="wrap">
+<div class="intro"><div>
+<h1>TESS signals of interest</h1>
+<p>Select a TIC number for the evidence. None of these signals is confirmed as a planet.</p>
+</div><a class="download" download href="data/tic-index.csv"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1v9m-4-4 4 4 4-4M2 11v3h12v-3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>Download CSV</a></div>
+<div class="controls" id="tools" hidden>
+<label class="search"><svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5.5" stroke="currentColor" stroke-width="1.6"/><path d="m12 12 4 4" stroke="currentColor" stroke-linecap="round" stroke-width="1.6"/></svg><input type="search" id="tic" aria-label="Search by TIC number" autocomplete="off" spellcheck="false" placeholder="Search by TIC number"></label>
+<select id="filter" aria-label="Filter by finding"><option value="">All findings</option>
+@OPTIONS@
+</select><button type="button" id="reset" hidden>Clear</button>
+<span id="count" role="status">@COUNT@ stars</span>
+</div>
+<table id="tic-list" aria-label="TESS signals of interest" class="sortable">
+<thead><tr><th scope="col">TIC</th><th scope="col" class="period">Period (days)</th><th scope="col">Finding</th><th scope="col">What we saw</th></tr></thead>
+<tbody>
+@ROWS@
+</tbody>
+</table>
+<p id="empty" hidden>No matching stars. Try another TIC number or clear the filters.</p>
+<p class="sources">From the <a href="checked-signals.html">25 checked signals</a> and <a href="survey-v41.html">Survey 4.1</a> through 31 December 2026. The <a href="survey-v41.html#catalogue">full screening table</a> includes all 90 survey signals.</p>
+</main>
+<footer><div class="wrap bar"><span>Jack Robling · TESS observations from MAST</span><nav aria-label="References">
+<a href="glossary.html">Glossary</a><a href="https://github.com/jackrobling/planet-hunting/blob/main/CITATION.cff">Cite</a><a href="https://github.com/jackrobling/planet-hunting/blob/main/LICENSE.md">CC BY 4.0</a><a href="https://github.com/jackrobling/planet-hunting/issues">Report an error</a></nav></div></footer>
+<script src="site.js"></script><script src="tic-index.js"></script>
+</body>
+</html>
