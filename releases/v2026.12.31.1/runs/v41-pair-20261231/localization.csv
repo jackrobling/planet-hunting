@@ -1,0 +1,3 @@
+signal_id,method,sectors,east_arcsec,north_arcsec,sigma_east_arcsec,sigma_north_arcsec,covariance_en_arcsec2,stamp_depth_ppm,stamp_depth_se_ppm,offset_sigma,candidate_host_tic,candidate_host_gaia_dr3,disposition,reason
+short,aperture diagnostic,,,,,,,,,,,,unresolved,Centroid diagnostics where available. No pixel-level localization.
+long,aperture diagnostic,,,,,,,,,,,,unresolved,Centroid diagnostics where available. No pixel-level localization.

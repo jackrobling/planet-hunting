@@ -1,0 +1,40 @@
+{
+  "limitations": "No fresh validation or real 30-minute observations. Negative controls include all stars. Only full workloads have injections and one-sided checks.",
+  "methods_version": "2.7, 4.1 and within-call reuse matched",
+  "run_date": "2026-12-30",
+  "run_id": "v41-cost-20261230-matched",
+  "run_status": "complete",
+  "schema_version": 1,
+  "selection": "Reused open development stars selected from metadata only.",
+  "software_version": "Python 3.13.12; cupy-cuda12x 14.3.0; numpy 2.5.5; pandas 2.3.3; astropy 8.0.3",
+  "tables": {
+    "controls": {
+      "note": "",
+      "status": "complete"
+    },
+    "holdout": {
+      "note": "Tests of artificial signals are listed as controls.",
+      "status": "not_applicable"
+    },
+    "localization": {
+      "note": "Light-curve injections do not test pixel localization.",
+      "status": "not_applicable"
+    },
+    "novelty": {
+      "note": "No survey signal is assessed.",
+      "status": "not_applicable"
+    },
+    "observations": {
+      "note": "Survey light curves; downloads and checksums are logged privately in the study folder.",
+      "status": "not_applicable"
+    },
+    "signals": {
+      "note": "Artificial, inverted and shuffled light curves only; no survey signal is assessed.",
+      "status": "not_applicable"
+    },
+    "targets": {
+      "note": "",
+      "status": "complete"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+signal_id,protocol_version,discovery_period_d,holdout_sectors,window_snr,empirical_p_upper,control_count,joint_period_d,joint_snr,disposition,reason
+v41-feature-0,v41,2.850950945328949,41;48;49;50;51,5.607671713528549,0.0009250693802035153,1080,2.8509387877556214,9.140841048878409,recovered,Protocol result recovered. Previously opened check sectors.

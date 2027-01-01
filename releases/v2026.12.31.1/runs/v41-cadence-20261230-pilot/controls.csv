@@ -1,0 +1,289 @@
+control_id,control_type,protocol_version,tic,period_d,depth_ppm,duration_h,outcome,reason
+16604633-inj0-v27,injection,cadence-v27,16604633,1.8070100022891082,732.5822202619516,1.343129718621782,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+16604633-inj0-v27-one,dummy_ephemeris,cadence-v27,16604633,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+16604633-inj0-v41,injection,cadence-v41,16604633,1.8070100022891082,732.5822202619516,1.343129718621782,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+16604633-inj0-v41-one,dummy_ephemeris,cadence-v41,16604633,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+16604633-inj1-v27,injection,cadence-v27,16604633,2.071722050853361,3363.897950182431,1.0200059755454267,recovered,Strict period and phase linkage across all three stages. Development pilot.
+16604633-inj1-v27-one,dummy_ephemeris,cadence-v27,16604633,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+16604633-inj1-v41,injection,cadence-v41,16604633,2.071722050853361,3363.897950182431,1.0200059755454267,recovered,Strict period and phase linkage across all three stages. Development pilot.
+16604633-inj1-v41-one,dummy_ephemeris,cadence-v41,16604633,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+16604633-null-v27,inverted,cadence-v27,16604633,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+16604633-null-v41,inverted,cadence-v41,16604633,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+16604633-swap-v27,shuffled,cadence-v27,16604633,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+16604633-swap-v41,shuffled,cadence-v41,16604633,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+31945640-inj0-v27,injection,cadence-v27,31945640,1.7307982876750407,676.3343389143266,1.3993723861839868,recovered,Strict period and phase linkage across all three stages. Development pilot.
+31945640-inj0-v27-one,dummy_ephemeris,cadence-v27,31945640,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+31945640-inj0-v41,injection,cadence-v41,31945640,1.7307982876750407,676.3343389143266,1.3993723861839868,recovered,Strict period and phase linkage across all three stages. Development pilot.
+31945640-inj0-v41-one,dummy_ephemeris,cadence-v41,31945640,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+31945640-inj1-v27,injection,cadence-v27,31945640,1.5681589976719978,3105.616862361705,1.1588928661226525,recovered,Strict period and phase linkage across all three stages. Development pilot.
+31945640-inj1-v27-one,dummy_ephemeris,cadence-v27,31945640,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+31945640-inj1-v41,injection,cadence-v41,31945640,1.5681589976719978,3105.616862361705,1.1588928661226525,recovered,Strict period and phase linkage across all three stages. Development pilot.
+31945640-inj1-v41-one,dummy_ephemeris,cadence-v41,31945640,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+31945640-null-v27,inverted,cadence-v27,31945640,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+31945640-null-v41,inverted,cadence-v41,31945640,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+31945640-swap-v27,shuffled,cadence-v27,31945640,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+31945640-swap-v41,shuffled,cadence-v41,31945640,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+69027536-inj0-v27,injection,cadence-v27,69027536,3.5623179770691573,517.107076651331,1.558758696586545,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+69027536-inj0-v27-one,dummy_ephemeris,cadence-v27,69027536,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+69027536-inj0-v41,injection,cadence-v41,69027536,3.5623179770691573,517.107076651331,1.558758696586545,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+69027536-inj0-v41-one,dummy_ephemeris,cadence-v41,69027536,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+69027536-inj1-v27,injection,cadence-v27,69027536,2.0625288118723537,2374.471270337745,1.278390895381402,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+69027536-inj1-v27-one,dummy_ephemeris,cadence-v27,69027536,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+69027536-inj1-v41,injection,cadence-v41,69027536,2.0625288118723537,2374.471270337745,1.278390895381402,recovered,Strict period and phase linkage across all three stages. Development pilot.
+69027536-inj1-v41-one,dummy_ephemeris,cadence-v41,69027536,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+69027536-null-v27,inverted,cadence-v27,69027536,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+69027536-null-v41,inverted,cadence-v41,69027536,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+69027536-swap-v27,shuffled,cadence-v27,69027536,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+69027536-swap-v41,shuffled,cadence-v41,69027536,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+71520611-inj0-v27,injection,cadence-v27,71520611,1.5374707447008782,1386.5441378577032,1.0546228082128917,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+71520611-inj0-v27-one,dummy_ephemeris,cadence-v27,71520611,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+71520611-inj0-v41,injection,cadence-v41,71520611,1.5374707447008782,1386.5441378577032,1.0546228082128917,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+71520611-inj0-v41-one,dummy_ephemeris,cadence-v41,71520611,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+71520611-inj1-v27,injection,cadence-v27,71520611,1.0829517089729164,6366.784306489455,0.729941721010316,recovered,Strict period and phase linkage across all three stages. Development pilot.
+71520611-inj1-v27-one,dummy_ephemeris,cadence-v27,71520611,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+71520611-inj1-v41,injection,cadence-v41,71520611,1.0829517089729164,6366.784306489455,0.729941721010316,recovered,Strict period and phase linkage across all three stages. Development pilot.
+71520611-inj1-v41-one,dummy_ephemeris,cadence-v41,71520611,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+71520611-null-v27,inverted,cadence-v27,71520611,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+71520611-null-v41,inverted,cadence-v41,71520611,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+71520611-swap-v27,shuffled,cadence-v27,71520611,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+71520611-swap-v41,shuffled,cadence-v41,71520611,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+103752663-inj0-v27,injection,cadence-v27,103752663,4.080001438454728,560.2843964589154,1.9709649122324238,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+103752663-inj0-v27-one,dummy_ephemeris,cadence-v27,103752663,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+103752663-inj0-v41,injection,cadence-v41,103752663,4.080001438454728,560.2843964589154,1.9709649122324238,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+103752663-inj0-v41-one,dummy_ephemeris,cadence-v41,103752663,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+103752663-inj1-v27,injection,cadence-v27,103752663,2.5112567287870933,2572.7344735358365,1.3892843106087016,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+103752663-inj1-v27-one,dummy_ephemeris,cadence-v27,103752663,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+103752663-inj1-v41,injection,cadence-v41,103752663,2.5112567287870933,2572.7344735358365,1.3892843106087016,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+103752663-inj1-v41-one,dummy_ephemeris,cadence-v41,103752663,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+103752663-null-v27,inverted,cadence-v27,103752663,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+103752663-null-v41,inverted,cadence-v41,103752663,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+103752663-swap-v27,shuffled,cadence-v27,103752663,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+103752663-swap-v41,shuffled,cadence-v41,103752663,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+141691230-inj0-v27,injection,cadence-v27,141691230,2.1240254382235637,560.30448443179,1.4845478346762575,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+141691230-inj0-v27-one,dummy_ephemeris,cadence-v27,141691230,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+141691230-inj0-v41,injection,cadence-v41,141691230,2.1240254382235637,560.30448443179,1.4845478346762575,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+141691230-inj0-v41-one,dummy_ephemeris,cadence-v41,141691230,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+141691230-inj1-v27,injection,cadence-v27,141691230,3.2919575747086185,2572.8267142276077,1.8761571987242518,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+141691230-inj1-v27-one,dummy_ephemeris,cadence-v27,141691230,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+141691230-inj1-v41,injection,cadence-v41,141691230,3.2919575747086185,2572.8267142276077,1.8761571987242518,recovered,Strict period and phase linkage across all three stages. Development pilot.
+141691230-inj1-v41-one,dummy_ephemeris,cadence-v41,141691230,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+141691230-null-v27,inverted,cadence-v27,141691230,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+141691230-null-v41,inverted,cadence-v41,141691230,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+141691230-swap-v27,shuffled,cadence-v27,141691230,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+141691230-swap-v41,shuffled,cadence-v41,141691230,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+156118159-inj0-v27,injection,cadence-v27,156118159,3.825267320932319,600.0470416324762,0.9650205161793808,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+156118159-inj0-v27-one,dummy_ephemeris,cadence-v27,156118159,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+156118159-inj0-v41,injection,cadence-v41,156118159,3.825267320932319,600.0470416324762,0.9650205161793808,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+156118159-inj0-v41-one,dummy_ephemeris,cadence-v41,156118159,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+156118159-inj1-v27,injection,cadence-v27,156118159,1.4801102893340303,2755.318048312392,0.7969110390956913,recovered,Strict period and phase linkage across all three stages. Development pilot.
+156118159-inj1-v27-one,dummy_ephemeris,cadence-v27,156118159,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+156118159-inj1-v41,injection,cadence-v41,156118159,1.4801102893340303,2755.318048312392,0.7969110390956913,recovered,Strict period and phase linkage across all three stages. Development pilot.
+156118159-inj1-v41-one,dummy_ephemeris,cadence-v41,156118159,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+156118159-null-v27,inverted,cadence-v27,156118159,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+156118159-null-v41,inverted,cadence-v41,156118159,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+156118159-swap-v27,shuffled,cadence-v27,156118159,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+156118159-swap-v41,shuffled,cadence-v41,156118159,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+179637828-inj0-v27,injection,cadence-v27,179637828,1.5801856832000567,668.1974489516119,1.360482793960262,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+179637828-inj0-v27-one,dummy_ephemeris,cadence-v27,179637828,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+179637828-inj0-v41,injection,cadence-v41,179637828,1.5801856832000567,668.1974489516119,1.360482793960262,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+179637828-inj0-v41-one,dummy_ephemeris,cadence-v41,179637828,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+179637828-inj1-v27,injection,cadence-v27,179637828,3.6631037634453896,3068.2535921247495,1.7774969524279252,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+179637828-inj1-v27-one,dummy_ephemeris,cadence-v27,179637828,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+179637828-inj1-v41,injection,cadence-v41,179637828,3.6631037634453896,3068.2535921247495,1.7774969524279252,recovered,Strict period and phase linkage across all three stages. Development pilot.
+179637828-inj1-v41-one,dummy_ephemeris,cadence-v41,179637828,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+179637828-null-v27,inverted,cadence-v27,179637828,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+179637828-null-v41,inverted,cadence-v41,179637828,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+179637828-swap-v27,shuffled,cadence-v27,179637828,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+179637828-swap-v41,shuffled,cadence-v41,179637828,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+219790978-inj0-v27,injection,cadence-v27,219790978,2.391094418811102,536.1223122359129,1.5991100116305854,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+219790978-inj0-v27-one,dummy_ephemeris,cadence-v27,219790978,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+219790978-inj0-v41,injection,cadence-v41,219790978,2.391094418811102,536.1223122359129,1.5991100116305854,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+219790978-inj0-v41-one,dummy_ephemeris,cadence-v41,219790978,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+219790978-inj1-v27,injection,cadence-v27,219790978,1.3157596293888252,2461.7861276138865,1.3269602161363765,recovered,Strict period and phase linkage across all three stages. Development pilot.
+219790978-inj1-v27-one,dummy_ephemeris,cadence-v27,219790978,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+219790978-inj1-v41,injection,cadence-v41,219790978,1.3157596293888252,2461.7861276138865,1.3269602161363765,recovered,Strict period and phase linkage across all three stages. Development pilot.
+219790978-inj1-v41-one,dummy_ephemeris,cadence-v41,219790978,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+219790978-null-v27,inverted,cadence-v27,219790978,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+219790978-null-v41,inverted,cadence-v41,219790978,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+219790978-swap-v27,shuffled,cadence-v27,219790978,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+219790978-swap-v41,shuffled,cadence-v41,219790978,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+233608848-inj0-v27,injection,cadence-v27,233608848,3.5082083664766133,798.3174489407807,1.3809482666339714,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+233608848-inj0-v27-one,dummy_ephemeris,cadence-v27,233608848,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+233608848-inj0-v41,injection,cadence-v41,233608848,3.5082083664766133,798.3174489407807,1.3809482666339714,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+233608848-inj0-v41-one,dummy_ephemeris,cadence-v41,233608848,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+233608848-inj1-v27,injection,cadence-v27,233608848,2.0017692608449704,3665.743387993381,1.3361292994591807,recovered,Strict period and phase linkage across all three stages. Development pilot.
+233608848-inj1-v27-one,dummy_ephemeris,cadence-v27,233608848,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+233608848-inj1-v41,injection,cadence-v41,233608848,2.0017692608449704,3665.743387993381,1.3361292994591807,recovered,Strict period and phase linkage across all three stages. Development pilot.
+233608848-inj1-v41-one,dummy_ephemeris,cadence-v41,233608848,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+233608848-null-v27,inverted,cadence-v27,233608848,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+233608848-null-v41,inverted,cadence-v41,233608848,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+233608848-swap-v27,shuffled,cadence-v27,233608848,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+233608848-swap-v41,shuffled,cadence-v41,233608848,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+233690596-inj0-v27,injection,cadence-v27,233690596,3.8613354278098613,654.6695721887238,1.0435377195241093,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+233690596-inj0-v27-one,dummy_ephemeris,cadence-v27,233690596,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+233690596-inj0-v41,injection,cadence-v41,233690596,3.8613354278098613,654.6695721887238,1.0435377195241093,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+233690596-inj0-v41-one,dummy_ephemeris,cadence-v41,233690596,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+233690596-inj1-v27,injection,cadence-v27,233690596,1.6727415621061912,3006.135790662508,1.0668317387609227,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+233690596-inj1-v27-one,dummy_ephemeris,cadence-v27,233690596,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+233690596-inj1-v41,injection,cadence-v41,233690596,1.6727415621061912,3006.135790662508,1.0668317387609227,recovered,Strict period and phase linkage across all three stages. Development pilot.
+233690596-inj1-v41-one,dummy_ephemeris,cadence-v41,233690596,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+233690596-null-v27,inverted,cadence-v27,233690596,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+233690596-null-v41,inverted,cadence-v41,233690596,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+233690596-swap-v27,shuffled,cadence-v27,233690596,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+233690596-swap-v41,shuffled,cadence-v41,233690596,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+234517388-inj0-v27,injection,cadence-v27,234517388,3.287320054648329,774.0542664586798,1.575138181333557,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+234517388-inj0-v27-one,dummy_ephemeris,cadence-v27,234517388,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+234517388-inj0-v41,injection,cadence-v41,234517388,3.287320054648329,774.0542664586798,1.575138181333557,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+234517388-inj0-v41-one,dummy_ephemeris,cadence-v41,234517388,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+234517388-inj1-v27,injection,cadence-v27,234517388,1.1189405342733096,3554.3308153714906,1.166369545457966,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+234517388-inj1-v27-one,dummy_ephemeris,cadence-v27,234517388,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+234517388-inj1-v41,injection,cadence-v41,234517388,1.1189405342733096,3554.3308153714906,1.166369545457966,recovered,Strict period and phase linkage across all three stages. Development pilot.
+234517388-inj1-v41-one,dummy_ephemeris,cadence-v41,234517388,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+234517388-null-v27,inverted,cadence-v27,234517388,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+234517388-null-v41,inverted,cadence-v41,234517388,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+234517388-swap-v27,shuffled,cadence-v27,234517388,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+234517388-swap-v41,shuffled,cadence-v41,234517388,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+237254348-inj0-v27,injection,cadence-v27,237254348,2.4999970475446944,677.7957338489393,1.574388246181047,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+237254348-inj0-v27-one,dummy_ephemeris,cadence-v27,237254348,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+237254348-inj0-v41,injection,cadence-v41,237254348,2.4999970475446944,677.7957338489393,1.574388246181047,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+237254348-inj0-v41-one,dummy_ephemeris,cadence-v41,237254348,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+237254348-inj1-v27,injection,cadence-v27,237254348,2.6209779374188376,3112.3273493063552,1.154551984010854,recovered,Strict period and phase linkage across all three stages. Development pilot.
+237254348-inj1-v27-one,dummy_ephemeris,cadence-v27,237254348,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+237254348-inj1-v41,injection,cadence-v41,237254348,2.6209779374188376,3112.3273493063552,1.154551984010854,recovered,Strict period and phase linkage across all three stages. Development pilot.
+237254348-inj1-v41-one,dummy_ephemeris,cadence-v41,237254348,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+237254348-null-v27,inverted,cadence-v27,237254348,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+237254348-null-v41,inverted,cadence-v41,237254348,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+237254348-swap-v27,shuffled,cadence-v27,237254348,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+237254348-swap-v41,shuffled,cadence-v41,237254348,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+240153097-inj0-v27,injection,cadence-v27,240153097,2.743320722149665,911.296306784026,1.4031746243930034,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+240153097-inj0-v27-one,dummy_ephemeris,cadence-v27,240153097,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+240153097-inj0-v41,injection,cadence-v41,240153097,2.743320722149665,911.296306784026,1.4031746243930034,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+240153097-inj0-v41-one,dummy_ephemeris,cadence-v41,240153097,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+240153097-inj1-v27,injection,cadence-v27,240153097,2.724363050031417,4184.523857681753,1.0400013079322494,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+240153097-inj1-v27-one,dummy_ephemeris,cadence-v27,240153097,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+240153097-inj1-v41,injection,cadence-v41,240153097,2.724363050031417,4184.523857681753,1.0400013079322494,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+240153097-inj1-v41-one,dummy_ephemeris,cadence-v41,240153097,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+240153097-null-v27,inverted,cadence-v27,240153097,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+240153097-null-v41,inverted,cadence-v41,240153097,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+240153097-swap-v27,shuffled,cadence-v27,240153097,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+240153097-swap-v41,shuffled,cadence-v41,240153097,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+272748732-inj0-v27,injection,cadence-v27,272748732,1.043573392027582,610.6413301827723,1.0985823205267307,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+272748732-inj0-v27-one,dummy_ephemeris,cadence-v27,272748732,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+272748732-inj0-v41,injection,cadence-v41,272748732,1.043573392027582,610.6413301827723,1.0985823205267307,recovered,Strict period and phase linkage across all three stages. Development pilot.
+272748732-inj0-v41-one,dummy_ephemeris,cadence-v41,272748732,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+272748732-inj1-v27,injection,cadence-v27,272748732,3.1065544360618484,2803.965291655587,1.516335914715445,recovered,Strict period and phase linkage across all three stages. Development pilot.
+272748732-inj1-v27-one,dummy_ephemeris,cadence-v27,272748732,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+272748732-inj1-v41,injection,cadence-v41,272748732,3.1065544360618484,2803.965291655587,1.516335914715445,recovered,Strict period and phase linkage across all three stages. Development pilot.
+272748732-inj1-v41-one,dummy_ephemeris,cadence-v41,272748732,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+272748732-null-v27,inverted,cadence-v27,272748732,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+272748732-null-v41,inverted,cadence-v41,272748732,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+272748732-swap-v27,shuffled,cadence-v27,272748732,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+272748732-swap-v41,shuffled,cadence-v41,272748732,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+288526515-inj0-v27,injection,cadence-v27,288526515,3.5681958281292645,589.5314030921941,1.794023390315183,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+288526515-inj0-v27-one,dummy_ephemeris,cadence-v27,288526515,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+288526515-inj0-v41,injection,cadence-v41,288526515,3.5681958281292645,589.5314030921941,1.794023390315183,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+288526515-inj0-v41-one,dummy_ephemeris,cadence-v41,288526515,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+288526515-inj1-v27,injection,cadence-v27,288526515,2.088253582352708,2707.0319529743606,1.5633943215953046,recovered,Strict period and phase linkage across all three stages. Development pilot.
+288526515-inj1-v27-one,dummy_ephemeris,cadence-v27,288526515,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+288526515-inj1-v41,injection,cadence-v41,288526515,2.088253582352708,2707.0319529743606,1.5633943215953046,recovered,Strict period and phase linkage across all three stages. Development pilot.
+288526515-inj1-v41-one,dummy_ephemeris,cadence-v41,288526515,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+288526515-null-v27,inverted,cadence-v27,288526515,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+288526515-null-v41,inverted,cadence-v41,288526515,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+288526515-swap-v27,shuffled,cadence-v27,288526515,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+288526515-swap-v41,shuffled,cadence-v41,288526515,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+328800211-inj0-v27,injection,cadence-v27,328800211,4.208710378749767,2173.71559911467,0.865383333659143,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+328800211-inj0-v27-one,dummy_ephemeris,cadence-v27,328800211,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+328800211-inj0-v41,injection,cadence-v41,328800211,4.208710378749767,2173.71559911467,0.865383333659143,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+328800211-inj0-v41-one,dummy_ephemeris,cadence-v41,328800211,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+328800211-inj1-v27,injection,cadence-v27,328800211,1.2699121953534618,9981.347138791856,0.9354739068588362,recovered,Strict period and phase linkage across all three stages. Development pilot.
+328800211-inj1-v27-one,dummy_ephemeris,cadence-v27,328800211,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+328800211-inj1-v41,injection,cadence-v41,328800211,1.2699121953534618,9981.347138791856,0.9354739068588362,recovered,Strict period and phase linkage across all three stages. Development pilot.
+328800211-inj1-v41-one,dummy_ephemeris,cadence-v41,328800211,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+328800211-null-v27,inverted,cadence-v27,328800211,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+328800211-null-v41,inverted,cadence-v41,328800211,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+328800211-swap-v27,shuffled,cadence-v27,328800211,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+328800211-swap-v41,shuffled,cadence-v41,328800211,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+373054049-inj0-v27,injection,cadence-v27,373054049,1.6158799138301685,577.5531367867042,0.7532313219721041,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+373054049-inj0-v27-one,dummy_ephemeris,cadence-v27,373054049,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+373054049-inj0-v41,injection,cadence-v41,373054049,1.6158799138301685,577.5531367867042,0.7532313219721041,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+373054049-inj0-v41-one,dummy_ephemeris,cadence-v41,373054049,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+373054049-inj1-v27,injection,cadence-v27,373054049,1.0711355608529098,2652.0297097348666,1.248892088312613,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+373054049-inj1-v27-one,dummy_ephemeris,cadence-v27,373054049,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+373054049-inj1-v41,injection,cadence-v41,373054049,1.0711355608529098,2652.0297097348666,1.248892088312613,recovered,Strict period and phase linkage across all three stages. Development pilot.
+373054049-inj1-v41-one,dummy_ephemeris,cadence-v41,373054049,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+373054049-null-v27,inverted,cadence-v27,373054049,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+373054049-null-v41,inverted,cadence-v41,373054049,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+373054049-swap-v27,shuffled,cadence-v27,373054049,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+373054049-swap-v41,shuffled,cadence-v41,373054049,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+374861478-inj0-v27,injection,cadence-v27,374861478,1.3372915566697328,885.8316972204709,0.8739139960231012,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+374861478-inj0-v27-one,dummy_ephemeris,cadence-v27,374861478,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+374861478-inj0-v41,injection,cadence-v41,374861478,1.3372915566697328,885.8316972204709,0.8739139960231012,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+374861478-inj0-v41-one,dummy_ephemeris,cadence-v41,374861478,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+374861478-inj1-v27,injection,cadence-v27,374861478,1.7212539175781758,4067.5945280531837,1.2392306687697594,recovered,Strict period and phase linkage across all three stages. Development pilot.
+374861478-inj1-v27-one,dummy_ephemeris,cadence-v27,374861478,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+374861478-inj1-v41,injection,cadence-v41,374861478,1.7212539175781758,4067.5945280531837,1.2392306687697594,recovered,Strict period and phase linkage across all three stages. Development pilot.
+374861478-inj1-v41-one,dummy_ephemeris,cadence-v41,374861478,,,,no_crossing,"2 predictions, 0 confirmations. All jobs sealed separately."
+374861478-null-v27,inverted,cadence-v27,374861478,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+374861478-null-v41,inverted,cadence-v41,374861478,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+374861478-swap-v27,shuffled,cadence-v27,374861478,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+374861478-swap-v41,shuffled,cadence-v41,374861478,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+396441599-inj0-v27,injection,cadence-v27,396441599,2.265525232360762,586.8931065800355,0.9326735822229176,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+396441599-inj0-v27-one,dummy_ephemeris,cadence-v27,396441599,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+396441599-inj0-v41,injection,cadence-v41,396441599,2.265525232360762,586.8931065800355,0.9326735822229176,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+396441599-inj0-v41-one,dummy_ephemeris,cadence-v41,396441599,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+396441599-inj1-v27,injection,cadence-v27,396441599,2.2442652706530524,2694.917326132817,1.5944777508005374,recovered,Strict period and phase linkage across all three stages. Development pilot.
+396441599-inj1-v27-one,dummy_ephemeris,cadence-v27,396441599,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+396441599-inj1-v41,injection,cadence-v41,396441599,2.2442652706530524,2694.917326132817,1.5944777508005374,recovered,Strict period and phase linkage across all three stages. Development pilot.
+396441599-inj1-v41-one,dummy_ephemeris,cadence-v41,396441599,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+396441599-null-v27,inverted,cadence-v27,396441599,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+396441599-null-v41,inverted,cadence-v41,396441599,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+396441599-swap-v27,shuffled,cadence-v27,396441599,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+396441599-swap-v41,shuffled,cadence-v41,396441599,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+400006214-inj0-v27,injection,cadence-v27,400006214,4.148136568014285,497.9088994502269,2.0707769856993505,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+400006214-inj0-v27-one,dummy_ephemeris,cadence-v27,400006214,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+400006214-inj0-v41,injection,cadence-v41,400006214,4.148136568014285,497.9088994502269,2.0707769856993505,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+400006214-inj0-v41-one,dummy_ephemeris,cadence-v41,400006214,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+400006214-inj1-v27,injection,cadence-v27,400006214,1.9018171676670526,2286.3163750265526,1.6353133628355672,recovered,Strict period and phase linkage across all three stages. Development pilot.
+400006214-inj1-v27-one,dummy_ephemeris,cadence-v27,400006214,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+400006214-inj1-v41,injection,cadence-v41,400006214,1.9018171676670526,2286.3163750265526,1.6353133628355672,recovered,Strict period and phase linkage across all three stages. Development pilot.
+400006214-inj1-v41-one,dummy_ephemeris,cadence-v41,400006214,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+400006214-null-v27,inverted,cadence-v27,400006214,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+400006214-null-v41,inverted,cadence-v41,400006214,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+400006214-swap-v27,shuffled,cadence-v27,400006214,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+400006214-swap-v41,shuffled,cadence-v41,400006214,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+400475737-inj0-v27,injection,cadence-v27,400475737,1.2536950758710481,680.0005954519273,1.0507902821741122,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+400475737-inj0-v27-one,dummy_ephemeris,cadence-v27,400475737,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+400475737-inj0-v41,injection,cadence-v41,400475737,1.2536950758710481,680.0005954519273,1.0507902821741122,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+400475737-inj0-v41-one,dummy_ephemeris,cadence-v41,400475737,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+400475737-inj1-v27,injection,cadence-v27,400475737,1.6848860593661645,3122.4517138098713,1.1932384510379717,recovered,Strict period and phase linkage across all three stages. Development pilot.
+400475737-inj1-v27-one,dummy_ephemeris,cadence-v27,400475737,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+400475737-inj1-v41,injection,cadence-v41,400475737,1.6848860593661645,3122.4517138098713,1.1932384510379717,recovered,Strict period and phase linkage across all three stages. Development pilot.
+400475737-inj1-v41-one,dummy_ephemeris,cadence-v41,400475737,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+400475737-null-v27,inverted,cadence-v27,400475737,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+400475737-null-v41,inverted,cadence-v41,400475737,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+400475737-swap-v27,shuffled,cadence-v27,400475737,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+400475737-swap-v41,shuffled,cadence-v41,400475737,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+410252502-inj0-v27,injection,cadence-v27,410252502,2.0082422739562937,3131.0310284618954,0.9354001341970635,recovered,Strict period and phase linkage across all three stages. Development pilot.
+410252502-inj0-v27-one,dummy_ephemeris,cadence-v27,410252502,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+410252502-inj0-v41,injection,cadence-v41,410252502,2.0082422739562937,3131.0310284618954,0.9354001341970635,recovered,Strict period and phase linkage across all three stages. Development pilot.
+410252502-inj0-v41-one,dummy_ephemeris,cadence-v41,410252502,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+410252502-inj1-v27,injection,cadence-v27,410252502,2.083961564800365,14377.183293957687,0.9712883657058111,recovered,Strict period and phase linkage across all three stages. Development pilot.
+410252502-inj1-v27-one,dummy_ephemeris,cadence-v27,410252502,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+410252502-inj1-v41,injection,cadence-v41,410252502,2.083961564800365,14377.183293957687,0.9712883657058111,recovered,Strict period and phase linkage across all three stages. Development pilot.
+410252502-inj1-v41-one,dummy_ephemeris,cadence-v41,410252502,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+410252502-null-v27,inverted,cadence-v27,410252502,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+410252502-null-v41,inverted,cadence-v41,410252502,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+410252502-swap-v27,shuffled,cadence-v27,410252502,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+410252502-swap-v41,shuffled,cadence-v41,410252502,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+471012560-inj0-v27,injection,cadence-v27,471012560,2.1690426534162204,574.9775533825889,1.5910010546157052,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+471012560-inj0-v27-one,dummy_ephemeris,cadence-v27,471012560,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+471012560-inj0-v41,injection,cadence-v41,471012560,2.1690426534162204,574.9775533825889,1.5910010546157052,not_recovered,Strict period and phase linkage across all three stages. Development pilot.
+471012560-inj0-v41-one,dummy_ephemeris,cadence-v41,471012560,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+471012560-inj1-v27,injection,cadence-v27,471012560,1.3763112209100343,2640.203051246582,1.3951020481738021,recovered,Strict period and phase linkage across all three stages. Development pilot.
+471012560-inj1-v27-one,dummy_ephemeris,cadence-v27,471012560,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+471012560-inj1-v41,injection,cadence-v41,471012560,1.3763112209100343,2640.203051246582,1.3951020481738021,recovered,Strict period and phase linkage across all three stages. Development pilot.
+471012560-inj1-v41-one,dummy_ephemeris,cadence-v41,471012560,,,,no_crossing,"1 predictions, 0 confirmations. All jobs sealed separately."
+471012560-null-v27,inverted,cadence-v27,471012560,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+471012560-null-v41,inverted,cadence-v41,471012560,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+471012560-swap-v27,shuffled,cadence-v27,471012560,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."
+471012560-swap-v41,shuffled,cadence-v41,471012560,,,,no_crossing,"0 predictions, 0 confirmations. All jobs sealed separately."

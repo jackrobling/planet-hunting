@@ -1,0 +1,40 @@
+{
+  "limitations": "Vetting thresholds and the SDE 12 weak boundary come from the December v1 calibration; the two-stream false-alarm rate is measured by this campaign's inverted controls, not yet applied as a threshold. Injections test the search stage only. Errors: none.",
+  "methods_version": "pipeline-v4.1; pipeline_v2.py 13ee5cfcbc6e, config v17; settings sha256 07b95f846a3a2b31",
+  "run_date": "2026-12-31",
+  "run_id": "campaign-v41-20261231-104234",
+  "run_status": "complete",
+  "schema_version": 1,
+  "selection": "Campaign selection: daily queue: 10000 stars; stars whose v2 search for their current product set was not already done. Counts: {\"stars_queued\": 10000, \"searched\": 10000, \"search_failed\": 0, \"hypotheses\": 4168, \"injections\": 20, \"lookups_unanswered\": 27, \"vetted\": 4168, \"class_below threshold\": 2475, \"class_variability\": 1519, \"class_candidate\": 71, \"class_flagged\": 57, \"class_EB: two eclipses\": 23, \"class_known FFI TCE\": 14, \"class_known TCE\": 7, \"class_systematic\": 2, \"holdout_registered\": 71, \"holdout_not_blind\": 4, \"holdout_download_failed\": 0, \"holdout_evaluated\": 71, \"holdout_recovered\": 0, \"localized\": 0, \"runtime_min\": 84.26979370514552}",
+  "software_version": "Python 3.13.12; cupy-cuda12x 14.3.0; numpy 2.5.5; pandas 2.3.3; astropy 8.0.3",
+  "tables": {
+    "controls": {
+      "note": "",
+      "status": "complete"
+    },
+    "holdout": {
+      "note": "",
+      "status": "complete"
+    },
+    "localization": {
+      "note": "No held-out recovery to localize.",
+      "status": "not_applicable"
+    },
+    "novelty": {
+      "note": "ZTF and VSX field-period checks for vetted hypotheses; TESS-SPOC FFI TCE and Gaia results are in the signal reasons; prior reports from the curated prior_reports.csv (built from records read on 2026-12-20/21). Full catalogue and community checks were run by hand for held-out recoveries only.",
+      "status": "partial"
+    },
+    "observations": {
+      "note": "",
+      "status": "complete"
+    },
+    "signals": {
+      "note": "",
+      "status": "complete"
+    },
+    "targets": {
+      "note": "",
+      "status": "complete"
+    }
+  }
+}

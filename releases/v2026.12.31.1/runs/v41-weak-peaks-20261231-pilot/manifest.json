@@ -1,0 +1,21 @@
+{
+  "files": {
+    "controls.csv": {
+      "bytes": 65780,
+      "rows": 432,
+      "sha256": "ad89c42a1975b5088cae91e0f8b4e68084e9e0eea369f89501b3508335d22de7"
+    },
+    "run.json": {
+      "bytes": 1428,
+      "sha256": "d039df6c2e740e530b3211f24dd3ac81bb6578187174605d811915789bda3c13"
+    },
+    "targets.csv": {
+      "bytes": 2463,
+      "rows": 24,
+      "sha256": "16b57daeef805a407f26cdc27e4c799e19511a2aed76b92c87bf12ee6006807b"
+    }
+  },
+  "review_status": "unreviewed",
+  "run_id": "v41-weak-peaks-20261231-pilot",
+  "schema_version": 1
+}

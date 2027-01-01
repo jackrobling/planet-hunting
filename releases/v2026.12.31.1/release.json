@@ -1,0 +1,235 @@
+{
+  "version": "v2026.12.31.1",
+  "runs": [
+    {
+      "run_id": "campaign-v41-20261231-104234",
+      "manifest_sha256": "87a7e333558c325d611409b314b423976c98f079a779d0b543b3b19c119b11c7"
+    },
+    {
+      "run_id": "campaign-v41-20261231-131158",
+      "manifest_sha256": "a656422f8065c1f953fb7e7a7fff0cab604962c279eb735bb81b5e42ffc79011"
+    },
+    {
+      "run_id": "daily-20261231-104150",
+      "manifest_sha256": "46ead69d25eb119fc3c46dcda4a2647ddf5f0d7e6881f9c673f3e571f09242ca"
+    },
+    {
+      "run_id": "daily-20261231-131118",
+      "manifest_sha256": "29ae1b348aedf9a2133e1935538e196a4da8b45f840f8f3893192fee117d997b"
+    },
+    {
+      "run_id": "spoc109-discovery-20261230-pilot",
+      "manifest_sha256": "f697d1b2e20a48ca5e54dd061660e6f9ed44ee2f5cd5b4d35fb3f092edb75734"
+    },
+    {
+      "run_id": "spoc109-integrity-20261230-pilot",
+      "manifest_sha256": "6b1c2d5a6b61d2db349866a9751eb59464eeec14b5d093240888d0a96a6c2831"
+    },
+    {
+      "run_id": "spoc109-integrity-20261230-survey",
+      "manifest_sha256": "91393689206bd5b061088e11421cab909b88abe108db70bb3864040033e6a6dd"
+    },
+    {
+      "run_id": "spoc110-discovery-20261230-discovery",
+      "manifest_sha256": "e93a91828656ad4351086cbeed9a74bd6932b09d3f8468154e86e1ad5a09d4a0"
+    },
+    {
+      "run_id": "v41-cadence-20261230-pilot",
+      "manifest_sha256": "012fda35a80bd16e1f7b13e10b08bd345730fe35c9b0ed517d048bed7e730722"
+    },
+    {
+      "run_id": "v41-cost-20261230-matched",
+      "manifest_sha256": "40db751c4499a09b1e86dae4f82fba26e9d4dbefc9282b5e98b2d8217aaa2316"
+    },
+    {
+      "run_id": "v41-cost-20261230-pilot",
+      "manifest_sha256": "47a06a2aa3e55a1728783acc8fb3c34d0a921fc40ace7d8db5494622f6d6cf86"
+    },
+    {
+      "run_id": "v41-ground-73349772-20261231",
+      "manifest_sha256": "3bd4cfe11b4dbf8e4009256da37bb4be4a4ee6fa224280dd0d793b6be88ecf58"
+    },
+    {
+      "run_id": "v41-open-20261230-matched",
+      "manifest_sha256": "d61163dfb7b34cd7af38c9a9168b8ae43ab0881f31d8a3968c3d1dc4b8349004"
+    },
+    {
+      "run_id": "v41-open-20261230-pilot",
+      "manifest_sha256": "db8884488c994424232b17d84aee2301b2fa93d03c2fa8e6c63cc41b31d0569d"
+    },
+    {
+      "run_id": "v41-open81-20261231",
+      "manifest_sha256": "6463835382a0fab97ab75feed03c75bcc837ef89406a93d72767b807c642be56"
+    },
+    {
+      "run_id": "v41-pair-20261231",
+      "manifest_sha256": "9a90b9153d3d0e759cec8c66d16f1f31d5e40efc39e39e4ee9b768a1c752d8d6"
+    },
+    {
+      "run_id": "v41-pixels-20261231",
+      "manifest_sha256": "8535300997fd7468f4a54d9818c8af954a9cb1fcb1d48a87df2b859462e9fcce"
+    },
+    {
+      "run_id": "v41-readiness-20261230-matched",
+      "manifest_sha256": "673c882e87ee4a419e8ccf783cff4f1f9b4793dec243c6e1b36719696a938496"
+    },
+    {
+      "run_id": "v41-readiness-20261230-pilot",
+      "manifest_sha256": "ac46e468e74dbdcba821122d39ef3a00338d2326dc11ed6c7cfc42a14c1634dc"
+    },
+    {
+      "run_id": "v41-support-20261230-matched",
+      "manifest_sha256": "0f1dd422272dad7e5dda5a06d7803918be2d0ff61fe0f36fae2ff32fce92efad"
+    },
+    {
+      "run_id": "v41-support-20261230-pilot",
+      "manifest_sha256": "e97b5bd14f99aad8eccee64917ebf67c532c8288fd4fd5130883b2097d10d34b"
+    },
+    {
+      "run_id": "v41-validation-20261231-matched",
+      "manifest_sha256": "531527aaecab70e207158456b02abbc99cb55699fd961a8f1bfaca53c9045279"
+    },
+    {
+      "run_id": "v41-validation-20261231-pilot",
+      "manifest_sha256": "678d3cd60c4e7849c4c5c4a2dbc0d54c630ee672e590d883ae675089de80dd6c"
+    },
+    {
+      "run_id": "v41-weak-peaks-20261231-matched",
+      "manifest_sha256": "b442cededc7a4e4afb9f01223afc0016d3fccdce4c74fc18a220143fa4e173bb"
+    },
+    {
+      "run_id": "v41-weak-peaks-20261231-pilot",
+      "manifest_sha256": "845c8357ca7062e3c1bacf8ddf017740e4183119eb3479c68e110f12f5c48d89"
+    },
+    {
+      "run_id": "v41-workload-20261230-matched",
+      "manifest_sha256": "f57fe5b60ab1019fc341646c38c915ab6b65414a7c517779ddf2411998369cfc"
+    },
+    {
+      "run_id": "v41-workload-20261230-pilot",
+      "manifest_sha256": "aa07dcadf37dd7da53bb3590b5cb67c8aa24d95a284694dfd1675d4dafdab0c5"
+    }
+  ],
+  "supplements": [
+    {
+      "path": "evidence/credits.csv",
+      "sha256": "0942abd90f4b4c244dde086d53cb26602f0b50be7de1d56a2a1c2f4ce2fb7ef2"
+    },
+    {
+      "path": "evidence/development.csv",
+      "sha256": "c9f0ec870fe6020c329ffb8697a3bb16ad14e2819e280dc51e66b73b981b5cd3"
+    },
+    {
+      "path": "evidence/follow-catalogues.csv",
+      "sha256": "5172debf0c9e0479dc2627a0eaa55c5c4554454889f5fcc1e5c1f9afe6eef4f2"
+    },
+    {
+      "path": "evidence/follow-events.csv",
+      "sha256": "9a26adb43c99d5c43a0476035566779a0fec4964c200044ee1aa9ee9c5793c62"
+    },
+    {
+      "path": "evidence/follow-planning.csv",
+      "sha256": "834217bc00133fe9ae74302a081f5d7ba94f2f646104461d358030b486e950e6"
+    },
+    {
+      "path": "evidence/follow-prior.csv",
+      "sha256": "d0d2e8c346ec0d13e4492ad5db2602c2b6f531ae54b9adba093ba0bb1cd4b12d"
+    },
+    {
+      "path": "evidence/follow-sectors.csv",
+      "sha256": "f2130cd4650e4072518e957cd76bdac68987425d9757662189b726bf9f9f0827"
+    },
+    {
+      "path": "evidence/follow-signals.csv",
+      "sha256": "0f30377c95f81bd1ff719b0bd6040dadc7002a1557892c355d62cae8bb66c665"
+    },
+    {
+      "path": "evidence/ground-procedure.md",
+      "sha256": "9fc7b58fd0fe62a7fbb69fb9cfa2dd48514007074ca6859036c08d5ba0617019"
+    },
+    {
+      "path": "evidence/hosts.csv",
+      "sha256": "b9486d31eedb537c0ce6813dcc0a947458b1c5bb6705e3c2808bd94189111485"
+    },
+    {
+      "path": "evidence/pixels-418961506-windows.csv",
+      "sha256": "86c03b30b4739d0d58a182cb319a2f629d9e03a79dba6cee62970581ca57e021"
+    },
+    {
+      "path": "evidence/pixels-73349772-windows.csv",
+      "sha256": "2da6632658af62b6b3456a4c253913065688346d4d89052fcb3c48bfcf0fcddb"
+    },
+    {
+      "path": "evidence/pixels-events.csv",
+      "sha256": "a52bfb90394acd1770f221c96dddd68865a419950bea5a9e645c0d5dc9f49cd0"
+    },
+    {
+      "path": "evidence/pixels-odds.csv",
+      "sha256": "b2bcc9abe97dea0250395f4683a32c3d107085a7894baaac1b6bba3b69a2cd0a"
+    },
+    {
+      "path": "evidence/pixels-pairs.csv",
+      "sha256": "e5c7b7eadba7124c6f913334123198e43eac3c01e280eb4cd00c549b853dafc2"
+    },
+    {
+      "path": "evidence/pixels-sectors.csv",
+      "sha256": "c2d46ba13c9392730ff26d6231556d6521e5db3e843b669f1efc8550bf33ea0d"
+    },
+    {
+      "path": "evidence/run-index.csv",
+      "sha256": "c090fb0158645b51f7bd387d72560ee609db32d58ce7515a4e269a92168fd35b"
+    },
+    {
+      "path": "evidence/screened.csv",
+      "sha256": "57ac8790b91c572c01e7ebd96563e7b279c1a0c5aafe350f50de41b7f0122107"
+    },
+    {
+      "path": "evidence/short-cadence-screen.csv",
+      "sha256": "ce011c031fa7ddd10808dd6a4c012c53165c68d7a4c122a1a3ed8c1c514dfe4d"
+    },
+    {
+      "path": "evidence/ztf-contrasts.csv",
+      "sha256": "e248a4d9c1bc9dd3261288fc2b054039c49a1bebdb97b161581a834da6cb1831"
+    },
+    {
+      "path": "evidence/ztf-ground-products.csv",
+      "sha256": "3982385d7b30953ff9b9e1f65c0e991182a29eb2c9d34175dde2fd05e9ec14dc"
+    },
+    {
+      "path": "evidence/ztf-image-fits.csv",
+      "sha256": "f3a3c3f11ec3683cf1ae9799a1f8c14dd6a1233396b7a67b0e9c0a2bdfd3f6cf"
+    },
+    {
+      "path": "evidence/ztf-image-summary.csv",
+      "sha256": "62b7bebba8780f41159c5b1e3e878c72f9699aa97a042710e1298040afbad3bb"
+    },
+    {
+      "path": "evidence/ztf-results.csv",
+      "sha256": "d8881ff0f00a55d9b1a87e8ba5441b07d7116036e95bed3e409b1737aa1f1c34"
+    },
+    {
+      "path": "evidence/ztf-unmatched.csv",
+      "sha256": "6359daa9ff657407901bbc7fedb1d0564f0d9dd8c77f55e0d2c862dec232eadf"
+    },
+    {
+      "path": "README.md",
+      "sha256": "90f9e277b9e0ceea2df92cffb241d6590f1712300f96916e9701aff300873ab1"
+    },
+    {
+      "path": "site/overview.html",
+      "sha256": "bcb757e66d55156153b1172d9d4eb7ef6ea2b956b0bfefc6618fa2be04e8bfe2"
+    },
+    {
+      "path": "site/survey-v41.css",
+      "sha256": "5d57e6b9bfc0b4d898315e7ce33ac7b147afe84af81c6ff78ef371d17828a292"
+    },
+    {
+      "path": "site/survey-v41.html",
+      "sha256": "718e5328f1c7e038e32208fa51d15c3919bab6725e78d3f23b0689bae7f1f895"
+    },
+    {
+      "path": "site/survey-v41.js",
+      "sha256": "6dbf90fb7eb3602072a77ff063563101c9949c89076f472ccde579bb485d66f7"
+    }
+  ]
+}

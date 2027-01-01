@@ -1,0 +1,31 @@
+{
+  "files": {
+    "controls.csv": {
+      "bytes": 1138,
+      "rows": 8,
+      "sha256": "31309bc75bf7998c485d197655b1b9ab0988ff7e385337a16226e01f273b680c"
+    },
+    "observations.csv": {
+      "bytes": 1166,
+      "rows": 4,
+      "sha256": "be43596277f48f19aa9c302c56028554ff217cc329a9d0eb1f4f2cdea6ad4536"
+    },
+    "run.json": {
+      "bytes": 1402,
+      "sha256": "b30d6ea3a7d7647c6173cb9c07dcf0547f6a2d5c529e764d6436f945b31ba4fb"
+    },
+    "signals.csv": {
+      "bytes": 97,
+      "rows": 0,
+      "sha256": "c88d0f9e0f03d0bc491c1620e9a60288bd263518525db5358d1f471746868a3a"
+    },
+    "targets.csv": {
+      "bytes": 501,
+      "rows": 4,
+      "sha256": "a5173f2818b5b5cd790532428ec34f46ad8805c00861178f6a8a2e0a9264dc45"
+    }
+  },
+  "review_status": "unreviewed",
+  "run_id": "spoc109-discovery-20261230-pilot",
+  "schema_version": 1
+}

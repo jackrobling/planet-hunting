@@ -1,0 +1,289 @@
+control_id,control_type,protocol_version,tic,period_d,depth_ppm,duration_h,outcome,reason
+6860846-inj0-v27,injection,v41-work-v27,6860846,2.06198494439092,6770.545083635191,0.507807442992303,not_recovered,"Same timing required through search, screening and confirmation."
+6860846-inj0-v27-one,dummy_ephemeris,v41-work-v27,6860846,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+6860846-inj0-v41,injection,v41-work-v41,6860846,2.06198494439092,6770.545083635191,0.507807442992303,not_recovered,"Same timing required through search, screening and confirmation."
+6860846-inj0-v41-one,dummy_ephemeris,v41-work-v41,6860846,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+6860846-inj1-v27,injection,v41-work-v27,6860846,2.07075160496078,31089.237628937106,0.7521389795882858,recovered,"Same timing required through search, screening and confirmation."
+6860846-inj1-v27-one,dummy_ephemeris,v41-work-v27,6860846,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+6860846-inj1-v41,injection,v41-work-v41,6860846,2.07075160496078,31089.237628937106,0.7521389795882858,recovered,"Same timing required through search, screening and confirmation."
+6860846-inj1-v41-one,dummy_ephemeris,v41-work-v41,6860846,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+6860846-null-v27,inverted,v41-work-v27,6860846,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+6860846-null-v41,inverted,v41-work-v41,6860846,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+6860846-swap-v27,shuffled,v41-work-v27,6860846,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+6860846-swap-v41,shuffled,v41-work-v41,6860846,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+9760525-inj0-v27,injection,v41-work-v27,9760525,3.4487963426172903,7247.0744635095925,0.8650895070782142,not_recovered,"Same timing required through search, screening and confirmation."
+9760525-inj0-v27-one,dummy_ephemeris,v41-work-v27,9760525,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+9760525-inj0-v41,injection,v41-work-v41,9760525,3.4487963426172903,7247.0744635095925,0.8650895070782142,not_recovered,"Same timing required through search, screening and confirmation."
+9760525-inj0-v41-one,dummy_ephemeris,v41-work-v41,9760525,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+9760525-inj1-v27,injection,v41-work-v27,9760525,6.025581007895826,33277.38274060527,1.0823903919044424,recovered,"Same timing required through search, screening and confirmation."
+9760525-inj1-v27-one,dummy_ephemeris,v41-work-v27,9760525,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+9760525-inj1-v41,injection,v41-work-v41,9760525,6.025581007895826,33277.38274060527,1.0823903919044424,recovered,"Same timing required through search, screening and confirmation."
+9760525-inj1-v41-one,dummy_ephemeris,v41-work-v41,9760525,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+9760525-null-v27,inverted,v41-work-v27,9760525,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+9760525-null-v41,inverted,v41-work-v41,9760525,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+9760525-swap-v27,shuffled,v41-work-v27,9760525,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+9760525-swap-v41,shuffled,v41-work-v41,9760525,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+10584660-inj0-v27,injection,v41-work-v27,10584660,4.018115954957895,2478.2840336373088,1.1844370750735085,not_recovered,"Same timing required through search, screening and confirmation."
+10584660-inj0-v27-one,dummy_ephemeris,v41-work-v27,10584660,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+10584660-inj0-v41,injection,v41-work-v41,10584660,4.018115954957895,2478.2840336373088,1.1844370750735085,not_recovered,"Same timing required through search, screening and confirmation."
+10584660-inj0-v41-one,dummy_ephemeris,v41-work-v41,10584660,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+10584660-inj1-v27,injection,v41-work-v27,10584660,5.457556408798922,11379.875664661115,1.169384103889614,not_recovered,"Same timing required through search, screening and confirmation."
+10584660-inj1-v27-one,dummy_ephemeris,v41-work-v27,10584660,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+10584660-inj1-v41,injection,v41-work-v41,10584660,5.457556408798922,11379.875664661115,1.169384103889614,recovered,"Same timing required through search, screening and confirmation."
+10584660-inj1-v41-one,dummy_ephemeris,v41-work-v41,10584660,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+10584660-null-v27,inverted,v41-work-v27,10584660,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+10584660-null-v41,inverted,v41-work-v41,10584660,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+10584660-swap-v27,shuffled,v41-work-v27,10584660,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+10584660-swap-v41,shuffled,v41-work-v41,10584660,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+33836871-inj0-v27,injection,v41-work-v27,33836871,3.5511076552031344,7170.261985926695,0.7865643587838198,not_recovered,"Same timing required through search, screening and confirmation."
+33836871-inj0-v27-one,dummy_ephemeris,v41-work-v27,33836871,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+33836871-inj0-v41,injection,v41-work-v41,33836871,3.5511076552031344,7170.261985926695,0.7865643587838198,not_recovered,"Same timing required through search, screening and confirmation."
+33836871-inj0-v41-one,dummy_ephemeris,v41-work-v41,33836871,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+33836871-inj1-v27,injection,v41-work-v27,33836871,4.0585515879008165,14633.18772638101,0.8387255159092835,not_recovered,"Same timing required through search, screening and confirmation."
+33836871-inj1-v27-one,dummy_ephemeris,v41-work-v27,33836871,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+33836871-inj1-v41,injection,v41-work-v41,33836871,4.0585515879008165,14633.18772638101,0.8387255159092835,not_recovered,"Same timing required through search, screening and confirmation."
+33836871-inj1-v41-one,dummy_ephemeris,v41-work-v41,33836871,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+33836871-null-v27,inverted,v41-work-v27,33836871,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+33836871-null-v41,inverted,v41-work-v41,33836871,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+33836871-swap-v27,shuffled,v41-work-v27,33836871,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+33836871-swap-v41,shuffled,v41-work-v41,33836871,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+91437466-inj0-v27,injection,v41-work-v27,91437466,2.5771292381876734,2353.098395710156,1.108058248879301,not_recovered,"Same timing required through search, screening and confirmation."
+91437466-inj0-v27-one,dummy_ephemeris,v41-work-v27,91437466,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+91437466-inj0-v41,injection,v41-work-v41,91437466,2.5771292381876734,2353.098395710156,1.108058248879301,not_recovered,"Same timing required through search, screening and confirmation."
+91437466-inj0-v41-one,dummy_ephemeris,v41-work-v41,91437466,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+91437466-inj1-v27,injection,v41-work-v27,91437466,1.1992303788001872,10805.043653771128,0.9086514547823352,recovered,"Same timing required through search, screening and confirmation."
+91437466-inj1-v27-one,dummy_ephemeris,v41-work-v27,91437466,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+91437466-inj1-v41,injection,v41-work-v41,91437466,1.1992303788001872,10805.043653771128,0.9086514547823352,recovered,"Same timing required through search, screening and confirmation."
+91437466-inj1-v41-one,dummy_ephemeris,v41-work-v41,91437466,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+91437466-null-v27,inverted,v41-work-v27,91437466,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+91437466-null-v41,inverted,v41-work-v41,91437466,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+91437466-swap-v27,shuffled,v41-work-v27,91437466,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+91437466-swap-v41,shuffled,v41-work-v41,91437466,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+198242860-inj0-v27,injection,v41-work-v27,198242860,1.1520659611017043,1350.8833851527602,0.9413995558163992,recovered,"Same timing required through search, screening and confirmation."
+198242860-inj0-v27-one,dummy_ephemeris,v41-work-v27,198242860,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+198242860-inj0-v41,injection,v41-work-v41,198242860,1.1520659611017043,1350.8833851527602,0.9413995558163992,recovered,"Same timing required through search, screening and confirmation."
+198242860-inj0-v41-one,dummy_ephemeris,v41-work-v41,198242860,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+198242860-inj1-v27,injection,v41-work-v27,198242860,10.34066730490242,2756.9048676586945,2.0912097173871613,recovered,"Same timing required through search, screening and confirmation."
+198242860-inj1-v27-one,dummy_ephemeris,v41-work-v27,198242860,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+198242860-inj1-v41,injection,v41-work-v41,198242860,10.34066730490242,2756.9048676586945,2.0912097173871613,recovered,"Same timing required through search, screening and confirmation."
+198242860-inj1-v41-one,dummy_ephemeris,v41-work-v41,198242860,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+198242860-null-v27,inverted,v41-work-v27,198242860,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+198242860-null-v41,inverted,v41-work-v41,198242860,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+198242860-swap-v27,shuffled,v41-work-v27,198242860,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+198242860-swap-v41,shuffled,v41-work-v41,198242860,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+198392638-inj0-v27,injection,v41-work-v27,198392638,3.689716154440464,2445.4808846181895,1.2005698833777463,not_recovered,"Same timing required through search, screening and confirmation."
+198392638-inj0-v27-one,dummy_ephemeris,v41-work-v27,198392638,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+198392638-inj0-v41,injection,v41-work-v41,198392638,3.689716154440464,2445.4808846181895,1.2005698833777463,not_recovered,"Same timing required through search, screening and confirmation."
+198392638-inj0-v41-one,dummy_ephemeris,v41-work-v41,198392638,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+198392638-inj1-v27,injection,v41-work-v27,198392638,11.171776729652148,4990.777315547327,1.7225637851638242,not_recovered,"Same timing required through search, screening and confirmation."
+198392638-inj1-v27-one,dummy_ephemeris,v41-work-v27,198392638,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+198392638-inj1-v41,injection,v41-work-v41,198392638,11.171776729652148,4990.777315547327,1.7225637851638242,not_recovered,"Same timing required through search, screening and confirmation."
+198392638-inj1-v41-one,dummy_ephemeris,v41-work-v41,198392638,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+198392638-null-v27,inverted,v41-work-v27,198392638,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+198392638-null-v41,inverted,v41-work-v41,198392638,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+198392638-swap-v27,shuffled,v41-work-v27,198392638,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+198392638-swap-v41,shuffled,v41-work-v41,198392638,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+219753877-inj0-v27,injection,v41-work-v27,219753877,1.253084315734228,2396.707423854334,0.7328636580317869,not_recovered,"Same timing required through search, screening and confirmation."
+219753877-inj0-v27-one,dummy_ephemeris,v41-work-v27,219753877,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+219753877-inj0-v41,injection,v41-work-v41,219753877,1.253084315734228,2396.707423854334,0.7328636580317869,recovered,"Same timing required through search, screening and confirmation."
+219753877-inj0-v41-one,dummy_ephemeris,v41-work-v41,219753877,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+219753877-inj1-v27,injection,v41-work-v27,219753877,0.7001572391845692,4891.23964051905,0.7328733480040531,recovered,"Same timing required through search, screening and confirmation."
+219753877-inj1-v27-one,dummy_ephemeris,v41-work-v27,219753877,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+219753877-inj1-v41,injection,v41-work-v41,219753877,0.7001572391845692,4891.23964051905,0.7328733480040531,recovered,"Same timing required through search, screening and confirmation."
+219753877-inj1-v41-one,dummy_ephemeris,v41-work-v41,219753877,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+219753877-null-v27,inverted,v41-work-v27,219753877,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+219753877-null-v41,inverted,v41-work-v41,219753877,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+219753877-swap-v27,shuffled,v41-work-v27,219753877,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+219753877-swap-v41,shuffled,v41-work-v41,219753877,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+229686793-inj0-v27,injection,v41-work-v27,229686793,3.058974302567208,1377.5795043457051,1.3590993031366767,not_recovered,"Same timing required through search, screening and confirmation."
+229686793-inj0-v27-one,dummy_ephemeris,v41-work-v27,229686793,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+229686793-inj0-v41,injection,v41-work-v41,229686793,3.058974302567208,1377.5795043457051,1.3590993031366767,not_recovered,"Same timing required through search, screening and confirmation."
+229686793-inj0-v41-one,dummy_ephemeris,v41-work-v41,229686793,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+229686793-inj1-v27,injection,v41-work-v27,229686793,0.818728702388275,6325.6201730159955,0.9017958253891347,recovered,"Same timing required through search, screening and confirmation."
+229686793-inj1-v27-one,dummy_ephemeris,v41-work-v27,229686793,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+229686793-inj1-v41,injection,v41-work-v41,229686793,0.818728702388275,6325.6201730159955,0.9017958253891347,recovered,"Same timing required through search, screening and confirmation."
+229686793-inj1-v41-one,dummy_ephemeris,v41-work-v41,229686793,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+229686793-null-v27,inverted,v41-work-v27,229686793,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+229686793-null-v41,inverted,v41-work-v41,229686793,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+229686793-swap-v27,shuffled,v41-work-v27,229686793,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+229686793-swap-v41,shuffled,v41-work-v41,229686793,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+229936978-inj0-v27,injection,v41-work-v27,229936978,1.4207126316724803,4968.104386597377,0.5495496933470673,not_recovered,"Same timing required through search, screening and confirmation."
+229936978-inj0-v27-one,dummy_ephemeris,v41-work-v27,229936978,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+229936978-inj0-v41,injection,v41-work-v41,229936978,1.4207126316724803,4968.104386597377,0.5495496933470673,not_recovered,"Same timing required through search, screening and confirmation."
+229936978-inj0-v41-one,dummy_ephemeris,v41-work-v41,229936978,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+229936978-inj1-v27,injection,v41-work-v27,229936978,0.7306025611976193,22812.724224171627,0.6362806201913898,recovered,"Same timing required through search, screening and confirmation."
+229936978-inj1-v27-one,dummy_ephemeris,v41-work-v27,229936978,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+229936978-inj1-v41,injection,v41-work-v41,229936978,0.7306025611976193,22812.724224171627,0.6362806201913898,recovered,"Same timing required through search, screening and confirmation."
+229936978-inj1-v41-one,dummy_ephemeris,v41-work-v41,229936978,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+229936978-null-v27,inverted,v41-work-v27,229936978,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+229936978-null-v41,inverted,v41-work-v41,229936978,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+229936978-swap-v27,shuffled,v41-work-v27,229936978,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+229936978-swap-v41,shuffled,v41-work-v41,229936978,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+230396007-inj0-v27,injection,v41-work-v27,230396007,1.32213263922167,919.2896714557522,0.8002935364209964,not_recovered,"Same timing required through search, screening and confirmation."
+230396007-inj0-v27-one,dummy_ephemeris,v41-work-v27,230396007,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+230396007-inj0-v41,injection,v41-work-v41,230396007,1.32213263922167,919.2896714557522,0.8002935364209964,not_recovered,"Same timing required through search, screening and confirmation."
+230396007-inj0-v41-one,dummy_ephemeris,v41-work-v41,230396007,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+230396007-inj1-v27,injection,v41-work-v27,230396007,2.0780050936024033,4221.22808321519,1.3101914330055826,recovered,"Same timing required through search, screening and confirmation."
+230396007-inj1-v27-one,dummy_ephemeris,v41-work-v27,230396007,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+230396007-inj1-v41,injection,v41-work-v41,230396007,2.0780050936024033,4221.22808321519,1.3101914330055826,recovered,"Same timing required through search, screening and confirmation."
+230396007-inj1-v41-one,dummy_ephemeris,v41-work-v41,230396007,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+230396007-null-v27,inverted,v41-work-v27,230396007,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+230396007-null-v41,inverted,v41-work-v41,230396007,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+230396007-swap-v27,shuffled,v41-work-v27,230396007,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+230396007-swap-v41,shuffled,v41-work-v41,230396007,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+237918027-inj0-v27,injection,v41-work-v27,237918027,3.7867762209359777,4054.947400650417,0.880403481888123,not_recovered,"Same timing required through search, screening and confirmation."
+237918027-inj0-v27-one,dummy_ephemeris,v41-work-v27,237918027,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+237918027-inj0-v41,injection,v41-work-v41,237918027,3.7867762209359777,4054.947400650417,0.880403481888123,not_recovered,"Same timing required through search, screening and confirmation."
+237918027-inj0-v41-one,dummy_ephemeris,v41-work-v41,237918027,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+237918027-inj1-v27,injection,v41-work-v27,237918027,1.3142065075464888,18619.65643155804,0.6417288972658859,recovered,"Same timing required through search, screening and confirmation."
+237918027-inj1-v27-one,dummy_ephemeris,v41-work-v27,237918027,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+237918027-inj1-v41,injection,v41-work-v41,237918027,1.3142065075464888,18619.65643155804,0.6417288972658859,recovered,"Same timing required through search, screening and confirmation."
+237918027-inj1-v41-one,dummy_ephemeris,v41-work-v41,237918027,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+237918027-null-v27,inverted,v41-work-v27,237918027,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+237918027-null-v41,inverted,v41-work-v41,237918027,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+237918027-swap-v27,shuffled,v41-work-v27,237918027,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+237918027-swap-v41,shuffled,v41-work-v41,237918027,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+237939819-inj0-v27,injection,v41-work-v27,237939819,2.1078277832561914,2974.873742090836,0.9300798783043741,recovered,"Same timing required through search, screening and confirmation."
+237939819-inj0-v27-one,dummy_ephemeris,v41-work-v27,237939819,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+237939819-inj0-v41,injection,v41-work-v41,237939819,2.1078277832561914,2974.873742090836,0.9300798783043741,recovered,"Same timing required through search, screening and confirmation."
+237939819-inj0-v41-one,dummy_ephemeris,v41-work-v41,237939819,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+237939819-inj1-v27,injection,v41-work-v27,237939819,0.45157472015611627,6071.170902226198,0.5841627720581744,recovered,"Same timing required through search, screening and confirmation."
+237939819-inj1-v27-one,dummy_ephemeris,v41-work-v27,237939819,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+237939819-inj1-v41,injection,v41-work-v41,237939819,0.45157472015611627,6071.170902226198,0.5841627720581744,recovered,"Same timing required through search, screening and confirmation."
+237939819-inj1-v41-one,dummy_ephemeris,v41-work-v41,237939819,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+237939819-null-v27,inverted,v41-work-v27,237939819,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+237939819-null-v41,inverted,v41-work-v41,237939819,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+237939819-swap-v27,shuffled,v41-work-v27,237939819,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+237939819-swap-v41,shuffled,v41-work-v41,237939819,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+250289049-inj0-v27,injection,v41-work-v27,250289049,1.9616257616357187,4092.405264642663,0.7507089887890007,recovered,"Same timing required through search, screening and confirmation."
+250289049-inj0-v27-one,dummy_ephemeris,v41-work-v27,250289049,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+250289049-inj0-v41,injection,v41-work-v41,250289049,1.9616257616357187,4092.405264642663,0.7507089887890007,recovered,"Same timing required through search, screening and confirmation."
+250289049-inj0-v41-one,dummy_ephemeris,v41-work-v41,250289049,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+250289049-inj1-v27,injection,v41-work-v27,250289049,0.6970382201282282,18791.656827440806,0.6395168535620719,recovered,"Same timing required through search, screening and confirmation."
+250289049-inj1-v27-one,dummy_ephemeris,v41-work-v27,250289049,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+250289049-inj1-v41,injection,v41-work-v41,250289049,0.6970382201282282,18791.656827440806,0.6395168535620719,recovered,"Same timing required through search, screening and confirmation."
+250289049-inj1-v41-one,dummy_ephemeris,v41-work-v41,250289049,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+250289049-null-v27,inverted,v41-work-v27,250289049,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+250289049-null-v41,inverted,v41-work-v41,250289049,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+250289049-swap-v27,shuffled,v41-work-v27,250289049,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+250289049-swap-v41,shuffled,v41-work-v41,250289049,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+255561225-inj0-v27,injection,v41-work-v27,255561225,3.9046465541351547,2602.082339163848,1.2382783289043375,not_recovered,"Same timing required through search, screening and confirmation."
+255561225-inj0-v27-one,dummy_ephemeris,v41-work-v27,255561225,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+255561225-inj0-v41,injection,v41-work-v41,255561225,3.9046465541351547,2602.082339163848,1.2382783289043375,not_recovered,"Same timing required through search, screening and confirmation."
+255561225-inj0-v41-one,dummy_ephemeris,v41-work-v41,255561225,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+255561225-inj1-v27,injection,v41-work-v27,255561225,5.940365089515165,11948.337271670733,1.0063651085299832,not_recovered,"Same timing required through search, screening and confirmation."
+255561225-inj1-v27-one,dummy_ephemeris,v41-work-v27,255561225,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+255561225-inj1-v41,injection,v41-work-v41,255561225,5.940365089515165,11948.337271670733,1.0063651085299832,recovered,"Same timing required through search, screening and confirmation."
+255561225-inj1-v41-one,dummy_ephemeris,v41-work-v41,255561225,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+255561225-null-v27,inverted,v41-work-v27,255561225,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+255561225-null-v41,inverted,v41-work-v41,255561225,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+255561225-swap-v27,shuffled,v41-work-v27,255561225,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+255561225-swap-v41,shuffled,v41-work-v41,255561225,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+272637370-inj0-v27,injection,v41-work-v27,272637370,1.0210321068030248,1546.6087194863026,0.9143263241017971,recovered,"Same timing required through search, screening and confirmation."
+272637370-inj0-v27-one,dummy_ephemeris,v41-work-v27,272637370,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+272637370-inj0-v41,injection,v41-work-v41,272637370,1.0210321068030248,1546.6087194863026,0.9143263241017971,recovered,"Same timing required through search, screening and confirmation."
+272637370-inj0-v41-one,dummy_ephemeris,v41-work-v41,272637370,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+272637370-inj1-v27,injection,v41-work-v27,272637370,1.60018056065123,3156.344325482251,0.6304106013409301,recovered,"Same timing required through search, screening and confirmation."
+272637370-inj1-v27-one,dummy_ephemeris,v41-work-v27,272637370,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+272637370-inj1-v41,injection,v41-work-v41,272637370,1.60018056065123,3156.344325482251,0.6304106013409301,recovered,"Same timing required through search, screening and confirmation."
+272637370-inj1-v41-one,dummy_ephemeris,v41-work-v41,272637370,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+272637370-null-v27,inverted,v41-work-v27,272637370,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+272637370-null-v41,inverted,v41-work-v41,272637370,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+272637370-swap-v27,shuffled,v41-work-v27,272637370,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+272637370-swap-v41,shuffled,v41-work-v41,272637370,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+300381973-inj0-v27,injection,v41-work-v27,300381973,1.6066775266072029,6043.15946705288,0.6049707332381804,not_recovered,"Same timing required through search, screening and confirmation."
+300381973-inj0-v27-one,dummy_ephemeris,v41-work-v27,300381973,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+300381973-inj0-v41,injection,v41-work-v41,300381973,1.6066775266072029,6043.15946705288,0.6049707332381804,not_recovered,"Same timing required through search, screening and confirmation."
+300381973-inj0-v41-one,dummy_ephemeris,v41-work-v41,300381973,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+300381973-inj1-v27,injection,v41-work-v27,300381973,0.7798747225205913,27749.201634426492,0.42863900372729186,recovered,"Same timing required through search, screening and confirmation."
+300381973-inj1-v27-one,dummy_ephemeris,v41-work-v27,300381973,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+300381973-inj1-v41,injection,v41-work-v41,300381973,0.7798747225205913,27749.201634426492,0.42863900372729186,recovered,"Same timing required through search, screening and confirmation."
+300381973-inj1-v41-one,dummy_ephemeris,v41-work-v41,300381973,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+300381973-null-v27,inverted,v41-work-v27,300381973,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+300381973-null-v41,inverted,v41-work-v41,300381973,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+300381973-swap-v27,shuffled,v41-work-v27,300381973,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+300381973-swap-v41,shuffled,v41-work-v41,300381973,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+325206206-inj0-v27,injection,v41-work-v27,325206206,2.0271950745742586,990.275021570592,1.1720986626331953,not_recovered,"Same timing required through search, screening and confirmation."
+325206206-inj0-v27-one,dummy_ephemeris,v41-work-v27,325206206,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+325206206-inj0-v41,injection,v41-work-v41,325206206,2.0271950745742586,990.275021570592,1.1720986626331953,not_recovered,"Same timing required through search, screening and confirmation."
+325206206-inj0-v41-one,dummy_ephemeris,v41-work-v41,325206206,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+325206206-inj1-v27,injection,v41-work-v27,325206206,18.68366853941301,2020.9694317767187,2.7745690141239967,not_recovered,"Same timing required through search, screening and confirmation."
+325206206-inj1-v27-one,dummy_ephemeris,v41-work-v27,325206206,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+325206206-inj1-v41,injection,v41-work-v41,325206206,18.68366853941301,2020.9694317767187,2.7745690141239967,not_recovered,"Same timing required through search, screening and confirmation."
+325206206-inj1-v41-one,dummy_ephemeris,v41-work-v41,325206206,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+325206206-null-v27,inverted,v41-work-v27,325206206,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+325206206-null-v41,inverted,v41-work-v41,325206206,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+325206206-swap-v27,shuffled,v41-work-v27,325206206,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+325206206-swap-v41,shuffled,v41-work-v41,325206206,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+353870303-inj0-v27,injection,v41-work-v27,353870303,4.84150138780831,2239.0241944205104,1.3563551928723347,not_recovered,"Same timing required through search, screening and confirmation."
+353870303-inj0-v27-one,dummy_ephemeris,v41-work-v27,353870303,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+353870303-inj0-v41,injection,v41-work-v41,353870303,4.84150138780831,2239.0241944205104,1.3563551928723347,not_recovered,"Same timing required through search, screening and confirmation."
+353870303-inj0-v41-one,dummy_ephemeris,v41-work-v41,353870303,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+353870303-inj1-v27,injection,v41-work-v27,353870303,12.731933004654135,4569.43713147043,1.7902506173994892,not_recovered,"Same timing required through search, screening and confirmation."
+353870303-inj1-v27-one,dummy_ephemeris,v41-work-v27,353870303,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+353870303-inj1-v41,injection,v41-work-v41,353870303,12.731933004654135,4569.43713147043,1.7902506173994892,not_recovered,"Same timing required through search, screening and confirmation."
+353870303-inj1-v41-one,dummy_ephemeris,v41-work-v41,353870303,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+353870303-null-v27,inverted,v41-work-v27,353870303,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+353870303-null-v41,inverted,v41-work-v41,353870303,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+353870303-swap-v27,shuffled,v41-work-v27,353870303,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+353870303-swap-v41,shuffled,v41-work-v41,353870303,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+356241835-inj0-v27,injection,v41-work-v27,356241835,1.7995265407757874,1947.0859021805572,0.6338547908465972,not_recovered,"Same timing required through search, screening and confirmation."
+356241835-inj0-v27-one,dummy_ephemeris,v41-work-v27,356241835,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+356241835-inj0-v41,injection,v41-work-v41,356241835,1.7995265407757874,1947.0859021805572,0.6338547908465972,not_recovered,"Same timing required through search, screening and confirmation."
+356241835-inj0-v41-one,dummy_ephemeris,v41-work-v41,356241835,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+356241835-inj1-v27,injection,v41-work-v27,356241835,7.8110902050447155,3973.6446983276683,1.2347609140976488,not_recovered,"Same timing required through search, screening and confirmation."
+356241835-inj1-v27-one,dummy_ephemeris,v41-work-v27,356241835,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+356241835-inj1-v41,injection,v41-work-v41,356241835,7.8110902050447155,3973.6446983276683,1.2347609140976488,recovered,"Same timing required through search, screening and confirmation."
+356241835-inj1-v41-one,dummy_ephemeris,v41-work-v41,356241835,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+356241835-null-v27,inverted,v41-work-v27,356241835,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+356241835-null-v41,inverted,v41-work-v41,356241835,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+356241835-swap-v27,shuffled,v41-work-v27,356241835,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+356241835-swap-v41,shuffled,v41-work-v41,356241835,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+375033212-inj0-v27,injection,v41-work-v27,375033212,1.9671713847030536,2927.4856964745454,0.926824457123353,not_recovered,"Same timing required through search, screening and confirmation."
+375033212-inj0-v27-one,dummy_ephemeris,v41-work-v27,375033212,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+375033212-inj0-v41,injection,v41-work-v41,375033212,1.9671713847030536,2927.4856964745454,0.926824457123353,recovered,"Same timing required through search, screening and confirmation."
+375033212-inj0-v41-one,dummy_ephemeris,v41-work-v41,375033212,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+375033212-inj1-v27,injection,v41-work-v27,375033212,5.189649156850997,5974.460605050094,1.0205203683944206,recovered,"Same timing required through search, screening and confirmation."
+375033212-inj1-v27-one,dummy_ephemeris,v41-work-v27,375033212,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+375033212-inj1-v41,injection,v41-work-v41,375033212,5.189649156850997,5974.460605050094,1.0205203683944206,recovered,"Same timing required through search, screening and confirmation."
+375033212-inj1-v41-one,dummy_ephemeris,v41-work-v41,375033212,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+375033212-null-v27,inverted,v41-work-v27,375033212,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+375033212-null-v41,inverted,v41-work-v41,375033212,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+375033212-swap-v27,shuffled,v41-work-v27,375033212,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+375033212-swap-v41,shuffled,v41-work-v41,375033212,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+376869094-inj0-v27,injection,v41-work-v27,376869094,3.989957687606094,4776.432292935583,0.9412834820379201,not_recovered,"Same timing required through search, screening and confirmation."
+376869094-inj0-v27-one,dummy_ephemeris,v41-work-v27,376869094,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+376869094-inj0-v41,injection,v41-work-v41,376869094,3.989957687606094,4776.432292935583,0.9412834820379201,not_recovered,"Same timing required through search, screening and confirmation."
+376869094-inj0-v41-one,dummy_ephemeris,v41-work-v41,376869094,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+376869094-inj1-v27,injection,v41-work-v27,376869094,17.19416050803896,9747.821005990987,1.6944629797420632,not_recovered,"Same timing required through search, screening and confirmation."
+376869094-inj1-v27-one,dummy_ephemeris,v41-work-v27,376869094,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+376869094-inj1-v41,injection,v41-work-v41,376869094,17.19416050803896,9747.821005990987,1.6944629797420632,not_recovered,"Same timing required through search, screening and confirmation."
+376869094-inj1-v41-one,dummy_ephemeris,v41-work-v41,376869094,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+376869094-null-v27,inverted,v41-work-v27,376869094,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+376869094-null-v41,inverted,v41-work-v41,376869094,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+376869094-swap-v27,shuffled,v41-work-v27,376869094,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+376869094-swap-v41,shuffled,v41-work-v41,376869094,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+389123796-inj0-v27,injection,v41-work-v27,389123796,1.566092332767309,9174.087249219041,0.644411493934818,not_recovered,"Same timing required through search, screening and confirmation."
+389123796-inj0-v27-one,dummy_ephemeris,v41-work-v27,389123796,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+389123796-inj0-v41,injection,v41-work-v41,389123796,1.566092332767309,9174.087249219041,0.644411493934818,not_recovered,"Same timing required through search, screening and confirmation."
+389123796-inj0-v41-one,dummy_ephemeris,v41-work-v41,389123796,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+389123796-inj1-v27,injection,v41-work-v27,389123796,0.25185012135729695,42125.910838250704,0.28234048085659424,recovered,"Same timing required through search, screening and confirmation."
+389123796-inj1-v27-one,dummy_ephemeris,v41-work-v27,389123796,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+389123796-inj1-v41,injection,v41-work-v41,389123796,0.25185012135729695,42125.910838250704,0.28234048085659424,recovered,"Same timing required through search, screening and confirmation."
+389123796-inj1-v41-one,dummy_ephemeris,v41-work-v41,389123796,,,,no_crossing,Discovery only. 1 tested predictions and 0 crossings.
+389123796-null-v27,inverted,v41-work-v27,389123796,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+389123796-null-v41,inverted,v41-work-v41,389123796,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+389123796-swap-v27,shuffled,v41-work-v27,389123796,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+389123796-swap-v41,shuffled,v41-work-v41,389123796,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+444059684-inj0-v27,injection,v41-work-v27,444059684,4.668976803703669,3765.0652592919487,1.0455053060439834,not_recovered,"Same timing required through search, screening and confirmation."
+444059684-inj0-v27-one,dummy_ephemeris,v41-work-v27,444059684,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+444059684-inj0-v41,injection,v41-work-v41,444059684,4.668976803703669,3765.0652592919487,1.0455053060439834,not_recovered,"Same timing required through search, screening and confirmation."
+444059684-inj0-v41-one,dummy_ephemeris,v41-work-v41,444059684,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+444059684-inj1-v27,injection,v41-work-v27,444059684,2.1386267840705906,7683.806651616224,0.9427789336523666,not_recovered,"Same timing required through search, screening and confirmation."
+444059684-inj1-v27-one,dummy_ephemeris,v41-work-v27,444059684,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+444059684-inj1-v41,injection,v41-work-v41,444059684,2.1386267840705906,7683.806651616224,0.9427789336523666,not_recovered,"Same timing required through search, screening and confirmation."
+444059684-inj1-v41-one,dummy_ephemeris,v41-work-v41,444059684,,,,no_crossing,Discovery only. 0 tested predictions and 0 crossings.
+444059684-null-v27,inverted,v41-work-v27,444059684,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+444059684-null-v41,inverted,v41-work-v41,444059684,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+444059684-swap-v27,shuffled,v41-work-v27,444059684,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.
+444059684-swap-v41,shuffled,v41-work-v41,444059684,,,,no_crossing,0 confirmed timings. All peaks and checks retained in the sealed jobs.

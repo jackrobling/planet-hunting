@@ -9,11 +9,14 @@ NASA's TESS satellite records the brightness of stars. When a planet crosses in 
 
 **One planet candidate was found that, as far as we know, nobody had proposed before: [TIC 154904433.01](releases/v2026.12.22.4/README.md)**, about 1.5 times the size of Earth, on a 21.7-hour orbit around a red dwarf 294 light-years away. It has not been confirmed. Eumemic's automated search had detected the same signal earlier (8 October 2026) and rejected it on one of 17 tests; the first versions of this page missed that. The search also recovered signals that other people had already reported; they are credited in the [main survey](https://jackrobling.github.io/planet-hunting/survey-v2.html).
 
-**New, 27 December 2026: [independent checks of 25 transit signals](releases/v2026.12.27.3/README.md).** 12 are likely planets, 11 are open and need follow-up, and 2 come from a neighbouring star. None is confirmed. Others reported 23 of them first and are credited. The release has a table for observers with transit times and the neighbours to check.
+**27 December 2026: [independent checks of 25 transit signals](releases/v2026.12.27.3/README.md).** 12 are likely planets, 11 are open and need follow-up, and 2 come from a neighbouring star. None is confirmed. Others reported 23 of them first and are credited. The release has a table for observers with transit times and the neighbours to check.
+
+**31 December 2026 · [Survey 4.1 and follow-up](releases/v2026.12.31.1/README.md).** A separate search of 12,682 stars produced 90 signals on 86 stars. Nine matched earlier reports. Of the other 81, two passed a repeat check and both had been reported before. The host stars of two additional signals remain uncertain. No new planet is claimed. The surveys overlap and their totals should be read separately.
 
 | Page | Contents |
 |---|---|
 | [Overview](https://jackrobling.github.io/planet-hunting/) | What was searched and what came out; all CSV downloads |
+| [Survey 4.1](https://jackrobling.github.io/planet-hunting/survey-v41.html) | 90 signals, prior reports, repeat checks, image analysis, sensitivity tests and downloads |
 | [Main survey](https://jackrobling.github.io/planet-hunting/survey-v2.html) | 7,335 nearby red dwarfs: signals, sensitivity, false-alarm rate, star list |
 | [TIC 264003924](https://jackrobling.github.io/planet-hunting/tic-264003924.html) | Independent detection and vetting of a previously reported 8-hour candidate |
 | [Rubin and TESS](https://jackrobling.github.io/planet-hunting/rubin.html) | Rubin alerts used to identify which star in a TESS aperture makes the dip |

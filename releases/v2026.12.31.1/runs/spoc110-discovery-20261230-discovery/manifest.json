@@ -1,0 +1,31 @@
+{
+  "files": {
+    "controls.csv": {
+      "bytes": 3520,
+      "rows": 26,
+      "sha256": "b9073b56dbb1b0694a1ed27d4b25bdc570ce6022f0d166f66c522d46ad750649"
+    },
+    "observations.csv": {
+      "bytes": 3655,
+      "rows": 13,
+      "sha256": "e0b229234626e4b78728711e3323ed1ae9eaf0566444288df04d7f64660f42c6"
+    },
+    "run.json": {
+      "bytes": 1446,
+      "sha256": "2cbf3a76a768edd34f280f390a98562a97df9e5e471e63f1e9a9ca8ccdabd227"
+    },
+    "signals.csv": {
+      "bytes": 2168,
+      "rows": 8,
+      "sha256": "de723c1773874f3032ecf9c3acb50baf8bc2dba3e3a5816a93323bc8f02d6135"
+    },
+    "targets.csv": {
+      "bytes": 1510,
+      "rows": 13,
+      "sha256": "52d7b86aa2796c79ab2b611d914ad71f4014dc0b30b8c153713f644c97a9be15"
+    }
+  },
+  "review_status": "unreviewed",
+  "run_id": "spoc110-discovery-20261230-discovery",
+  "schema_version": 1
+}

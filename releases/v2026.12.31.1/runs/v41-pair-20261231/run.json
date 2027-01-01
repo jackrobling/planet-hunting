@@ -1,0 +1,40 @@
+{
+  "limitations": "Same observations and timing information. Reused data only. No pixel-level attribution.",
+  "methods_version": "Recovered timing diagnostic",
+  "run_date": "2026-12-31",
+  "run_id": "v41-pair-20261231",
+  "run_status": "complete",
+  "schema_version": 1,
+  "selection": "Selected after repeated crossings during a prior injection test.",
+  "software_version": "Python 3.13.12; cupy-cuda12x 14.3.0; numpy 2.5.5; pandas 2.3.3; astropy 8.0.3",
+  "tables": {
+    "controls": {
+      "note": "Descriptive phase comparisons in private records, no control trial.",
+      "status": "not_applicable"
+    },
+    "holdout": {
+      "note": "",
+      "status": "complete"
+    },
+    "localization": {
+      "note": "No difference images. Centroids cannot establish the eclipsed star.",
+      "status": "partial"
+    },
+    "novelty": {
+      "note": "Catalog cross-check separate after receipt. No novelty inference.",
+      "status": "unavailable"
+    },
+    "observations": {
+      "note": "",
+      "status": "complete"
+    },
+    "signals": {
+      "note": "",
+      "status": "complete"
+    },
+    "targets": {
+      "note": "",
+      "status": "complete"
+    }
+  }
+}

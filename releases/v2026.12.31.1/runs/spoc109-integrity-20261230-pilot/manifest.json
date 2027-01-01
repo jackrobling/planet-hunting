@@ -1,0 +1,31 @@
+{
+  "files": {
+    "controls.csv": {
+      "bytes": 5355,
+      "rows": 40,
+      "sha256": "decf0334c17af1f312a1ea796f6f8bc22eb5106113c3e2d03cc130a6616f0566"
+    },
+    "observations.csv": {
+      "bytes": 6383,
+      "rows": 23,
+      "sha256": "1df827dd4f69c114453c75c6dd21dbbb080872207d4799d2803a9220609c38e5"
+    },
+    "run.json": {
+      "bytes": 1403,
+      "sha256": "39b944da9c68c5a34c06d6db50ba0e6cfb3086dfba3bb5b4bd8912791e738477"
+    },
+    "signals.csv": {
+      "bytes": 97,
+      "rows": 0,
+      "sha256": "c88d0f9e0f03d0bc491c1620e9a60288bd263518525db5358d1f471746868a3a"
+    },
+    "targets.csv": {
+      "bytes": 2280,
+      "rows": 20,
+      "sha256": "0b8e8dc3a23c4645c09803feb04155bce5fa0b9a02e37a081bfada77620bedd2"
+    }
+  },
+  "review_status": "unreviewed",
+  "run_id": "spoc109-integrity-20261230-pilot",
+  "schema_version": 1
+}

@@ -1,0 +1,31 @@
+{
+  "files": {
+    "controls.csv": {
+      "bytes": 15920,
+      "rows": 131,
+      "sha256": "ea5b339818af3416e3c8b4dd50f80efbfad552c6514ad4978eede903bed799d7"
+    },
+    "observations.csv": {
+      "bytes": 40986,
+      "rows": 149,
+      "sha256": "079758187f9bf0191e3abaaad09d300e9e916fe6c647ebd932a6842a8fcb4df2"
+    },
+    "run.json": {
+      "bytes": 1404,
+      "sha256": "8b63160ce756c873fa3458a74943e05a6efec769026306f8715dbb04f4c65cbe"
+    },
+    "signals.csv": {
+      "bytes": 11997,
+      "rows": 46,
+      "sha256": "9477c1bc7588eb8bcf07043c33e2f7092eb460fa54bf4cd4b14fea94562faee6"
+    },
+    "targets.csv": {
+      "bytes": 14624,
+      "rows": 131,
+      "sha256": "0ece1af340ab299401b1d86d348408c5520fbbfcc5a9ad4abc7ad4c80fd60817"
+    }
+  },
+  "review_status": "unreviewed",
+  "run_id": "spoc109-integrity-20261230-survey",
+  "schema_version": 1
+}
