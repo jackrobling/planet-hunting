@@ -1,0 +1,11 @@
+signal_id,catalog,checked_date,source_url,result,matched_id,matched_period_d,separation_arcsec,coverage_note
+v41-20261231-104234-73349772-h1,ZTF DR24 reference objects,2026-12-31,,partial,1847207200018185,,,"Existing source A, field 1847 band zr. Released 65 with 53 unflagged. Follow-up only, no new period search."
+v41-20261231-104234-73349772-h1,ZTF DR24 reference objects,2026-12-31,,partial,815215400017045,,,"Existing source A, field 815 band zr. Released 1090 with 974 unflagged. Follow-up only, no new period search."
+v41-20261231-104234-73349772-h1,ZTF DR24 reference objects,2026-12-31,,partial,815115400012409,,,"Existing source A, field 815 band zg. Released 1012 with 888 unflagged. Follow-up only, no new period search."
+v41-20261231-104234-73349772-h1,ZTF DR24 reference objects,2026-12-31,,partial,1847107200016663,,,"Existing source A, field 1847 band zg. Released 64 with 52 unflagged. Follow-up only, no new period search."
+v41-20261231-104234-73349772-h1,ZTF DR24 reference objects,2026-12-31,,partial,1847107200016665,,,"Existing source B, field 1847 band zg. Released 41 with 33 unflagged. Follow-up only, no new period search."
+v41-20261231-104234-73349772-h1,ZTF DR24 reference objects,2026-12-31,,partial,815115400012410,,,"Existing source B, field 815 band zg. Released 670 with 597 unflagged. Follow-up only, no new period search."
+v41-20261231-104234-73349772-h1,ZTF DR24 reference objects,2026-12-31,,partial,815215400022971,,,"Existing source B, field 815 band zr. Released 870 with 777 unflagged. Follow-up only, no new period search."
+v41-20261231-104234-73349772-h1,ZTF DR24 reference objects,2026-12-31,,partial,1847207200026698,,,"Existing source B, field 1847 band zr. Released 51 with 45 unflagged. Follow-up only, no new period search."
+v41-20261231-104234-73349772-h1,Pan-STARRS DR2,2026-12-31,,partial,185891255006209122,,,Reference position for TIC 73349772. Static image crossmatch.
+v41-20261231-104234-73349772-h1,Pan-STARRS DR2,2026-12-31,,partial,185891254983028958,,,Reference position for TIC 802509465. Static image crossmatch.

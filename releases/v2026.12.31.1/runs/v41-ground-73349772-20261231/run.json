@@ -1,0 +1,40 @@
+{
+  "limitations": "Incomplete. Four records cannot be linked. Shifted timings overlap. Magnitude contrast is noisy. Self-model injections cannot calibrate the sky. No odds change or planet confirmation.",
+  "methods_version": "Predeclared two-star DR24 timing test with simultaneous photometry and matched image contrasts. Receipt 1f48820aea5da87ead077f04257539d17a59f49225c867ebf1597ccfe79456e4",
+  "run_date": "2026-12-31",
+  "run_id": "v41-ground-73349772-20261231",
+  "run_status": "partial",
+  "schema_version": 1,
+  "selection": "One preselected TESS lead, one nearby star. PS1 frames before freeze and 248 fixed DR24 products after freeze. No search. Inventory 23d87dd0de7c5b5d1f60a71c3d9d8be3a82d95f4b9c0e7d6cf3fe683d30aa24a",
+  "software_version": "Python 3.13.12, private main 13ee5cf and clock amendment 4529267b767bf419005a3123e82dee0cace9bbb2cd0c4a5290a122c77a3a66cb",
+  "tables": {
+    "controls": {
+      "note": "",
+      "status": "complete"
+    },
+    "holdout": {
+      "note": "Timing test incomplete. No new novelty survey. See ground inventory and metadata gaps.",
+      "status": "partial"
+    },
+    "localization": {
+      "note": "",
+      "status": "complete"
+    },
+    "novelty": {
+      "note": "Timing test incomplete. No new novelty survey. See ground inventory and metadata gaps.",
+      "status": "partial"
+    },
+    "observations": {
+      "note": "No TESS products newly measured. Sector is mandatory in v1. Ground products and their URLs, hashes and use are in the private ground inventory.",
+      "status": "not_applicable"
+    },
+    "signals": {
+      "note": "",
+      "status": "complete"
+    },
+    "targets": {
+      "note": "",
+      "status": "complete"
+    }
+  }
+}

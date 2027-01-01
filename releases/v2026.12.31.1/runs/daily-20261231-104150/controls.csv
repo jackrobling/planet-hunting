@@ -1,0 +1,3 @@
+control_id,control_type,protocol_version,tic,period_d,depth_ppm,duration_h,outcome,reason
+20261231-104150-injection-188624771,injection,survey-config-17,188624771,2.999619275184784,6712.064315091911,1.6995824501213868,recovered,"Box transit at nominal SNR 15; found P 2.99962 d, SNR 12.28, SDE 20.32."
+20261231-104150-injection-392568500,injection,survey-config-17,392568500,7.263394266781555,9412.683717475758,0.9509414642509394,recovered,"Box transit at nominal SNR 15; found P 7.26338 d, SNR 12.36, SDE 21.05."

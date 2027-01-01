@@ -1,0 +1,40 @@
+{
+  "limitations": "Different cadence and selection from the daily survey. Thresholds only. No novelty, localization or validation claim.",
+  "methods_version": "2.7 settings two-minute discovery 019556d37278",
+  "run_date": "2026-12-30",
+  "run_id": "spoc109-discovery-20261230-pilot",
+  "run_status": "partial",
+  "schema_version": 1,
+  "selection": "Eligible dwarf catalog intersection with official SPOC sectors 106 to 109. Excluded reserved and historical stars.",
+  "software_version": "Python 3.13.12; cupy-cuda12x 14.3.0; numpy 2.5.5; pandas 2.3.3; astropy 8.0.3",
+  "tables": {
+    "controls": {
+      "note": "",
+      "status": "complete"
+    },
+    "holdout": {
+      "note": "Discovery only. No automatic follow-up, independent confirmation or status assessment.",
+      "status": "not_applicable"
+    },
+    "localization": {
+      "note": "Discovery only. No automatic follow-up, independent confirmation or status assessment.",
+      "status": "not_applicable"
+    },
+    "novelty": {
+      "note": "Discovery only. No automatic follow-up, independent confirmation or status assessment.",
+      "status": "not_applicable"
+    },
+    "observations": {
+      "note": "",
+      "status": "complete"
+    },
+    "signals": {
+      "note": "",
+      "status": "complete"
+    },
+    "targets": {
+      "note": "",
+      "status": "complete"
+    }
+  }
+}

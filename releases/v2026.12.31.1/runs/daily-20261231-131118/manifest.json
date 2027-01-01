@@ -1,0 +1,16 @@
+{
+  "files": {
+    "controls.csv": {
+      "bytes": 515,
+      "rows": 2,
+      "sha256": "9fd272b1cfdaf139229e55a2fe9e9587ea805c4514cb17e002e0c754931c8238"
+    },
+    "run.json": {
+      "bytes": 1833,
+      "sha256": "74c459968795bccc1374da0fa7dbff951f38325ee905f2be94f34f1406e75035"
+    }
+  },
+  "review_status": "unreviewed",
+  "run_id": "daily-20261231-131118",
+  "schema_version": 1
+}

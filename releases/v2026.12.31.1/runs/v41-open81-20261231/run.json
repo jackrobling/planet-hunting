@@ -1,0 +1,40 @@
+{
+  "limitations": "Investigative only. Previously selected times and opened data, reduced power at long baselines, no independent confirmation, no calibrated false-alarm probability. Repeated measurements and shifted controls are correlated. Some catalogues incomplete.",
+  "methods_version": "4.1 follow-up v1. Open observations, fixed period and epoch, local sidebands, exposure correction, sector medians, shifted comparisons.",
+  "run_date": "2026-12-31",
+  "run_id": "v41-open81-20261231",
+  "run_status": "partial",
+  "schema_version": 1,
+  "selection": "All 81 unresolved predictions from the two December 31 production campaigns. 13 with prospective coverage and two initial no-match records first. No new search.",
+  "software_version": "Python 3.13.12 on deployed 13ee5cf. Frozen plan 3785d35e5638d1605fd25454330ab37f757009d1ad84151f636e96c0ba02b6b5",
+  "tables": {
+    "controls": {
+      "note": "",
+      "status": "complete"
+    },
+    "holdout": {
+      "note": "Every eligible sector was previously opened. No independent test.",
+      "status": "not_applicable"
+    },
+    "localization": {
+      "note": "Corrected aperture centroid changes only where WCS and columns were available. No new pixel data.",
+      "status": "partial"
+    },
+    "novelty": {
+      "note": "Catalogue coverage is incomplete. ZTF footprint, variables without periods, cached sources and prior index gaps remain.",
+      "status": "partial"
+    },
+    "observations": {
+      "note": "",
+      "status": "complete"
+    },
+    "signals": {
+      "note": "",
+      "status": "complete"
+    },
+    "targets": {
+      "note": "",
+      "status": "complete"
+    }
+  }
+}

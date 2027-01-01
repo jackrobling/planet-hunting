@@ -1,0 +1,21 @@
+{
+  "files": {
+    "controls.csv": {
+      "bytes": 266356,
+      "rows": 1680,
+      "sha256": "bc1792420e526dbed3038e08ad5160a62dae3fb58800cd2c0df76911e4299bcd"
+    },
+    "run.json": {
+      "bytes": 1452,
+      "sha256": "10f12173a9dff747b82adf21fb79adc47cd61ec94cecbed8c462b1c8da714ade"
+    },
+    "targets.csv": {
+      "bytes": 13211,
+      "rows": 140,
+      "sha256": "6d96938c83a8dc5c226322b77b0d1ab943d82ca395fcf47574a361cd5ca48c87"
+    }
+  },
+  "review_status": "unreviewed",
+  "run_id": "v41-open-20261230-matched",
+  "schema_version": 1
+}

@@ -1,0 +1,152 @@
+index,signal_id,tic,source,file,period_d,reported_epoch,relation
+1,v41-20261231-104234-22146673-h1,22146673,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,2.018629041779337,1546.5756898243017,same period
+1,v41-20261231-104234-22146673-h1,22146673,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,29.87317219743504,1566.754722291068,other period
+1,v41-20261231-104234-22146673-h1,22146673,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,16.64370168896262,1551.0056459307266,other period
+1,v41-20261231-104234-22146673-h1,22146673,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/vetted_signals_faint_t1.csv,2.018629041779337,1546.5756898243017,same period
+2,v41-20261231-104234-162689162-h1,162689162,ExoMiner++ 2.0,vetting_catalog_FFI.csv,12.66749910522886,,other period
+3,v41-20261231-104234-219869392-h4,219869392,,,,,no entry in the sources read
+4,v41-20261231-104234-357128202-h1,357128202,,,,,no entry in the sources read
+5,v41-20261231-131158-441716761-h1,441716761,Goyal 2026,,,,"number appears in the text, no period read"
+5,v41-20261231-131158-441716761-h1,441716761,Zenodo 24848635,,,,"number appears in the text, no period read"
+6,v41-20261231-104234-284297948-h1,284297948,,,,,no entry in the sources read
+7,v41-20261231-104234-156508738-h1,156508738,,,,,no entry in the sources read
+8,v41-20261231-104234-334636285-h1,334636285,,,,,no entry in the sources read
+9,v41-20261231-104234-355998822-h1,355998822,Zenodo 23854096,TIC38699429_supplement/search/results/auswertung/tabelle_alle_sterne.tsv,27.6968798214437,,other period
+10,v41-20261231-131158-418961506-h1,418961506,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,7.749209560956162,1742.0787479021687,other period
+11,v41-20261231-104234-73349772-h1,73349772,,,,,no entry in the sources read
+12,v41-20261231-104234-270188035-h1,270188035,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,26.09900773695664,1367.8449264894916,other period
+12,v41-20261231-104234-270188035-h1,270188035,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,19.232936933359223,1359.346590300636,same period
+12,v41-20261231-104234-270188035-h1,270188035,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,27.025811075109093,1368.6534431333084,other period
+12,v41-20261231-104234-270188035-h1,270188035,ExoMiner++ 2.0,vetting_catalog_FFI.csv,14.331974365096428,,other period
+13,v41-20261231-104234-354173428-h1,354173428,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,14.684827999137292,2454.820617713872,same period
+13,v41-20261231-104234-354173428-h1,354173428,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,1.3050445635170709,2448.663172251427,other period
+13,v41-20261231-104234-354173428-h1,354173428,Zenodo 22133172,candidate_catalogue.csv,0.994873,2448.367955352508,other period
+14,v41-20261231-104234-48903293-h1,48903293,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,29.620779668681777,1569.8352832131732,other period
+14,v41-20261231-104234-48903293-h1,48903293,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,28.45794223894048,1569.864735365722,other period
+14,v41-20261231-104234-48903293-h1,48903293,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,14.176503414433949,1547.337148316645,other period
+14,v41-20261231-104234-48903293-h1,48903293,Zenodo 22133172,,,,"number appears in the text, no period read"
+15,v41-20261231-104234-168350557-h1,168350557,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,27.576283479084097,1550.5779662519967,other period
+15,v41-20261231-104234-168350557-h1,168350557,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,1.37884922174544,1544.4989619286223,other period
+15,v41-20261231-104234-168350557-h1,168350557,"Tessa, github Rishi943/tessa",,,,"number appears in the text, no period read"
+15,v41-20261231-104234-168350557-h1,168350557,Zenodo 22133172,,,,"number appears in the text, no period read"
+16,v41-20261231-104234-175318004-h1,175318004,"Tessa, github Rishi943/tessa",tessa-0c5e79ae2145922e3d62223528edfc301feb3488/runs/2026-11-02/batch4_results.csv,13.6426,3002.7,other period
+17,v41-20261231-104234-175318004-h2,175318004,"Tessa, github Rishi943/tessa",tessa-0c5e79ae2145922e3d62223528edfc301feb3488/runs/2026-11-02/batch4_results.csv,13.6426,3002.7,other period
+18,v41-20261231-131158-446706990-h1,446706990,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals.csv,1.8597874572825468,1629.2883156372477,twice the period
+18,v41-20261231-131158-446706990-h1,446706990,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals.csv,0.5330174850333135,1628.6404697839273,other period
+18,v41-20261231-131158-446706990-h1,446706990,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals.csv,16.736654733007487,1638.772001167802,other period
+18,v41-20261231-131158-446706990-h1,446706990,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_long.csv,45.08609086752492,1645.3116012840774,other period
+18,v41-20261231-131158-446706990-h1,446706990,"Tessa, github Rishi943/tessa",tessa-0c5e79ae2145922e3d62223528edfc301feb3488/runs/2026-11-02/holdout_results.csv,14.137,3082.77,other period
+19,v41-20261231-131158-446706990-h3,446706990,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals.csv,1.8597874572825468,1629.2883156372477,other period
+19,v41-20261231-131158-446706990-h3,446706990,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals.csv,0.5330174850333135,1628.6404697839273,other period
+19,v41-20261231-131158-446706990-h3,446706990,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals.csv,16.736654733007487,1638.772001167802,other period
+19,v41-20261231-131158-446706990-h3,446706990,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_long.csv,45.08609086752492,1645.3116012840774,other period
+19,v41-20261231-131158-446706990-h3,446706990,"Tessa, github Rishi943/tessa",tessa-0c5e79ae2145922e3d62223528edfc301feb3488/runs/2026-11-02/holdout_results.csv,14.137,3082.77,other period
+20,v41-20261231-104234-219500850-h1,219500850,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,2.251473140082463,1957.6523516921911,other period
+21,v41-20261231-104234-224608260-h2,224608260,,,,,no entry in the sources read
+22,v41-20261231-104234-229509786-h1,229509786,,,,,no entry in the sources read
+23,v41-20261231-104234-229610872-h1,229610872,,,,,no entry in the sources read
+24,v41-20261231-104234-230137093-h1,230137093,,,,,no entry in the sources read
+25,v41-20261231-104234-233719663-h1,233719663,ExoMiner++ 2.0,vetting_catalog_FFI.csv,17.69559095124472,,other period
+26,v41-20261231-104234-258632430-h1,258632430,,,,,no entry in the sources read
+27,v41-20261231-131158-367835700-h1,367835700,,,,,no entry in the sources read
+28,v41-20261231-104234-123444664-h1,123444664,,,,,no entry in the sources read
+29,v41-20261231-104234-219788832-h1,219788832,,,,,no entry in the sources read
+30,v41-20261231-104234-236765494-h1,236765494,,,,,no entry in the sources read
+31,v41-20261231-104234-288637866-h1,288637866,,,,,no entry in the sources read
+32,v41-20261231-131158-417617546-h1,417617546,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,28.142863938260614,1812.7365035991115,other period
+33,v41-20261231-104234-161732188-h1,161732188,,,,,no entry in the sources read
+34,v41-20261231-104234-73382651-h1,73382651,,,,,no entry in the sources read
+35,v41-20261231-104234-81037300-h1,81037300,,,,,no entry in the sources read
+36,v41-20261231-104234-14360400-h1,14360400,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,0.5430118448892683,1842.557173897904,other period
+36,v41-20261231-104234-14360400-h1,14360400,"Tessa, github Rishi943/tessa",tessa-0c5e79ae2145922e3d62223528edfc301feb3488/runs/2026-11-02/batch4_results.csv,13.7901,2941.34,other period
+37,v41-20261231-104234-18252653-h1,18252653,,,,,no entry in the sources read
+38,v41-20261231-104234-38314381-h1,38314381,,,,,no entry in the sources read
+39,v41-20261231-104234-52382109-h1,52382109,,,,,no entry in the sources read
+40,v41-20261231-104234-60923421-h1,60923421,,,,,no entry in the sources read
+41,v41-20261231-104234-83959023-h1,83959023,,,,,no entry in the sources read
+42,v41-20261231-104234-91376076-h1,91376076,,,,,no entry in the sources read
+43,v41-20261231-104234-94839302-h1,94839302,,,,,no entry in the sources read
+44,v41-20261231-104234-124537708-h1,124537708,,,,,no entry in the sources read
+45,v41-20261231-104234-138020801-h1,138020801,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,4.302464630981599,1790.8156829332454,other period
+46,v41-20261231-104234-140595505-h1,140595505,,,,,no entry in the sources read
+47,v41-20261231-104234-144277542-h2,144277542,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,27.73019392301449,1378.6132173831063,other period
+47,v41-20261231-104234-144277542-h2,144277542,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,26.08448520836281,1368.5068973424836,other period
+47,v41-20261231-104234-144277542-h2,144277542,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,26.09569326879324,1367.8710155079991,other period
+47,v41-20261231-104234-144277542-h2,144277542,Zenodo 23541981,,,,"number appears in the text, no period read"
+47,v41-20261231-104234-144277542-h2,144277542,Zenodo 22133172,,,,"number appears in the text, no period read"
+48,v41-20261231-104234-157010817-h1,157010817,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,28.873100428843628,1491.0867405025192,other period
+48,v41-20261231-104234-157010817-h1,157010817,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,29.726865675911757,1490.6114907606852,other period
+48,v41-20261231-104234-157010817-h1,157010817,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,14.024062899040237,1482.035097935888,other period
+49,v41-20261231-104234-160191748-h1,160191748,"Tessa, github Rishi943/tessa",,,,"number appears in the text, no period read"
+50,v41-20261231-104234-167812477-h1,167812477,,,,,no entry in the sources read
+51,v41-20261231-104234-200658361-h1,200658361,,,,,no entry in the sources read
+52,v41-20261231-104234-206365780-h1,206365780,,,,,no entry in the sources read
+53,v41-20261231-104234-231620823-h1,231620823,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,12.224744950896268,2047.876095869742,other period
+54,v41-20261231-104234-231833636-h1,231833636,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,4.798631365284465,1328.972122210463,other period
+55,v41-20261231-104234-231833636-h2,231833636,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,4.798631365284465,1328.972122210463,other period
+56,v41-20261231-104234-232047407-h1,232047407,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,24.268060244315123,1483.6791147182796,other period
+56,v41-20261231-104234-232047407-h1,232047407,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,24.03526704053799,1479.447608439346,other period
+56,v41-20261231-104234-232047407-h1,232047407,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,13.554467312239822,1469.1751555295705,other period
+56,v41-20261231-104234-232047407-h1,232047407,"Tessa, github Rishi943/tessa",tessa-0c5e79ae2145922e3d62223528edfc301feb3488/runs/2026-11-02/holdout_results.csv,11.485,2975.79,other period
+56,v41-20261231-104234-232047407-h1,232047407,Zenodo 22133172,,,,"number appears in the text, no period read"
+57,v41-20261231-104234-234513767-h5,234513767,"Tessa, github Rishi943/tessa",,,,"number appears in the text, no period read"
+58,v41-20261231-104234-258769106-h1,258769106,,,,,no entry in the sources read
+59,v41-20261231-104234-259389948-h1,259389948,,,,,no entry in the sources read
+60,v41-20261231-104234-261524691-h1,261524691,,,,,no entry in the sources read
+61,v41-20261231-104234-263074069-h1,263074069,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,21.62855983226054,1337.0212074098486,other period
+61,v41-20261231-104234-263074069-h1,263074069,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,1.9050567123730533,1326.5224246710854,other period
+61,v41-20261231-104234-263074069-h1,263074069,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,19.96252637727421,1328.474483734315,other period
+61,v41-20261231-104234-263074069-h1,263074069,"Tessa, github Rishi943/tessa",,,,"number appears in the text, no period read"
+62,v41-20261231-104234-269794137-h1,269794137,,,,,no entry in the sources read
+63,v41-20261231-104234-271797137-h1,271797137,,,,,no entry in the sources read
+64,v41-20261231-104234-278410520-h1,278410520,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,2.981879088510243,1601.5396381325145,same period
+64,v41-20261231-104234-278410520-h1,278410520,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,10.810256277036313,1603.249111373707,other period
+64,v41-20261231-104234-278410520-h1,278410520,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,10.283495027504117,1602.0542989872115,other period
+64,v41-20261231-104234-278410520-h1,278410520,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/vetted_signals_faint_t2.csv,2.981879088510243,1601.5396381325145,same period
+64,v41-20261231-104234-278410520-h1,278410520,"Tessa, github Rishi943/tessa",,,,"number appears in the text, no period read"
+64,v41-20261231-104234-278410520-h1,278410520,Goyal 2026,,,,"number appears in the text, no period read"
+64,v41-20261231-104234-278410520-h1,278410520,Zenodo 23541981,,,,"number appears in the text, no period read"
+64,v41-20261231-104234-278410520-h1,278410520,Zenodo 24848635,,,,"number appears in the text, no period read"
+65,v41-20261231-104234-281593675-h1,281593675,,,,,no entry in the sources read
+66,v41-20261231-104234-284073128-h2,284073128,,,,,no entry in the sources read
+67,v41-20261231-104234-302189973-h2,302189973,,,,,no entry in the sources read
+68,v41-20261231-104234-350095895-h1,350095895,,,,,no entry in the sources read
+69,v41-20261231-104234-353928990-h1,353928990,"Tessa, github Rishi943/tessa",tessa-0c5e79ae2145922e3d62223528edfc301feb3488/runs/2026-11-02/batch4_results.csv,14.1733,2881.77,other period
+70,v41-20261231-104234-358460083-h1,358460083,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,28.79916168311119,1353.5876982714758,other period
+70,v41-20261231-104234-358460083-h1,358460083,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,25.49990035859721,1333.3736107385082,other period
+70,v41-20261231-104234-358460083-h1,358460083,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,24.56831222876343,1346.2123463128505,other period
+71,v41-20261231-131158-370100158-h1,370100158,,,,,no entry in the sources read
+72,v41-20261231-131158-381978953-h1,381978953,,,,,no entry in the sources read
+73,v41-20261231-131158-382603570-h3,382603570,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,26.015582605381727,1346.3583792063118,other period
+73,v41-20261231-131158-382603570-h3,382603570,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,28.222715332431285,1338.9277895031744,other period
+73,v41-20261231-131158-382603570-h3,382603570,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,28.23958817741384,1338.760061022451,other period
+73,v41-20261231-131158-382603570-h3,382603570,"Tessa, github Rishi943/tessa",,,,"number appears in the text, no period read"
+73,v41-20261231-131158-382603570-h3,382603570,Zenodo 24201238,,,,"number appears in the text, no period read"
+74,v41-20261231-131158-382603570-h6,382603570,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,26.015582605381727,1346.3583792063118,other period
+74,v41-20261231-131158-382603570-h6,382603570,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,28.222715332431285,1338.9277895031744,other period
+74,v41-20261231-131158-382603570-h6,382603570,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,28.23958817741384,1338.760061022451,other period
+74,v41-20261231-131158-382603570-h6,382603570,"Tessa, github Rishi943/tessa",,,,"number appears in the text, no period read"
+74,v41-20261231-131158-382603570-h6,382603570,Zenodo 24201238,,,,"number appears in the text, no period read"
+75,v41-20261231-131158-394779743-h4,394779743,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,0.5870633607567619,1325.62965688744,other period
+75,v41-20261231-131158-394779743-h4,394779743,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,0.5877665562849028,1325.836323554107,other period
+76,v41-20261231-131158-396696589-h1,396696589,,,,,no entry in the sources read
+77,v41-20261231-131158-397556716-h1,397556716,,,,,no entry in the sources read
+78,v41-20261231-131158-401697762-h6,401697762,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,27.91820091904415,1672.192501402718,other period
+78,v41-20261231-131158-401697762-h6,401697762,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,16.01314954573497,1664.6974627886557,other period
+78,v41-20261231-131158-401697762-h6,401697762,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t2.csv,0.5578910015654895,1657.1346469720686,other period
+78,v41-20261231-131158-401697762-h6,401697762,"Tessa, github Rishi943/tessa",,,,"number appears in the text, no period read"
+79,v41-20261231-131158-419877723-h1,419877723,,,,,no entry in the sources read
+80,v41-20261231-131158-425905654-h1,425905654,,,,,no entry in the sources read
+81,v41-20261231-131158-435924571-h1,435924571,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/candidates/ephemerides.csv,11.4228393,,same period
+81,v41-20261231-131158-435924571-h1,435924571,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/candidates/predictions.csv,11.422839,135.0,same period
+81,v41-20261231-131158-435924571-h1,435924571,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,11.422891279121185,2183.962945286428,same period
+81,v41-20261231-131158-435924571-h1,435924571,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/all_signals_faint_t1.csv,12.681432540478015,2181.735729343111,other period
+81,v41-20261231-131158-435924571-h1,435924571,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/followup_faint_t1.csv,11.422891279121185,,same period
+81,v41-20261231-131158-435924571-h1,435924571,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/products/triceratops.csv,11.4228393,2789.378760000225,same period
+81,v41-20261231-131158-435924571-h1,435924571,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/products/triceratops_plan.csv,11.4228393,2789.378760000225,same period
+81,v41-20261231-131158-435924571-h1,435924571,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/results_public/vetted_signals_faint_t1.csv,11.422891279121185,2183.962945286428,same period
+81,v41-20261231-131158-435924571-h1,435924571,"Eumemic, github eumemic/exoplanets",exoplanets-e2eee928fd621f75c1621f6b4206d34bb222ae59/validation/centroid_sectors_list.csv,11.422839264612444,2183.968277319753,same period
+81,v41-20261231-131158-435924571-h1,435924571,"Claybrook, github AClaybrook/tess-planet-candidates",tess-planet-candidates-422b8efa8f17e75f70f7a018e5893cd29c13c119/data/planet_candidates.csv,11.422907,,same period
+81,v41-20261231-131158-435924571-h1,435924571,"Tessa, github Rishi943/tessa",tessa-0c5e79ae2145922e3d62223528edfc301feb3488/demo/data/catalogs/reported.csv,11.422839,,same period
+81,v41-20261231-131158-435924571-h1,435924571,Claybrook 2026-12-01,candidates.csv,11.422913,,same period
+81,v41-20261231-131158-435924571-h1,435924571,Zenodo 25014343,,,,"number appears in the text, no period read"

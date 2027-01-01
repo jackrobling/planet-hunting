@@ -1,0 +1,41 @@
+{
+  "files": {
+    "controls.csv": {
+      "bytes": 4530961,
+      "rows": 20040,
+      "sha256": "2cce6d37cd9c8a18a0b2acfae1c02d73424f8336693b65a2c0dbf6391fa1c69e"
+    },
+    "holdout.csv": {
+      "bytes": 14823,
+      "rows": 71,
+      "sha256": "266f94cbb5c643169e8b21787de7832e59441c43265936f2c0d7432b2835b9d3"
+    },
+    "novelty.csv": {
+      "bytes": 36564,
+      "rows": 178,
+      "sha256": "db4f16b2fcdf15dcfc698b9a6ae89a568c6f40607b751002d31763d7311b2ed1"
+    },
+    "observations.csv": {
+      "bytes": 11542900,
+      "rows": 42078,
+      "sha256": "ec9953f96e452c6dd0534f862820f896bfa90c0e5decf7a31b23344549293efd"
+    },
+    "run.json": {
+      "bytes": 2214,
+      "sha256": "5d8814f6bf9a838a3e50cd7bd569f8015389ea9aef8608ebc1ee11002692691a"
+    },
+    "signals.csv": {
+      "bytes": 1587805,
+      "rows": 4168,
+      "sha256": "c54bc85cb3055d36f9727e0131d417efde6e7c678778ae76b575320f4a01f009"
+    },
+    "targets.csv": {
+      "bytes": 773249,
+      "rows": 10000,
+      "sha256": "22e584715be72c25d0ef2fe4ece1201538d10f7fc1885cfa9c306a730e63365f"
+    }
+  },
+  "review_status": "unreviewed",
+  "run_id": "campaign-v41-20261231-104234",
+  "schema_version": 1
+}

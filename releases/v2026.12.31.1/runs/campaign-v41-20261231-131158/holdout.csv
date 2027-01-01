@@ -1,0 +1,20 @@
+signal_id,protocol_version,discovery_period_d,holdout_sectors,window_snr,empirical_p_upper,control_count,joint_period_d,joint_snr,disposition,reason
+v41-20261231-131158-367835700-h1,4,4.793536944818147,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-370100158-h1,4,5.722126967235753,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-372784556-h1,4,0.4982006358988508,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-381978953-h1,4,3.73230070280146,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-382603570-h3,4,21.88244441107164,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-382603570-h6,4,6.546027685799227,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-394779743-h4,4,7.060389431272848,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-396696589-h1,4,14.561189409660608,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-397556716-h1,4,5.393184725881657,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-401697762-h6,4,6.827440513932284,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-417617546-h1,4,6.824447603276923,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-418961506-h1,4,6.087976118649857,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-419877723-h1,4,8.295655113586353,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-425905654-h1,4,3.467581932213881,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-435924571-h1,4,11.422951702808522,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-441716761-h1,4,14.422719383318636,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-446706990-h1,4,0.930579545390932,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-446706990-h3,4,0.4664603835567782,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star
+v41-20261231-131158-456905345-h1,4,3.5916952552150456,,,,,,,inadequate_coverage,Registered before download (registry sha256 21614045a855ae1c). no held-out data: no unopened sector is kept for this star

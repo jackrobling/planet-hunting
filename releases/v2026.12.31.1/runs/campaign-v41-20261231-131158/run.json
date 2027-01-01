@@ -1,0 +1,40 @@
+{
+  "limitations": "Vetting thresholds and the SDE 12 weak boundary come from the December v1 calibration; the two-stream false-alarm rate is measured by this campaign's inverted controls, not yet applied as a threshold. Injections test the search stage only. Errors: none.",
+  "methods_version": "pipeline-v4.1; pipeline_v2.py 13ee5cfcbc6e, config v17; settings sha256 07b95f846a3a2b31",
+  "run_date": "2026-12-31",
+  "run_id": "campaign-v41-20261231-131158",
+  "run_status": "complete",
+  "schema_version": 1,
+  "selection": "Campaign selection: daily queue: 2682 stars; stars whose v2 search for their current product set was not already done. Counts: {\"stars_queued\": 2682, \"searched\": 2682, \"search_failed\": 0, \"hypotheses\": 1112, \"injections\": 20, \"lookups_unanswered\": 6, \"vetted\": 1112, \"class_below threshold\": 666, \"class_variability\": 401, \"class_candidate\": 19, \"class_flagged\": 19, \"class_known FFI TCE\": 7, \"holdout_registered\": 19, \"holdout_not_blind\": 0, \"holdout_download_failed\": 0, \"holdout_evaluated\": 19, \"holdout_recovered\": 0, \"localized\": 0, \"runtime_min\": 53.473588689168295}",
+  "software_version": "Python 3.13.12; cupy-cuda12x 14.3.0; numpy 2.5.5; pandas 2.3.3; astropy 8.0.3",
+  "tables": {
+    "controls": {
+      "note": "",
+      "status": "complete"
+    },
+    "holdout": {
+      "note": "",
+      "status": "complete"
+    },
+    "localization": {
+      "note": "No held-out recovery to localize.",
+      "status": "not_applicable"
+    },
+    "novelty": {
+      "note": "ZTF and VSX field-period checks for vetted hypotheses; TESS-SPOC FFI TCE and Gaia results are in the signal reasons; prior reports from the curated prior_reports.csv (built from records read on 2026-12-20/21). Full catalogue and community checks were run by hand for held-out recoveries only.",
+      "status": "partial"
+    },
+    "observations": {
+      "note": "",
+      "status": "complete"
+    },
+    "signals": {
+      "note": "",
+      "status": "complete"
+    },
+    "targets": {
+      "note": "",
+      "status": "complete"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+control_id,control_type,protocol_version,tic,period_d,depth_ppm,duration_h,outcome,reason
+118608254-inv,inverted,2.7-discovery,118608254,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+118608254-inj,injection,2.7-discovery,118608254,2.173,5000.0,1.25,recovered,Strong software control only. Timing checked over discovery span.
+943322-inv,inverted,2.7-discovery,943322,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+943322-inj,injection,2.7-discovery,943322,2.173,5000.0,1.25,recovered,Strong software control only. Timing checked over discovery span.
+410203048-inv,inverted,2.7-discovery,410203048,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+410203048-inj,injection,2.7-discovery,410203048,2.173,5000.0,1.25,not_recovered,Strong software control only. Timing checked over discovery span.
+248954240-inv,inverted,2.7-discovery,248954240,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+248954240-inj,injection,2.7-discovery,248954240,2.173,5000.0,1.25,recovered,Strong software control only. Timing checked over discovery span.
+12418250-inv,inverted,2.7-discovery,12418250,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+12418250-inj,injection,2.7-discovery,12418250,2.173,5000.0,1.25,recovered,Strong software control only. Timing checked over discovery span.
+304098027-inv,inverted,2.7-discovery,304098027,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+304098027-inj,injection,2.7-discovery,304098027,2.173,5000.0,1.25,recovered,Strong software control only. Timing checked over discovery span.
+66409645-inv,inverted,2.7-discovery,66409645,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+66409645-inj,injection,2.7-discovery,66409645,2.173,5000.0,1.25,not_recovered,Strong software control only. Timing checked over discovery span.
+289592406-inv,inverted,2.7-discovery,289592406,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+289592406-inj,injection,2.7-discovery,289592406,2.173,5000.0,1.25,recovered,Strong software control only. Timing checked over discovery span.
+43374490-inv,inverted,2.7-discovery,43374490,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+43374490-inj,injection,2.7-discovery,43374490,2.173,5000.0,1.25,recovered,Strong software control only. Timing checked over discovery span.
+246889178-inv,inverted,2.7-discovery,246889178,,,,crossing,Both inverted discovery streams. No confirmation attempted.
+246889178-inj,injection,2.7-discovery,246889178,2.173,5000.0,1.25,not_recovered,Strong software control only. Timing checked over discovery span.
+144458200-inv,inverted,2.7-discovery,144458200,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+144458200-inj,injection,2.7-discovery,144458200,2.173,5000.0,1.25,recovered,Strong software control only. Timing checked over discovery span.
+158596048-inv,inverted,2.7-discovery,158596048,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+158596048-inj,injection,2.7-discovery,158596048,2.173,5000.0,1.25,recovered,Strong software control only. Timing checked over discovery span.
+80315364-inv,inverted,2.7-discovery,80315364,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+80315364-inj,injection,2.7-discovery,80315364,2.173,5000.0,1.25,recovered,Strong software control only. Timing checked over discovery span.
+70450158-inv,inverted,2.7-discovery,70450158,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+70450158-inj,injection,2.7-discovery,70450158,2.173,5000.0,1.25,recovered,Strong software control only. Timing checked over discovery span.
+278802433-inv,inverted,2.7-discovery,278802433,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+278802433-inj,injection,2.7-discovery,278802433,2.173,5000.0,1.25,recovered,Strong software control only. Timing checked over discovery span.
+139300916-inv,inverted,2.7-discovery,139300916,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+139300916-inj,injection,2.7-discovery,139300916,2.173,5000.0,1.25,recovered,Strong software control only. Timing checked over discovery span.
+180444967-inv,inverted,2.7-discovery,180444967,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+180444967-inj,injection,2.7-discovery,180444967,2.173,5000.0,1.25,recovered,Strong software control only. Timing checked over discovery span.
+70441711-inv,inverted,2.7-discovery,70441711,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+70441711-inj,injection,2.7-discovery,70441711,2.173,5000.0,1.25,not_recovered,Strong software control only. Timing checked over discovery span.
+100105078-inv,inverted,2.7-discovery,100105078,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+100105078-inj,injection,2.7-discovery,100105078,2.173,5000.0,1.25,not_recovered,Strong software control only. Timing checked over discovery span.
+219987206-inv,inverted,2.7-discovery,219987206,,,,no_crossing,Both inverted discovery streams. No confirmation attempted.
+219987206-inj,injection,2.7-discovery,219987206,2.173,5000.0,1.25,not_recovered,Strong software control only. Timing checked over discovery span.

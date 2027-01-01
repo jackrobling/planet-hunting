@@ -1,0 +1,9 @@
+signal_id,method,sectors,east_arcsec,north_arcsec,sigma_east_arcsec,sigma_north_arcsec,covariance_en_arcsec2,stamp_depth_ppm,stamp_depth_se_ppm,offset_sigma,candidate_host_tic,candidate_host_gaia_dr3,disposition,reason
+v41-20261231-104234-73349772-h1,PS1 reference g,,,,,,,,,,,,unresolved,Two distinct catalogue positions in the stack. Static reference only. No attribution of a dip.
+v41-20261231-104234-73349772-h1,PS1 reference r,,,,,,,,,,,,unresolved,Two distinct catalogue positions in the stack. Static reference only. No attribution of a dip.
+v41-20261231-104234-73349772-h1,PS1 reference i,,,,,,,,,,,,unresolved,Two distinct catalogue positions in the stack. Static reference only. No attribution of a dip.
+v41-20261231-104234-73349772-h1,PS1 reference z,,,,,,,,,,,,unresolved,Two distinct catalogue positions in the stack. Static reference only. No attribution of a dip.
+v41-20261231-104234-73349772-h1,PS1 reference y,,,,,,,,,,,,unresolved,Two distinct catalogue positions in the stack. Static reference only. No attribution of a dip.
+v41-20261231-104234-73349772-h1,joint Moffat all,,,,,,,,,,,,unresolved,Matched contrast -18.7405 plus or minus 7.9503 millimag in 58 image groups. Positive points toward the target. Detector fit only.
+v41-20261231-104234-73349772-h1,joint Moffat sharp,,,,,,,,,,,,unresolved,Matched contrast -4.5998 plus or minus 19.4294 millimag in 23 image groups. Positive points toward the target. Detector fit only.
+v41-20261231-104234-73349772-h1,joint Moffat nominal,,,,,,,,,,,,unresolved,Matched contrast -21.8063 plus or minus 7.0929 millimag in 25 image groups. Positive points toward the target. Detector fit only.

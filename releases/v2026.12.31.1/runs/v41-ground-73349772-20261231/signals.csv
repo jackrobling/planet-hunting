@@ -1,0 +1,2 @@
+signal_id,tic,period_d,epoch_btjd,duration_h,depth_ppm,snr,sde,sampled_events,disposition,reason
+v41-20261231-104234-73349772-h1,73349772,4.98697646742586,2940.129423353341,1.0729845240712166,2694.5245357107974,,,12,unresolved,"Prior TESS clock and depth. Event count from nominal DR24 simultaneous cycles. Four unmatched records. Opposing contrast signs, neither host supported by both methods."

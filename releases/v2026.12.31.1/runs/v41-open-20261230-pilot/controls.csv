@@ -1,0 +1,241 @@
+control_id,control_type,protocol_version,tic,period_d,depth_ppm,duration_h,outcome,reason
+115185118-inj0-v27,injection,v41-open-v27,115185118,0.26946813924301527,473.53447493352473,0.3079413995348146,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+115185118-inj0-v27-one,dummy_ephemeris,v41-open-v27,115185118,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+115185118-inj0-v41,injection,v41-open-v41,115185118,0.26946813924301527,473.53447493352473,0.3079413995348146,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+115185118-inj0-v41-one,dummy_ephemeris,v41-open-v41,115185118,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+115185118-inj1-v27,injection,v41-open-v27,115185118,10.460268640064376,966.3968876194383,1.8295802791693858,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+115185118-inj1-v27-one,dummy_ephemeris,v41-open-v27,115185118,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+115185118-inj1-v41,injection,v41-open-v41,115185118,10.460268640064376,966.3968876194383,1.8295802791693858,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+115185118-inj1-v41-one,dummy_ephemeris,v41-open-v41,115185118,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+115185118-null-v27,inverted,v41-open-v27,115185118,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+115185118-null-v41,inverted,v41-open-v41,115185118,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+115185118-swap-v27,shuffled,v41-open-v27,115185118,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+115185118-swap-v41,shuffled,v41-open-v41,115185118,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+137881518-inj0-v27,injection,v41-open-v27,137881518,1.0758551826054175,404.5479457076886,0.7300889188828741,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+137881518-inj0-v27-one,dummy_ephemeris,v41-open-v27,137881518,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+137881518-inj0-v41,injection,v41-open-v41,137881518,1.0758551826054175,404.5479457076886,0.7300889188828741,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+137881518-inj0-v41-one,dummy_ephemeris,v41-open-v41,137881518,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+137881518-inj1-v27,injection,v41-open-v27,137881518,2.054154726638374,3640.931511369198,1.4529393201781262,recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+137881518-inj1-v27-one,dummy_ephemeris,v41-open-v27,137881518,,,,no_crossing,"Injection in discovery only. 1 tested predictions, 0 crossings."
+137881518-inj1-v41,injection,v41-open-v41,137881518,2.054154726638374,3640.931511369198,1.4529393201781262,recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+137881518-inj1-v41-one,dummy_ephemeris,v41-open-v41,137881518,,,,no_crossing,"Injection in discovery only. 1 tested predictions, 0 crossings."
+137881518-null-v27,inverted,v41-open-v27,137881518,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+137881518-null-v41,inverted,v41-open-v41,137881518,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+137881518-swap-v27,shuffled,v41-open-v27,137881518,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+137881518-swap-v41,shuffled,v41-open-v41,137881518,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+138278422-inj0-v27,injection,v41-open-v27,138278422,2.6546335505270955,3412.373838948819,1.2570033028071248,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+138278422-inj0-v27-one,dummy_ephemeris,v41-open-v27,138278422,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+138278422-inj0-v41,injection,v41-open-v41,138278422,2.6546335505270955,3412.373838948819,1.2570033028071248,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+138278422-inj0-v41-one,dummy_ephemeris,v41-open-v41,138278422,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+138278422-inj1-v27,injection,v41-open-v27,138278422,18.071569473711993,1672.063181084921,2.2392564144705243,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+138278422-inj1-v27-one,dummy_ephemeris,v41-open-v27,138278422,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+138278422-inj1-v41,injection,v41-open-v41,138278422,18.071569473711993,1672.063181084921,2.2392564144705243,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+138278422-inj1-v41-one,dummy_ephemeris,v41-open-v41,138278422,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+138278422-null-v27,inverted,v41-open-v27,138278422,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+138278422-null-v41,inverted,v41-open-v41,138278422,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+138278422-swap-v27,shuffled,v41-open-v27,138278422,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+138278422-swap-v41,shuffled,v41-open-v41,138278422,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+142747046-inj0-v27,injection,v41-open-v27,142747046,0.6447232401394417,2749.9925253901806,0.5490349957016962,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+142747046-inj0-v27-one,dummy_ephemeris,v41-open-v27,142747046,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+142747046-inj0-v41,injection,v41-open-v41,142747046,0.6447232401394417,2749.9925253901806,0.5490349957016962,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+142747046-inj0-v41-one,dummy_ephemeris,v41-open-v41,142747046,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+142747046-inj1-v27,injection,v41-open-v27,142747046,0.377464206154669,10999.970101560722,0.480567567973464,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+142747046-inj1-v27-one,dummy_ephemeris,v41-open-v27,142747046,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+142747046-inj1-v41,injection,v41-open-v41,142747046,0.377464206154669,10999.970101560722,0.480567567973464,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+142747046-inj1-v41-one,dummy_ephemeris,v41-open-v41,142747046,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+142747046-null-v27,inverted,v41-open-v27,142747046,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+142747046-null-v41,inverted,v41-open-v41,142747046,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+142747046-swap-v27,shuffled,v41-open-v27,142747046,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+142747046-swap-v41,shuffled,v41-open-v41,142747046,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+154571549-inj0-v27,injection,v41-open-v27,154571549,15.710905921620613,2854.0781878895996,2.1925684975635087,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+154571549-inj0-v27-one,dummy_ephemeris,v41-open-v27,154571549,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+154571549-inj0-v41,injection,v41-open-v41,154571549,15.710905921620613,2854.0781878895996,2.1925684975635087,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+154571549-inj0-v41-one,dummy_ephemeris,v41-open-v41,154571549,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+154571549-inj1-v27,injection,v41-open-v27,154571549,12.532188720091016,2854.0781878895996,1.9357425645964461,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+154571549-inj1-v27-one,dummy_ephemeris,v41-open-v27,154571549,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+154571549-inj1-v41,injection,v41-open-v41,154571549,12.532188720091016,2854.0781878895996,1.9357425645964461,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+154571549-inj1-v41-one,dummy_ephemeris,v41-open-v41,154571549,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+154571549-null-v27,inverted,v41-open-v27,154571549,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+154571549-null-v41,inverted,v41-open-v41,154571549,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+154571549-swap-v27,shuffled,v41-open-v27,154571549,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+154571549-swap-v41,shuffled,v41-open-v41,154571549,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+18478609-inj0-v27,injection,v41-open-v27,18478609,0.6509901198740251,948.901924355466,0.5307825102823904,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+18478609-inj0-v27-one,dummy_ephemeris,v41-open-v27,18478609,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+18478609-inj0-v41,injection,v41-open-v41,18478609,0.6509901198740251,948.901924355466,0.5307825102823904,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+18478609-inj0-v41-one,dummy_ephemeris,v41-open-v41,18478609,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+18478609-inj1-v27,injection,v41-open-v27,18478609,1.773045204410987,484.1336348752378,1.1292606729330275,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+18478609-inj1-v27-one,dummy_ephemeris,v41-open-v27,18478609,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+18478609-inj1-v41,injection,v41-open-v41,18478609,1.773045204410987,484.1336348752378,1.1292606729330275,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+18478609-inj1-v41-one,dummy_ephemeris,v41-open-v41,18478609,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+18478609-null-v27,inverted,v41-open-v27,18478609,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+18478609-null-v41,inverted,v41-open-v41,18478609,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+18478609-swap-v27,shuffled,v41-open-v27,18478609,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+18478609-swap-v41,shuffled,v41-open-v41,18478609,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+198051565-inj0-v27,injection,v41-open-v27,198051565,3.858341045090868,7822.660827175521,1.3084280320503394,recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+198051565-inj0-v27-one,dummy_ephemeris,v41-open-v27,198051565,,,,no_crossing,"Injection in discovery only. 1 tested predictions, 0 crossings."
+198051565-inj0-v41,injection,v41-open-v41,198051565,3.858341045090868,7822.660827175521,1.3084280320503394,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+198051565-inj0-v41-one,dummy_ephemeris,v41-open-v41,198051565,,,,no_crossing,"Injection in discovery only. 1 tested predictions, 0 crossings."
+198051565-inj1-v27,injection,v41-open-v27,198051565,12.119775725729719,425.9004228128893,1.831629988774214,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+198051565-inj1-v27-one,dummy_ephemeris,v41-open-v27,198051565,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+198051565-inj1-v41,injection,v41-open-v41,198051565,12.119775725729719,425.9004228128893,1.831629988774214,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+198051565-inj1-v41-one,dummy_ephemeris,v41-open-v41,198051565,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+198051565-null-v27,inverted,v41-open-v27,198051565,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+198051565-null-v41,inverted,v41-open-v41,198051565,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+198051565-swap-v27,shuffled,v41-open-v27,198051565,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+198051565-swap-v41,shuffled,v41-open-v41,198051565,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+219483473-inj0-v27,injection,v41-open-v27,219483473,2.368449943473778,2063.4561953310545,1.1240754316776604,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+219483473-inj0-v27-one,dummy_ephemeris,v41-open-v27,219483473,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+219483473-inj0-v41,injection,v41-open-v41,219483473,2.368449943473778,2063.4561953310545,1.1240754316776604,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+219483473-inj0-v41-one,dummy_ephemeris,v41-open-v41,219483473,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+219483473-inj1-v27,injection,v41-open-v27,219483473,14.168631454098152,1052.7837731280893,1.9994542906214194,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+219483473-inj1-v27-one,dummy_ephemeris,v41-open-v27,219483473,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+219483473-inj1-v41,injection,v41-open-v41,219483473,14.168631454098152,1052.7837731280893,1.9994542906214194,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+219483473-inj1-v41-one,dummy_ephemeris,v41-open-v41,219483473,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+219483473-null-v27,inverted,v41-open-v27,219483473,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+219483473-null-v41,inverted,v41-open-v41,219483473,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+219483473-swap-v27,shuffled,v41-open-v27,219483473,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+219483473-swap-v41,shuffled,v41-open-v41,219483473,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+230291901-inj0-v27,injection,v41-open-v27,230291901,8.259525099924957,350.78567893509734,1.5331461577440484,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+230291901-inj0-v27-one,dummy_ephemeris,v41-open-v27,230291901,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+230291901-inj0-v41,injection,v41-open-v41,230291901,8.259525099924957,350.78567893509734,1.5331461577440484,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+230291901-inj0-v41-one,dummy_ephemeris,v41-open-v41,230291901,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+230291901-inj1-v27,injection,v41-open-v27,230291901,0.5620345704950537,1403.1427157403893,0.5252553233904609,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+230291901-inj1-v27-one,dummy_ephemeris,v41-open-v27,230291901,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+230291901-inj1-v41,injection,v41-open-v41,230291901,0.5620345704950537,1403.1427157403893,0.5252553233904609,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+230291901-inj1-v41-one,dummy_ephemeris,v41-open-v41,230291901,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+230291901-null-v27,inverted,v41-open-v27,230291901,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+230291901-null-v41,inverted,v41-open-v41,230291901,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+230291901-swap-v27,shuffled,v41-open-v27,230291901,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+230291901-swap-v41,shuffled,v41-open-v41,230291901,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+257324661-inj0-v27,injection,v41-open-v27,257324661,13.845016496266314,2914.91158306647,1.4994969195552064,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+257324661-inj0-v27-one,dummy_ephemeris,v41-open-v27,257324661,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+257324661-inj0-v41,injection,v41-open-v41,257324661,13.845016496266314,2914.91158306647,1.4994969195552064,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+257324661-inj0-v41-one,dummy_ephemeris,v41-open-v41,257324661,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+257324661-inj1-v27,injection,v41-open-v27,257324661,13.244115994672358,2914.91158306647,1.4670456218145784,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+257324661-inj1-v27-one,dummy_ephemeris,v41-open-v27,257324661,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+257324661-inj1-v41,injection,v41-open-v41,257324661,13.244115994672358,2914.91158306647,1.4670456218145784,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+257324661-inj1-v41-one,dummy_ephemeris,v41-open-v41,257324661,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+257324661-null-v27,inverted,v41-open-v27,257324661,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+257324661-null-v41,inverted,v41-open-v41,257324661,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+257324661-swap-v27,shuffled,v41-open-v27,257324661,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+257324661-swap-v41,shuffled,v41-open-v41,257324661,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+274273209-inj0-v27,injection,v41-open-v27,274273209,0.6262058727360651,759.7424428556466,0.8431556096451621,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+274273209-inj0-v27-one,dummy_ephemeris,v41-open-v27,274273209,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+274273209-inj0-v41,injection,v41-open-v41,274273209,0.6262058727360651,759.7424428556466,0.8431556096451621,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+274273209-inj0-v41-one,dummy_ephemeris,v41-open-v41,274273209,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+274273209-inj1-v27,injection,v41-open-v27,274273209,5.649730294164187,189.93561071391164,1.8804367612676538,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+274273209-inj1-v27-one,dummy_ephemeris,v41-open-v27,274273209,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+274273209-inj1-v41,injection,v41-open-v41,274273209,5.649730294164187,189.93561071391164,1.8804367612676538,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+274273209-inj1-v41-one,dummy_ephemeris,v41-open-v41,274273209,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+274273209-null-v27,inverted,v41-open-v27,274273209,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+274273209-null-v41,inverted,v41-open-v41,274273209,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+274273209-swap-v27,shuffled,v41-open-v27,274273209,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+274273209-swap-v41,shuffled,v41-open-v41,274273209,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+286926027-inj0-v27,injection,v41-open-v27,286926027,0.9784020564164059,2111.5893143229914,0.38758449490623315,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+286926027-inj0-v27-one,dummy_ephemeris,v41-open-v27,286926027,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+286926027-inj0-v41,injection,v41-open-v41,286926027,0.9784020564164059,2111.5893143229914,0.38758449490623315,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+286926027-inj0-v41-one,dummy_ephemeris,v41-open-v41,286926027,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+286926027-inj1-v27,injection,v41-open-v27,286926027,2.5859871368315095,8446.357257291966,0.7829921049478477,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+286926027-inj1-v27-one,dummy_ephemeris,v41-open-v27,286926027,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+286926027-inj1-v41,injection,v41-open-v41,286926027,2.5859871368315095,8446.357257291966,0.7829921049478477,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+286926027-inj1-v41-one,dummy_ephemeris,v41-open-v41,286926027,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+286926027-null-v27,inverted,v41-open-v27,286926027,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+286926027-null-v41,inverted,v41-open-v41,286926027,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+286926027-swap-v27,shuffled,v41-open-v27,286926027,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+286926027-swap-v41,shuffled,v41-open-v41,286926027,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+313496909-inj0-v27,injection,v41-open-v27,313496909,2.035071755159716,2426.4597052001996,0.6919291727450778,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+313496909-inj0-v27-one,dummy_ephemeris,v41-open-v27,313496909,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+313496909-inj0-v41,injection,v41-open-v41,313496909,2.035071755159716,2426.4597052001996,0.6919291727450778,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+313496909-inj0-v41-one,dummy_ephemeris,v41-open-v41,313496909,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+313496909-inj1-v27,injection,v41-open-v27,313496909,1.8494119974094458,2426.4597052001996,0.7278958851275787,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+313496909-inj1-v27-one,dummy_ephemeris,v41-open-v27,313496909,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+313496909-inj1-v41,injection,v41-open-v41,313496909,1.8494119974094458,2426.4597052001996,0.7278958851275787,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+313496909-inj1-v41-one,dummy_ephemeris,v41-open-v41,313496909,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+313496909-null-v27,inverted,v41-open-v27,313496909,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+313496909-null-v41,inverted,v41-open-v41,313496909,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+313496909-swap-v27,shuffled,v41-open-v27,313496909,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+313496909-swap-v41,shuffled,v41-open-v41,313496909,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+318813331-inj0-v27,injection,v41-open-v27,318813331,4.821357306155114,4678.269688021503,1.2518694281966554,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+318813331-inj0-v27-one,dummy_ephemeris,v41-open-v27,318813331,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+318813331-inj0-v41,injection,v41-open-v41,318813331,4.821357306155114,4678.269688021503,1.2518694281966554,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+318813331-inj0-v41-one,dummy_ephemeris,v41-open-v41,318813331,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+318813331-inj1-v27,injection,v41-open-v27,318813331,5.4378384859722875,573.088036782634,1.011299110933809,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+318813331-inj1-v27-one,dummy_ephemeris,v41-open-v27,318813331,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+318813331-inj1-v41,injection,v41-open-v41,318813331,5.4378384859722875,573.088036782634,1.011299110933809,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+318813331-inj1-v41-one,dummy_ephemeris,v41-open-v41,318813331,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+318813331-null-v27,inverted,v41-open-v27,318813331,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+318813331-null-v41,inverted,v41-open-v41,318813331,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+318813331-swap-v27,shuffled,v41-open-v27,318813331,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+318813331-swap-v41,shuffled,v41-open-v41,318813331,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+365229438-inj0-v27,injection,v41-open-v27,365229438,15.880149516602003,139.91594355956286,3.0300036580598944,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+365229438-inj0-v27-one,dummy_ephemeris,v41-open-v27,365229438,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+365229438-inj0-v41,injection,v41-open-v41,365229438,15.880149516602003,139.91594355956286,3.0300036580598944,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+365229438-inj0-v41-one,dummy_ephemeris,v41-open-v41,365229438,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+365229438-inj1-v27,injection,v41-open-v27,365229438,0.961531287370743,285.54274195829163,0.8088579094365582,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+365229438-inj1-v27-one,dummy_ephemeris,v41-open-v27,365229438,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+365229438-inj1-v41,injection,v41-open-v41,365229438,0.961531287370743,285.54274195829163,0.8088579094365582,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+365229438-inj1-v41-one,dummy_ephemeris,v41-open-v41,365229438,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+365229438-null-v27,inverted,v41-open-v27,365229438,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+365229438-null-v41,inverted,v41-open-v41,365229438,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+365229438-swap-v27,shuffled,v41-open-v27,365229438,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+365229438-swap-v41,shuffled,v41-open-v41,365229438,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+400104325-inj0-v27,injection,v41-open-v27,400104325,10.457292397837477,14728.517283242521,1.4719443864274724,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+400104325-inj0-v27-one,dummy_ephemeris,v41-open-v27,400104325,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+400104325-inj0-v41,injection,v41-open-v41,400104325,10.457292397837477,14728.517283242521,1.4719443864274724,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+400104325-inj0-v41-one,dummy_ephemeris,v41-open-v41,400104325,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+400104325-inj1-v27,injection,v41-open-v27,400104325,3.4932742060386675,1636.5019203602803,0.8978840481271108,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+400104325-inj1-v27-one,dummy_ephemeris,v41-open-v27,400104325,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+400104325-inj1-v41,injection,v41-open-v41,400104325,3.4932742060386675,1636.5019203602803,0.8978840481271108,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+400104325-inj1-v41-one,dummy_ephemeris,v41-open-v41,400104325,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+400104325-null-v27,inverted,v41-open-v27,400104325,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+400104325-null-v41,inverted,v41-open-v41,400104325,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+400104325-swap-v27,shuffled,v41-open-v27,400104325,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+400104325-swap-v41,shuffled,v41-open-v41,400104325,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+435939168-inj0-v27,injection,v41-open-v27,435939168,2.308838228061103,7202.329425466543,1.1877582913031766,recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+435939168-inj0-v27-one,dummy_ephemeris,v41-open-v27,435939168,,,,no_crossing,"Injection in discovery only. 1 tested predictions, 0 crossings."
+435939168-inj0-v41,injection,v41-open-v41,435939168,2.308838228061103,7202.329425466543,1.1877582913031766,recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+435939168-inj0-v41-one,dummy_ephemeris,v41-open-v41,435939168,,,,no_crossing,"Injection in discovery only. 1 tested predictions, 0 crossings."
+435939168-inj1-v27,injection,v41-open-v27,435939168,3.095917420744633,392.12682427540057,0.8178109364606285,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+435939168-inj1-v27-one,dummy_ephemeris,v41-open-v27,435939168,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+435939168-inj1-v41,injection,v41-open-v41,435939168,3.095917420744633,392.12682427540057,0.8178109364606285,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+435939168-inj1-v41-one,dummy_ephemeris,v41-open-v41,435939168,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+435939168-null-v27,inverted,v41-open-v27,435939168,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+435939168-null-v41,inverted,v41-open-v41,435939168,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+435939168-swap-v27,shuffled,v41-open-v27,435939168,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+435939168-swap-v41,shuffled,v41-open-v41,435939168,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+453453691-inj0-v27,injection,v41-open-v27,453453691,4.031012233959695,3898.1384055795975,1.2957660766205288,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+453453691-inj0-v27-one,dummy_ephemeris,v41-open-v27,453453691,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+453453691-inj0-v41,injection,v41-open-v41,453453691,4.031012233959695,3898.1384055795975,1.2957660766205288,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+453453691-inj0-v41-one,dummy_ephemeris,v41-open-v41,453453691,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+453453691-inj1-v27,injection,v41-open-v27,453453691,3.6859802689977887,1910.0878187340027,1.2707283323271215,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+453453691-inj1-v27-one,dummy_ephemeris,v41-open-v27,453453691,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+453453691-inj1-v41,injection,v41-open-v41,453453691,3.6859802689977887,1910.0878187340027,1.2707283323271215,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+453453691-inj1-v41-one,dummy_ephemeris,v41-open-v41,453453691,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+453453691-null-v27,inverted,v41-open-v27,453453691,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+453453691-null-v41,inverted,v41-open-v41,453453691,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+453453691-swap-v27,shuffled,v41-open-v27,453453691,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+453453691-swap-v41,shuffled,v41-open-v41,453453691,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+458417231-inj0-v27,injection,v41-open-v27,458417231,2.5089712361789487,659.231532363265,1.1045781106987258,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+458417231-inj0-v27-one,dummy_ephemeris,v41-open-v27,458417231,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+458417231-inj0-v41,injection,v41-open-v41,458417231,2.5089712361789487,659.231532363265,1.1045781106987258,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+458417231-inj0-v41-one,dummy_ephemeris,v41-open-v41,458417231,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+458417231-inj1-v27,injection,v41-open-v27,458417231,4.335600172908979,2636.92612945306,1.5690864048374675,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+458417231-inj1-v27-one,dummy_ephemeris,v41-open-v27,458417231,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+458417231-inj1-v41,injection,v41-open-v41,458417231,4.335600172908979,2636.92612945306,1.5690864048374675,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+458417231-inj1-v41-one,dummy_ephemeris,v41-open-v41,458417231,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+458417231-null-v27,inverted,v41-open-v27,458417231,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+458417231-null-v41,inverted,v41-open-v41,458417231,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+458417231-swap-v27,shuffled,v41-open-v27,458417231,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+458417231-swap-v41,shuffled,v41-open-v41,458417231,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+99900011-inj0-v27,injection,v41-open-v27,99900011,11.505272111071998,459.7765766603985,1.211367760468142,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+99900011-inj0-v27-one,dummy_ephemeris,v41-open-v27,99900011,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+99900011-inj0-v41,injection,v41-open-v41,99900011,11.505272111071998,459.7765766603985,1.211367760468142,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+99900011-inj0-v41-one,dummy_ephemeris,v41-open-v41,99900011,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+99900011-inj1-v27,injection,v41-open-v27,99900011,1.1655958155980168,459.7765766603985,0.6307945040202904,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+99900011-inj1-v27-one,dummy_ephemeris,v41-open-v27,99900011,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+99900011-inj1-v41,injection,v41-open-v41,99900011,1.1655958155980168,459.7765766603985,0.6307945040202904,not_recovered,Joint period and phase checked at both ends after independent-sector confirmation.
+99900011-inj1-v41-one,dummy_ephemeris,v41-open-v41,99900011,,,,no_crossing,"Injection in discovery only. 0 tested predictions, 0 crossings."
+99900011-null-v27,inverted,v41-open-v27,99900011,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+99900011-null-v41,inverted,v41-open-v41,99900011,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+99900011-swap-v27,shuffled,v41-open-v27,99900011,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.
+99900011-swap-v41,shuffled,v41-open-v41,99900011,,,,no_crossing,0 confirmed signals. Raw and rejected rows retained separately.

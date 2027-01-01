@@ -1,0 +1,40 @@
+{
+  "limitations": "Threshold crossings are unvetted; no novelty, held-out or pixel stage ran in the daily runner.",
+  "methods_version": "survey.py 13ee5cfcbc6e, config v17",
+  "run_date": "2026-12-31",
+  "run_id": "daily-20261231-131118",
+  "run_status": "no_change",
+  "schema_version": 1,
+  "selection": "TESS-SPOC 200 s FFI light curves (sectors 56 and later) of the survey target list (targets_survey.csv); stars are searched when their verified product set changes. Run counts: {\"products_imported\": 0, \"frozen_searches_imported\": 0, \"products_requeued\": 0, \"fetch_jobs\": 28, \"not_yet_published\": 28, \"qlp_jobs\": 0, \"searches_queued_total\": 2682, \"handed_to_campaign\": 2682, \"left_in_queue\": 0, \"runtime_min\": 0.6446034630139669}",
+  "software_version": "Python 3.13.12; cupy-cuda12x 14.3.0; numpy 2.5.5; pandas 2.3.3; astropy 8.0.3",
+  "tables": {
+    "controls": {
+      "note": "",
+      "status": "complete"
+    },
+    "holdout": {
+      "note": "The daily runner (version 1) does not run this stage; see standalone study packages.",
+      "status": "not_applicable"
+    },
+    "localization": {
+      "note": "The daily runner (version 1) does not run this stage; see standalone study packages.",
+      "status": "not_applicable"
+    },
+    "novelty": {
+      "note": "The daily runner (version 1) does not run this stage; see standalone study packages.",
+      "status": "not_applicable"
+    },
+    "observations": {
+      "note": "No product was fetched or searched in this run.",
+      "status": "not_applicable"
+    },
+    "signals": {
+      "note": "No search ran, so no signal could cross threshold.",
+      "status": "not_applicable"
+    },
+    "targets": {
+      "note": "No star was searched in this run.",
+      "status": "not_applicable"
+    }
+  }
+}

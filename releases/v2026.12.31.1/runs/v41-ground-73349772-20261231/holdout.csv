@@ -1,0 +1,2 @@
+signal_id,protocol_version,discovery_period_d,holdout_sectors,window_snr,empirical_p_upper,control_count,joint_period_d,joint_snr,disposition,reason
+v41-20261231-104234-73349772-h1,DR24-ground-1-clock-fix,4.98697646742586,,1.0212264923294865,,712,,,unresolved,Independent ground instrument. Signal selected using TESS. Timing metadata inspected before freeze. Photometric contrast statistic only. No independent TESS observation.

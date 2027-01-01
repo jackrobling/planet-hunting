@@ -1,0 +1,21 @@
+{
+  "files": {
+    "controls.csv": {
+      "bytes": 44140,
+      "rows": 288,
+      "sha256": "61a24a9d6330087b24200779ad887d1647ad09015f3cec40e976208389b82946"
+    },
+    "run.json": {
+      "bytes": 1376,
+      "sha256": "48cfc3b117abf7389460bad81fa3bf18b60d6f9faf0f476d8b9510405c446190"
+    },
+    "targets.csv": {
+      "bytes": 2368,
+      "rows": 24,
+      "sha256": "ea7de51f7d2b25293cbdf2af62342adcf5038bac698318cc70a2557364cefd32"
+    }
+  },
+  "review_status": "unreviewed",
+  "run_id": "v41-cadence-20261230-pilot",
+  "schema_version": 1
+}

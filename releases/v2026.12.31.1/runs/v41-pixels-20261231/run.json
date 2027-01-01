@@ -1,0 +1,40 @@
+{
+  "limitations": "Exploratory follow-up of selected dips. Correlated shifted clocks are diagnostic. Both have plausible alternate stars. One position below calibration. No independent confirmation or novelty claim.",
+  "methods_version": "Fixed 4.1 predictions. Six pixel files, comparison of dip positions, apertures and clocks. Spatial odds, 4 percent position failure and minimum position score 40.",
+  "run_date": "2026-12-31",
+  "run_id": "v41-pixels-20261231",
+  "run_status": "partial",
+  "schema_version": 1,
+  "selection": "Two owner-selected unresolved signals from the parent private review 6463835382a0fab97ab75feed03c75bcc837ef89406a93d72767b807c642be56. No new search or raw threshold crossings.",
+  "software_version": "Python 3.13.12 and 3.10, desktop 13ee5cfcbc6ea8427b8cffd6a50c9cafcb092940. Position code 4a4a652a224edd640169aa2198ab033e809088fa0e365443c5c0f6347d3cbd26",
+  "tables": {
+    "controls": {
+      "note": "",
+      "status": "complete"
+    },
+    "holdout": {
+      "note": "Only the six discovery sectors already opened. No independent predictions tested.",
+      "status": "not_applicable"
+    },
+    "localization": {
+      "note": "",
+      "status": "complete"
+    },
+    "novelty": {
+      "note": "Stellar fields via MAST, inherited period checks with six incomplete catalogues. Blends and unknown variability remain possible.",
+      "status": "partial"
+    },
+    "observations": {
+      "note": "",
+      "status": "complete"
+    },
+    "signals": {
+      "note": "",
+      "status": "complete"
+    },
+    "targets": {
+      "note": "",
+      "status": "complete"
+    }
+  }
+}

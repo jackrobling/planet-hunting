@@ -1,0 +1,5 @@
+tic,sector,split,product_id,product_version,source_url,sha256,status
+118608254,109,discovery,tess2026277215959-s0109-0000000118608254-0311-s_lc,0311,https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2026277215959-s0109-0000000118608254-0311-s_lc.fits,45eeaee9c678cfcf31ea789f9c45a117bc08937671d97f849daeb3a2440c48b4,used
+943322,109,discovery,tess2026277215959-s0109-0000000000943322-0311-s_lc,0311,https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2026277215959-s0109-0000000000943322-0311-s_lc.fits,dcfc0f2a66e3629dbf72b4f66c46a89d0d8d1cf8c33b1c9803b78a113e5e3d67,used
+410203048,109,discovery,tess2026277215959-s0109-0000000410203048-0311-s_lc,0311,https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2026277215959-s0109-0000000410203048-0311-s_lc.fits,4365a3553581f145e21aa4bc988aaab638e29a4af1d924ff346574fb1e0d7928,used
+248954240,108,discovery,tess2026250081459-s0108-0000000248954240-0310-s_lc,0310,https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2026250081459-s0108-0000000248954240-0310-s_lc.fits,e069eb6ec18a78c841a3419d9e352a50a2386a589e68a6c9a38eb5df9ac10787,used
